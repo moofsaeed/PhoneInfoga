@@ -1,0 +1,96 @@
+{
+  "id": "b1-plus-can-we-trust-online-reviews",
+  "level": "B1+",
+  "book": 2,
+  "order": 10,
+  "title": "Can We Trust Online Reviews?",
+  "titleAr": "هل نثق بتقييمات الإنترنت؟",
+  "text": "Before we choose a restaurant, a hotel or a new phone, most of us check the reviews. A product with a rating of 4.8 stars feels safe. One with 2.5 stars feels like a mistake. But how much should we trust these numbers?\n\nIn my opinion, online reviews are useful, but we should read them carefully. Research suggests that a significant number of online reviews are fake. Some companies pay people to write positive reviews, and some even post negative reviews about their competitors. Because a business's reputation depends so much on its rating, the temptation to cheat is strong.\n\nPersonally, I have learned this the hard way. Last year, I booked a beach resort that had hundreds of five-star reviews. Every review used similar words: \"amazing,\" \"perfect,\" \"highly recommend.\" The resort was disappointing: the rooms were old and the food was cold. When I looked again, I noticed that most of the reviewers had only ever written one review.\n\nSo how can we spot fake reviews? From my point of view, the most helpful reviews are the detailed ones that mention both good and bad points. I usually ignore the very best and very worst reviews and read the ones in the middle. I also check the dates: if many reviews were posted in the same week, something is wrong.\n\nThat said, I believe honest feedback is valuable. Good businesses read customer feedback and use it to improve. As far as I'm concerned, the solution isn't to stop reading reviews. It's to read them like a detective.",
+  "words": [
+    {
+      "word": "rating",
+      "forms": [
+        "ratings"
+      ],
+      "meaningAr": "تقييم",
+      "example": "This app has a rating of 4.5 stars."
+    },
+    {
+      "word": "recommend",
+      "forms": [
+        "recommends",
+        "recommended",
+        "recommending",
+        "recommendation"
+      ],
+      "meaningAr": "يوصي بـ؛ ينصح بـ",
+      "example": "Can you recommend a good restaurant?"
+    },
+    {
+      "word": "disappointing",
+      "forms": [
+        "disappointed",
+        "disappointment"
+      ],
+      "meaningAr": "مخيّب للآمال",
+      "example": "The film was disappointing."
+    },
+    {
+      "word": "reputation",
+      "forms": [
+        "reputations"
+      ],
+      "meaningAr": "سمعة",
+      "example": "The hospital has an excellent reputation."
+    },
+    {
+      "word": "feedback",
+      "forms": [],
+      "meaningAr": "ملاحظات؛ تقييم وآراء",
+      "example": "The teacher gave me useful feedback on my essay."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why do some companies post fake reviews?",
+      "options": [
+        "To help customers",
+        "Because their reputation depends so much on their rating",
+        "Because the law requires reviews"
+      ],
+      "answer": "Because their reputation depends so much on their rating"
+    },
+    {
+      "question": "What did the writer notice about the resort's reviewers?",
+      "options": [
+        "They were all from one country",
+        "Most had only ever written one review",
+        "They had stayed for a long time"
+      ],
+      "answer": "Most had only ever written one review"
+    },
+    {
+      "question": "Which reviews does the writer find most helpful?",
+      "options": [
+        "The five-star ones",
+        "Detailed ones with good and bad points",
+        "The shortest ones"
+      ],
+      "answer": "Detailed ones with good and bad points"
+    },
+    {
+      "question": "What is the writer's final opinion?",
+      "options": [
+        "We should stop reading reviews",
+        "We should read reviews carefully, like a detective",
+        "Only expert reviews are useful"
+      ],
+      "answer": "We should read reviews carefully, like a detective"
+    }
+  ],
+  "prompts": [
+    "Do you check the rating before you buy something or visit a place?",
+    "Have you ever had a disappointing experience after reading good reviews? What happened?",
+    "Do you ever write reviews or give feedback? How important is a company's reputation to you, and would you recommend a place you didn't like?"
+  ]
+}

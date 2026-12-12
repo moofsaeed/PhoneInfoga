@@ -1,0 +1,95 @@
+{
+  "id": "b1-plus-a-hotel-stay-gone-wrong",
+  "level": "B1+",
+  "book": 1,
+  "order": 10,
+  "title": "A Hotel Stay Gone Wrong",
+  "titleAr": "إقامة فندقية سيئة",
+  "text": "Last summer, Ahmed and his wife booked a five-star hotel in Salalah for their tenth wedding anniversary. They paid extra for a sea view room, and the hotel website promised a pool, a spa and a private beach. But the trip didn't go as planned.\n\nWhen they arrived, the receptionist couldn't find their reservation. After forty minutes, she found it, but said the sea view rooms were full. They were given a small room facing the car park. Then they discovered that the pool was closed for repairs and the spa was fully booked.\n\nAhmed was disappointed, but he stayed calm. He went to the front desk and asked to speak to the manager. \"Could you tell me why our reservation wasn't ready?\" he asked politely. \"We paid for a sea view room, and half the facilities are closed. I'd like to know what the hotel can do about this inconvenience.\"\n\nThe manager apologized and checked the system. \"Do you know if anyone informed you about the pool?\" she asked. Ahmed said no one had.\n\nThe manager offered an upgrade to a suite with a sea view from the next morning, free dinner at the hotel restaurant, and a refund for the first night as compensation.\n\n\"I didn't shout or threaten to write bad reviews,\" Ahmed says. \"I just explained the problem clearly and asked what they could do. In the end, the upgrade made our anniversary even better than we planned. Good compensation can turn an angry guest into a loyal one.\"",
+  "words": [
+    {
+      "word": "reservation",
+      "forms": [
+        "reservations"
+      ],
+      "meaningAr": "حجز",
+      "example": "I made a reservation for four people at eight."
+    },
+    {
+      "word": "upgrade",
+      "forms": [
+        "upgrades",
+        "upgraded"
+      ],
+      "meaningAr": "ترقية (إلى غرفة أو مقعد أفضل)",
+      "example": "We got a free upgrade to business class."
+    },
+    {
+      "word": "facilities",
+      "forms": [
+        "facility"
+      ],
+      "meaningAr": "المرافق",
+      "example": "The hotel has excellent facilities for children."
+    },
+    {
+      "word": "inconvenience",
+      "forms": [
+        "inconvenient"
+      ],
+      "meaningAr": "إزعاج؛ عدم ملاءمة",
+      "example": "We apologize for any inconvenience."
+    },
+    {
+      "word": "compensation",
+      "forms": [
+        "compensate"
+      ],
+      "meaningAr": "تعويض",
+      "example": "The airline paid compensation for the delay."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Ahmed and his wife go to Salalah?",
+      "options": [
+        "For a business meeting",
+        "For their tenth wedding anniversary",
+        "To visit family"
+      ],
+      "answer": "For their tenth wedding anniversary"
+    },
+    {
+      "question": "What problems did they find at the hotel?",
+      "options": [
+        "The room was dirty, and the food was bad",
+        "Their reservation was missing, and some facilities were closed",
+        "The hotel was too far from the beach"
+      ],
+      "answer": "Their reservation was missing, and some facilities were closed"
+    },
+    {
+      "question": "How did Ahmed complain?",
+      "options": [
+        "He shouted at the receptionist",
+        "He stayed calm and asked politely",
+        "He wrote a bad review online"
+      ],
+      "answer": "He stayed calm and asked politely"
+    },
+    {
+      "question": "What compensation did the hotel offer?",
+      "options": [
+        "A full refund for the whole stay",
+        "An upgrade, a free dinner and a refund for the first night",
+        "A free future holiday"
+      ],
+      "answer": "An upgrade, a free dinner and a refund for the first night"
+    }
+  ],
+  "prompts": [
+    "Have you ever had a problem with a hotel reservation? What happened?",
+    "Which hotel facilities are most important to you?",
+    "What compensation would you expect for a big inconvenience during a trip? Have you ever received a free upgrade?"
+  ]
+}

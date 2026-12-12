@@ -1,0 +1,96 @@
+{
+  "id": "b1-plus-working-as-a-freelancer",
+  "level": "B1+",
+  "book": 1,
+  "order": 3,
+  "title": "Working as a Freelancer",
+  "titleAr": "العمل الحر",
+  "text": "Five years ago, Omar left his job at a design agency in Cairo and became a freelance graphic designer. Since then, he has worked with more than sixty clients in eleven countries, and he has never gone back to an office.\n\n\"In my old job, I worked from nine to six and earned the same salary every month,\" he says. \"When I started freelancing, I loved the freedom immediately. I chose my hours, I worked from home, and I took holidays whenever I wanted.\"\n\nBut freedom came with problems. In his first year, his income was very unpredictable. In some months, he earned three times his old salary. In others, he earned almost nothing. \"I learned quickly that I needed savings for at least six months,\" he says.\n\nHe has also had difficult clients. Two years ago, a company asked him to design a full brand identity, and then refused to pay when the work was finished. He didn't have a written contract, so he couldn't do anything. \"I've never started a project without a contract since then,\" he says. \"Now every client signs one, and they pay thirty percent before I begin.\"\n\nOver the years, Omar has built a steady group of regular clients, and his income has become more stable. He has also raised his prices twice.\n\n\"Freelancing isn't for everyone,\" he says. \"If you need a predictable income and someone to tell you what to do, stay in your job. But if you can handle unpredictable months, it's the best decision I've ever made.\"",
+  "words": [
+    {
+      "word": "freelance",
+      "forms": [
+        "freelancer",
+        "freelancers",
+        "freelancing"
+      ],
+      "meaningAr": "يعمل عملًا حرًّا؛ مستقل",
+      "example": "She works freelance as a translator."
+    },
+    {
+      "word": "income",
+      "forms": [
+        "incomes"
+      ],
+      "meaningAr": "دخل",
+      "example": "Their monthly income is about 15,000 riyals."
+    },
+    {
+      "word": "client",
+      "forms": [
+        "clients"
+      ],
+      "meaningAr": "عميل (لخدمة مهنية)",
+      "example": "The lawyer meets her clients in the morning."
+    },
+    {
+      "word": "contract",
+      "forms": [
+        "contracts"
+      ],
+      "meaningAr": "عقد",
+      "example": "Read the contract carefully before you sign it."
+    },
+    {
+      "word": "unpredictable",
+      "forms": [
+        "predictable"
+      ],
+      "meaningAr": "لا يمكن التنبؤ به؛ متقلّب",
+      "example": "The weather in spring is unpredictable."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Omar do before he became a freelancer?",
+      "options": [
+        "He was a teacher",
+        "He worked at a design agency",
+        "He ran his own company"
+      ],
+      "answer": "He worked at a design agency"
+    },
+    {
+      "question": "What was the main problem in his first year?",
+      "options": [
+        "He had no clients",
+        "His income was very unpredictable",
+        "He didn't like working from home"
+      ],
+      "answer": "His income was very unpredictable"
+    },
+    {
+      "question": "Why couldn't Omar do anything when a client refused to pay?",
+      "options": [
+        "The client lived abroad",
+        "He didn't have a written contract",
+        "He had already spent the money"
+      ],
+      "answer": "He didn't have a written contract"
+    },
+    {
+      "question": "What does Omar ask clients to do now?",
+      "options": [
+        "Pay the full price first",
+        "Sign a contract and pay thirty percent before he begins",
+        "Meet him in person"
+      ],
+      "answer": "Sign a contract and pay thirty percent before he begins"
+    }
+  ],
+  "prompts": [
+    "Have you ever done freelance work, or would you like to? What kind?",
+    "What is more important to you: a high income or a predictable one? Why?",
+    "Have you ever signed a contract that you didn't fully understand? How should a freelancer deal with a difficult client?"
+  ]
+}

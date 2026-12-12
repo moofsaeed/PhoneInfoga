@@ -1,0 +1,95 @@
+{
+  "id": "b1-plus-fitness-trends",
+  "level": "B1+",
+  "book": 2,
+  "order": 8,
+  "title": "Fitness Trends",
+  "titleAr": "صيحات اللياقة",
+  "text": "Every year, new fitness trends appear on social media, and millions of people try them. Some last; others disappear after a few months. In the Gulf, gyms have become more popular than ever, despite the hot climate that makes outdoor exercise difficult for half the year.\n\nOne of the biggest trends is high-intensity interval training, or HIIT. A HIIT workout lasts only twenty to thirty minutes, but it is very intense: short bursts of hard exercise followed by short rests. It is popular because busy people can fit it into a lunch break. However, although HIIT is effective, beginners who push too hard often suffer an injury.\n\nPadel, a racket sport similar to tennis, has also exploded across the region. New courts are opening everywhere, and people love it because it is social and easy to learn.\n\nAnother trend is the use of supplements, such as protein powders and pre-workout drinks. Although many supplements are safe, some contain very high levels of caffeine or ingredients that are not listed clearly. Doctors say most people can get enough protein from normal food.\n\nDespite all the new trends, experts say the basics haven't changed. \"The best workout is the one you actually enjoy and can continue,\" says Dalal, a personal trainer in Kuwait. \"Some of my clients try every new trend and get injured, while others just walk every evening and stay healthy for years.\"\n\nHer advice is simple: start slowly, rest properly, and talk to a doctor before taking supplements. \"Fitness isn't a trend,\" she says. \"It's a habit.\"",
+  "words": [
+    {
+      "word": "workout",
+      "forms": [
+        "workouts"
+      ],
+      "meaningAr": "تمرين رياضي",
+      "example": "I do a short workout every morning."
+    },
+    {
+      "word": "trend",
+      "forms": [
+        "trends"
+      ],
+      "meaningAr": "صيحة؛ اتجاه رائج",
+      "example": "Electric scooters are a new trend in the city."
+    },
+    {
+      "word": "intense",
+      "forms": [
+        "intensity"
+      ],
+      "meaningAr": "مكثّف؛ شديد",
+      "example": "The training was too intense for beginners."
+    },
+    {
+      "word": "injury",
+      "forms": [
+        "injuries",
+        "injured"
+      ],
+      "meaningAr": "إصابة",
+      "example": "He missed three matches because of an injury."
+    },
+    {
+      "word": "supplement",
+      "forms": [
+        "supplements"
+      ],
+      "meaningAr": "مكمّل غذائي",
+      "example": "My doctor told me to take vitamin D supplements."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why is HIIT popular?",
+      "options": [
+        "It is very cheap",
+        "Busy people can fit it into a lunch break",
+        "It doesn't make you tired"
+      ],
+      "answer": "Busy people can fit it into a lunch break"
+    },
+    {
+      "question": "What often happens to beginners who push too hard in HIIT?",
+      "options": [
+        "They lose weight quickly",
+        "They suffer an injury",
+        "They give up immediately"
+      ],
+      "answer": "They suffer an injury"
+    },
+    {
+      "question": "What do doctors say about supplements?",
+      "options": [
+        "Everyone should take them",
+        "Most people can get enough protein from normal food",
+        "They are always dangerous"
+      ],
+      "answer": "Most people can get enough protein from normal food"
+    },
+    {
+      "question": "What is Dalal's view of the best workout?",
+      "options": [
+        "The most intense one",
+        "The one you enjoy and can continue",
+        "The newest trend"
+      ],
+      "answer": "The one you enjoy and can continue"
+    }
+  ],
+  "prompts": [
+    "What kind of workout do you prefer? How often do you exercise?",
+    "Have you ever tried a fitness trend from social media? Was it too intense?",
+    "Have you ever had a sports injury? What do you think about taking supplements?"
+  ]
+}

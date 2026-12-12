@@ -1,0 +1,96 @@
+{
+  "id": "b1-plus-learning-online",
+  "level": "B1+",
+  "book": 1,
+  "order": 7,
+  "title": "Learning Online",
+  "titleAr": "التعلّم عبر الإنترنت",
+  "text": "When Faisal decided to learn data analysis, he couldn't go back to university. He was thirty-four, had a full-time job and two small children. So he enrolled in an online course offered by a well-known university.\n\nThe course was twelve weeks long. Each week, two video lectures had to be watched, and one assignment had to be submitted by Sunday night. Assignments could be done at any time, which suited Faisal perfectly. He watched lectures on his phone during his lunch break and did assignments after his children went to sleep.\n\nThe first month was exciting. But by week five, his motivation started to drop. \"Nobody was checking on me,\" he says. \"There was no teacher in the room, no classmates to talk to. It's very easy to say, 'I'll watch the lecture tomorrow.'\" He missed one assignment deadline, then another.\n\nStudies show this is common. In some free online courses, fewer than ten percent of students finish. Experts say motivation can be improved in a few simple ways: a fixed study time should be set, goals should be shared with someone, and students should join the course's online discussion groups.\n\nFaisal tried all three. He told his wife about his goal, studied every evening from nine to ten, and found a study partner in Bahrain through the course forum. They checked each other's progress every week.\n\nIn week twelve, he submitted his final assignment, and his certificate was sent by email two days later. \"The certificate itself isn't important,\" he says. \"What matters is that I finished. Six months later, I got a new job using what I learned.\"",
+  "words": [
+    {
+      "word": "certificate",
+      "forms": [
+        "certificates"
+      ],
+      "meaningAr": "شهادة",
+      "example": "You will get a certificate at the end of the course."
+    },
+    {
+      "word": "enroll",
+      "forms": [
+        "enrolls",
+        "enrolled",
+        "enrolling"
+      ],
+      "meaningAr": "يسجّل (في دورة أو مدرسة)",
+      "example": "She enrolled in a cooking class."
+    },
+    {
+      "word": "motivation",
+      "forms": [
+        "motivated"
+      ],
+      "meaningAr": "دافع؛ حماس",
+      "example": "I need some motivation to start exercising."
+    },
+    {
+      "word": "lecture",
+      "forms": [
+        "lectures"
+      ],
+      "meaningAr": "محاضرة",
+      "example": "The lecture lasted two hours."
+    },
+    {
+      "word": "assignment",
+      "forms": [
+        "assignments"
+      ],
+      "meaningAr": "واجب؛ مهمة دراسية",
+      "example": "The teacher gave us a difficult assignment."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Faisal choose an online course?",
+      "options": [
+        "It was cheaper",
+        "He had a full-time job and small children",
+        "His company asked him to"
+      ],
+      "answer": "He had a full-time job and small children"
+    },
+    {
+      "question": "What happened to his motivation by week five?",
+      "options": [
+        "It increased",
+        "It started to drop",
+        "It stayed the same"
+      ],
+      "answer": "It started to drop"
+    },
+    {
+      "question": "According to the text, how many students finish some free online courses?",
+      "options": [
+        "About half",
+        "Fewer than ten percent",
+        "Almost all"
+      ],
+      "answer": "Fewer than ten percent"
+    },
+    {
+      "question": "What helped Faisal finish?",
+      "options": [
+        "His company paid for a teacher",
+        "A fixed study time, sharing his goal and a study partner",
+        "Shorter lectures"
+      ],
+      "answer": "A fixed study time, sharing his goal and a study partner"
+    }
+  ],
+  "prompts": [
+    "Have you ever enrolled in an online course? Did you finish it?",
+    "What helps your motivation when you study alone?",
+    "Do you prefer live lectures or recorded ones? Is a certificate important to you, or is learning the skill enough?"
+  ]
+}

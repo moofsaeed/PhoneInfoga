@@ -1,0 +1,98 @@
+{
+  "id": "b1-plus-lessons-from-the-football-pitch",
+  "level": "B1+",
+  "book": 2,
+  "order": 3,
+  "title": "Lessons from the Football Pitch",
+  "titleAr": "دروس من ملعب الكرة",
+  "text": "Yaser was the captain of his university football team in Muscat for three years. Last season, his team reached the final of the national university cup for the first time in its history. They lost 3–1. A year later, Yaser still thinks about that match, and he has learned a lot from it.\n\n\"We should have prepared better,\" he says. \"Our opponent had a very fast left winger, and we knew it. Our coach told us to change our tactic and keep two defenders on that side. But I convinced him that our normal system would work. I shouldn't have done that.\" The winger scored twice.\n\nThe bigger problem, he says, was the team itself. \"In the first half, we didn't cooperate. Everyone wanted to be the hero. Our strikers didn't pass the ball, and the defenders blamed the midfielders. As captain, I should have stopped it at half-time. I could have reminded everyone that we win or lose together. Instead, I shouted at people, and it made things worse.\"\n\nAfter the defeat, the team was angry and divided. But Yaser called a meeting. He apologized for his mistakes and asked each player what he could have done better. \"That meeting changed everything,\" he says.\n\nThis season, the team is top of the league. Yaser says the defeat taught him more than any victory. \"A captain isn't the best player. He's the person who makes eleven players cooperate. I could have learned that lesson more cheaply, but I don't think I would have learned it as well.\"",
+  "words": [
+    {
+      "word": "captain",
+      "forms": [
+        "captains"
+      ],
+      "meaningAr": "قائد الفريق",
+      "example": "The captain lifted the trophy."
+    },
+    {
+      "word": "cooperate",
+      "forms": [
+        "cooperates",
+        "cooperated",
+        "cooperating",
+        "cooperation"
+      ],
+      "meaningAr": "يتعاون",
+      "example": "The two departments must cooperate on this project."
+    },
+    {
+      "word": "tactic",
+      "forms": [
+        "tactics"
+      ],
+      "meaningAr": "خطة؛ تكتيك",
+      "example": "The coach changed his tactics in the second half."
+    },
+    {
+      "word": "opponent",
+      "forms": [
+        "opponents"
+      ],
+      "meaningAr": "خصم؛ منافس",
+      "example": "Our opponent was much stronger than us."
+    },
+    {
+      "word": "defeat",
+      "forms": [
+        "defeats",
+        "defeated"
+      ],
+      "meaningAr": "هزيمة؛ يهزم",
+      "example": "The team suffered a heavy defeat."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What was the final score?",
+      "options": [
+        "1–0",
+        "2–2",
+        "3–1"
+      ],
+      "answer": "3–1"
+    },
+    {
+      "question": "What mistake did Yaser make about tactics?",
+      "options": [
+        "He chose the wrong goalkeeper",
+        "He convinced the coach not to change the tactic",
+        "He didn't train enough"
+      ],
+      "answer": "He convinced the coach not to change the tactic"
+    },
+    {
+      "question": "What happened in the first half?",
+      "options": [
+        "The team played very well",
+        "The players didn't cooperate",
+        "The captain was injured"
+      ],
+      "answer": "The players didn't cooperate"
+    },
+    {
+      "question": "What did Yaser do after the defeat?",
+      "options": [
+        "He left the team",
+        "He called a meeting and apologized",
+        "He asked for a new coach"
+      ],
+      "answer": "He called a meeting and apologized"
+    }
+  ],
+  "prompts": [
+    "Have you ever been the captain or leader of a team? What did you learn?",
+    "What should a captain do when players don't cooperate?",
+    "Tell me about a defeat or failure that taught you something. What could you have done differently against your opponent?"
+  ]
+}

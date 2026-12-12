@@ -1,0 +1,93 @@
+{
+  "id": "b1-plus-working-the-night-shift",
+  "level": "B1+",
+  "book": 2,
+  "order": 5,
+  "title": "Working the Night Shift",
+  "titleAr": "العمل في الوردية الليلية",
+  "text": "While most of Dubai is asleep, Grace is busy. She is a nurse in the emergency department of a large hospital, and for the past three years she has worked the night shift, from eight in the evening to eight in the morning.\n\n\"When I started, I hated it,\" she says. \"I used to sleep at night, like normal people. After my first week, I was completely exhausted. I couldn't sleep during the day because of the noise and the light, and I felt like a zombie at work.\"\n\nSlowly, she learned to adapt. She bought blackout curtains and a sleep mask, and she turned off her phone during the day. \"Now I'm used to sleeping in the morning,\" she says. \"I go to bed at nine and wake up at four in the afternoon.\"\n\nThe hardest part is staying alert at four in the morning. \"That's when your body wants to sleep most. But in an emergency department, you can't make mistakes.\" She drinks water, walks around between patients and saves her coffee for midnight.\n\nNight shifts are common in hospitals, airports, factories and security jobs. Many workers do them because they pay more, and some also do overtime to save money. But doctors warn that long-term night work can affect sleep, digestion and mental health.\n\nGrace's family has also had to adapt. \"I used to have dinner with my husband every evening. Now we have breakfast together instead,\" she says, laughing. \"I'm used to it, but I still miss normal weekends. Next year, I'm going to ask for day shifts.\"",
+  "words": [
+    {
+      "word": "shift",
+      "forms": [
+        "shifts"
+      ],
+      "meaningAr": "وردية؛ نوبة عمل",
+      "example": "He works the morning shift at the factory."
+    },
+    {
+      "word": "exhausted",
+      "forms": [
+        "exhausting",
+        "exhaustion"
+      ],
+      "meaningAr": "منهك؛ متعب جدًّا",
+      "example": "I was exhausted after the long flight."
+    },
+    {
+      "word": "overtime",
+      "forms": [],
+      "meaningAr": "عمل إضافي (ساعات إضافية)",
+      "example": "She worked ten hours of overtime this week."
+    },
+    {
+      "word": "alert",
+      "forms": [],
+      "meaningAr": "متيقّظ؛ منتبه",
+      "example": "Drivers need to stay alert on long journeys."
+    },
+    {
+      "word": "adapt",
+      "forms": [
+        "adapts",
+        "adapted",
+        "adapting"
+      ],
+      "meaningAr": "يتكيّف؛ يتأقلم",
+      "example": "Children adapt quickly to new schools."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What are Grace's working hours?",
+      "options": [
+        "Eight in the morning to eight in the evening",
+        "Eight in the evening to eight in the morning",
+        "Midnight to noon"
+      ],
+      "answer": "Eight in the evening to eight in the morning"
+    },
+    {
+      "question": "Why couldn't she sleep during the day at first?",
+      "options": [
+        "She drank too much coffee",
+        "Because of the noise and the light",
+        "She had to look after her children"
+      ],
+      "answer": "Because of the noise and the light"
+    },
+    {
+      "question": "When is it hardest for her to stay alert?",
+      "options": [
+        "At midnight",
+        "At four in the morning",
+        "At the start of her shift"
+      ],
+      "answer": "At four in the morning"
+    },
+    {
+      "question": "How has her family adapted?",
+      "options": [
+        "Her husband also works nights",
+        "She and her husband have breakfast together instead of dinner",
+        "They moved closer to the hospital"
+      ],
+      "answer": "She and her husband have breakfast together instead of dinner"
+    }
+  ],
+  "prompts": [
+    "Have you ever worked a night shift or stayed awake all night? How did you feel?",
+    "How do you stay alert when you are tired?",
+    "Would you work overtime to earn more money? How easily do you adapt to a new routine?"
+  ]
+}

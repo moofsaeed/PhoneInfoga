@@ -1,0 +1,93 @@
+{
+  "id": "b1-plus-why-we-need-sleep",
+  "level": "B1+",
+  "book": 1,
+  "order": 4,
+  "title": "Why We Need Sleep",
+  "titleAr": "لماذا نحتاج إلى النوم",
+  "text": "Most adults need between seven and nine hours of sleep a night, but surveys show that many people in the Gulf get less than six. Late dinners, bright screens and long working days all push bedtime later and later. So what happens when we don't sleep enough?\n\nScientists say the effects are clear. When you sleep less than six hours, your concentration drops, and you make more mistakes at work. If you don't sleep enough for several weeks, your risk of weight gain and heart problems increases. Lack of sleep also affects your mood: when people are tired, they get angry more easily.\n\nCaffeine doesn't solve the problem. If you drink coffee or energy drinks in the afternoon, the caffeine stays in your body for up to eight hours, and it disturbs your sleep even if you fall asleep easily. Experts suggest no caffeine after two o'clock.\n\nWhat about a nap? A short nap of twenty minutes can be very helpful. If you nap for twenty minutes in the early afternoon, you wake up refreshed and more alert. But if you nap for more than an hour, you often wake up feeling worse, and it is harder to sleep at night.\n\nThe best advice is simple. Keep the same bedtime every night, even at weekends. Keep your bedroom dark and cool. Put your phone in another room, because its light and alerts disturb your sleep. If you follow these rules for two weeks, you usually notice the difference: you wake up refreshed instead of exhausted.",
+  "words": [
+    {
+      "word": "bedtime",
+      "forms": [
+        "bedtimes"
+      ],
+      "meaningAr": "وقت النوم",
+      "example": "My children's bedtime is eight o'clock."
+    },
+    {
+      "word": "nap",
+      "forms": [
+        "naps",
+        "napping"
+      ],
+      "meaningAr": "قيلولة؛ يأخذ قيلولة",
+      "example": "My grandfather takes a nap after lunch."
+    },
+    {
+      "word": "refreshed",
+      "forms": [],
+      "meaningAr": "منتعش؛ مرتاح بعد الراحة",
+      "example": "I felt refreshed after a cold shower."
+    },
+    {
+      "word": "disturb",
+      "forms": [
+        "disturbs",
+        "disturbed",
+        "disturbing"
+      ],
+      "meaningAr": "يزعج؛ يقطع (النوم أو الهدوء)",
+      "example": "Please don't disturb me while I'm working."
+    },
+    {
+      "word": "caffeine",
+      "forms": [],
+      "meaningAr": "الكافيين",
+      "example": "Tea has less caffeine than coffee."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How much sleep do many people in the Gulf get, according to surveys?",
+      "options": [
+        "More than nine hours",
+        "Seven to eight hours",
+        "Less than six hours"
+      ],
+      "answer": "Less than six hours"
+    },
+    {
+      "question": "How long can caffeine stay in your body?",
+      "options": [
+        "One hour",
+        "Up to eight hours",
+        "Two days"
+      ],
+      "answer": "Up to eight hours"
+    },
+    {
+      "question": "What happens if you nap for more than an hour?",
+      "options": [
+        "You feel much better",
+        "You often wake up feeling worse",
+        "You need less sleep at night"
+      ],
+      "answer": "You often wake up feeling worse"
+    },
+    {
+      "question": "Why should you put your phone in another room?",
+      "options": [
+        "To save the battery",
+        "Its light and alerts disturb your sleep",
+        "So you don't miss calls"
+      ],
+      "answer": "Its light and alerts disturb your sleep"
+    }
+  ],
+  "prompts": [
+    "What time is your usual bedtime? Is it the same at weekends?",
+    "Do you drink drinks with caffeine? When do you stop drinking them?",
+    "Do you take a nap during the day? What helps you wake up refreshed, and what usually disturbs your sleep?"
+  ]
+}

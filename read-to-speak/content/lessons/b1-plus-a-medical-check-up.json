@@ -1,0 +1,97 @@
+{
+  "id": "b1-plus-a-medical-check-up",
+  "level": "B1+",
+  "book": 2,
+  "order": 4,
+  "title": "A Medical Check-up",
+  "titleAr": "فحص طبي دوري",
+  "text": "Mansour is fifty-two and works for a bank in Bahrain. Until last year, he had never had a full medical check-up. \"I felt fine, so why go to the doctor?\" he says. But when his company started offering free yearly check-ups, his wife insisted that he make an appointment.\n\nThe check-up took about two hours. His blood pressure was measured, blood samples were taken and his heart was checked. The doctor also asked about his diet, exercise and sleep. \"Have you noticed any symptoms like tiredness or headaches?\" she asked. Mansour admitted that he often felt tired, but he had thought it was just stress.\n\nA week later, the results came back. Mansour had been diagnosed with type 2 diabetes, and his cholesterol was high. \"I was shocked,\" he says. \"I didn't have any serious symptoms.\" The doctor explained that diabetes often has no clear symptoms in the early stages, and that many people in the Gulf have it without knowing.\n\nHe was referred to a specialist, who gave him a prescription for medicine and a diet plan. He has also been advised to walk for thirty minutes every day.\n\nSince then, Mansour has lost eight kilograms, and his blood sugar has been brought under control. \"If I hadn't gone to that appointment, I wouldn't have known for years,\" he says.\n\nDoctors recommend that adults over forty have a check-up every year, even if they feel healthy. \"Many serious diseases have been diagnosed early thanks to simple check-ups,\" says one specialist in Manama. \"Prevention is always easier than treatment.\"",
+  "words": [
+    {
+      "word": "symptom",
+      "forms": [
+        "symptoms"
+      ],
+      "meaningAr": "عَرَض (مرضي)",
+      "example": "Fever is a common symptom of flu."
+    },
+    {
+      "word": "prescription",
+      "forms": [
+        "prescriptions"
+      ],
+      "meaningAr": "وصفة طبية",
+      "example": "You need a prescription for this medicine."
+    },
+    {
+      "word": "diagnose",
+      "forms": [
+        "diagnoses",
+        "diagnosed",
+        "diagnosing",
+        "diagnosis"
+      ],
+      "meaningAr": "يشخّص (مرضًا)",
+      "example": "The doctor diagnosed her with asthma."
+    },
+    {
+      "word": "appointment",
+      "forms": [
+        "appointments"
+      ],
+      "meaningAr": "موعد",
+      "example": "I have a dentist appointment at four."
+    },
+    {
+      "word": "specialist",
+      "forms": [
+        "specialists"
+      ],
+      "meaningAr": "طبيب أخصائي",
+      "example": "My doctor sent me to a heart specialist."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why hadn't Mansour had a check-up before?",
+      "options": [
+        "He was afraid of doctors",
+        "He felt fine",
+        "It was too expensive"
+      ],
+      "answer": "He felt fine"
+    },
+    {
+      "question": "What symptom had he noticed?",
+      "options": [
+        "Chest pain",
+        "He often felt tired",
+        "Bad headaches every day"
+      ],
+      "answer": "He often felt tired"
+    },
+    {
+      "question": "What was he diagnosed with?",
+      "options": [
+        "Heart disease",
+        "Type 2 diabetes and high cholesterol",
+        "Stress"
+      ],
+      "answer": "Type 2 diabetes and high cholesterol"
+    },
+    {
+      "question": "What does the specialist in Manama say?",
+      "options": [
+        "Check-ups are a waste of time",
+        "Many diseases have been diagnosed early thanks to check-ups",
+        "Only old people need check-ups"
+      ],
+      "answer": "Many diseases have been diagnosed early thanks to check-ups"
+    }
+  ],
+  "prompts": [
+    "When was your last medical appointment? What was it for?",
+    "Do you have regular check-ups? Why or why not?",
+    "What would you do if you noticed a strange symptom? Do you prefer to see a general doctor or a specialist first?"
+  ]
+}

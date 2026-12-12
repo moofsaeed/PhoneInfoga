@@ -1,0 +1,100 @@
+{
+  "id": "b1-plus-starting-a-small-business",
+  "level": "B1+",
+  "book": 1,
+  "order": 1,
+  "title": "Starting a Small Business",
+  "titleAr": "بدء مشروع صغير",
+  "text": "Three years ago, Hessa was a primary school teacher in Abu Dhabi who baked cakes for her family at weekends. Her friends kept telling her, \"If you sold these, you would make a fortune.\" At first she laughed. \"If I left my job, what would happen to my salary? How would I pay the rent?\"\n\nBut the idea stayed with her. She started small, taking orders through Instagram in the evenings. Within six months, she had more than two hundred regular customers, and she was working until midnight every night.\n\nThat was when she had to make a real decision. \"If I kept teaching, I would never have time to grow the bakery,\" she says. \"But if I gave up teaching, I would be taking a huge risk.\" She talked to her husband, wrote a simple business plan and decided to invest her savings of forty thousand dirhams in a small commercial kitchen.\n\nShe launched her bakery officially in March. The first year was hard. She made a profit in only four months, and she often wondered whether she had made a mistake. In the second year, however, a local café started ordering from her every day, and her profit doubled.\n\nToday, Hessa employs three people. \"If someone asked me for advice, I would tell them to start small and test the idea first,\" she says. \"And I would tell them that every business involves risk. If there were no risk, everyone would do it.\"",
+  "words": [
+    {
+      "word": "launch",
+      "forms": [
+        "launches",
+        "launched",
+        "launching"
+      ],
+      "meaningAr": "يطلق (مشروعًا أو منتجًا)؛ إطلاق",
+      "example": "The company will launch a new phone in May."
+    },
+    {
+      "word": "customer",
+      "forms": [
+        "customers"
+      ],
+      "meaningAr": "زبون؛ عميل",
+      "example": "The shop gives every customer a free coffee."
+    },
+    {
+      "word": "profit",
+      "forms": [
+        "profits"
+      ],
+      "meaningAr": "ربح",
+      "example": "The restaurant made a small profit last year."
+    },
+    {
+      "word": "risk",
+      "forms": [
+        "risks",
+        "risky"
+      ],
+      "meaningAr": "مخاطرة؛ خطر",
+      "example": "Starting a business always involves some risk."
+    },
+    {
+      "word": "invest",
+      "forms": [
+        "invests",
+        "invested",
+        "investing",
+        "investment"
+      ],
+      "meaningAr": "يستثمر",
+      "example": "He invested his savings in property."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What was Hessa's job before the bakery?",
+      "options": [
+        "A café manager",
+        "A primary school teacher",
+        "An accountant"
+      ],
+      "answer": "A primary school teacher"
+    },
+    {
+      "question": "How did she first take orders?",
+      "options": [
+        "Through a website",
+        "Through Instagram",
+        "By phone only"
+      ],
+      "answer": "Through Instagram"
+    },
+    {
+      "question": "What did she invest her savings in?",
+      "options": [
+        "A shop in a mall",
+        "A small commercial kitchen",
+        "A delivery car"
+      ],
+      "answer": "A small commercial kitchen"
+    },
+    {
+      "question": "What helped her profit double in the second year?",
+      "options": [
+        "She raised her prices",
+        "A local café started ordering every day",
+        "She opened a second branch"
+      ],
+      "answer": "A local café started ordering every day"
+    }
+  ],
+  "prompts": [
+    "If you started a small business, what would it be? Who would your customers be?",
+    "Would you invest your savings in your own business? Why or why not?",
+    "What risks would you face if you launched a business in your city? How long would it take to make a profit?"
+  ]
+}
