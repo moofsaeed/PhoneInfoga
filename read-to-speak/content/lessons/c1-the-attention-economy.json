@@ -1,0 +1,97 @@
+{
+  "id": "c1-the-attention-economy",
+  "level": "C1",
+  "book": 1,
+  "order": 8,
+  "title": "The Attention Economy",
+  "titleAr": "اقتصاد الانتباه",
+  "text": "In an era of information abundance, the scarcest resource is no longer information but the human capacity to attend to it. Technology companies recognized this early. The business model underlying most free apps is straightforward: the longer users stay engaged, the more advertising can be sold. Our attention has become the product, and an entire industry has emerged to capture and monetize it.\n\nThe design techniques employed are sophisticated. Infinite scroll eliminates natural stopping points; autoplay begins the next video before users decide whether they want it; unpredictable notifications exploit the same psychological mechanism that makes gambling compelling. Former industry insiders have described how features were deliberately engineered to encourage compulsive checking.\n\nThe consequences are much debated. Claims that the average human attention span has shrunk to below that of a goldfish are, in fact, poorly supported by evidence. Nevertheless, research does suggest that frequent switching between tasks impairs concentration and memory, and that the mere presence of a smartphone can reduce cognitive performance. Constant distraction may also undermine the capacity for deep, sustained thought, the kind of thinking required for complex work, reading and reflection.\n\nResponsibility for addressing this is contested. Some argue that individuals must exercise greater self-control. Others counter that it is unreasonable to expect individual willpower to compete with teams of engineers optimizing for engagement, and call for regulation of manipulative design, particularly in products used by children.\n\nIn the meantime, many people are attempting a more deliberate relationship with technology: disabling non-essential notifications, removing social media apps from their phones and establishing screen-free periods.\n\nThe philosopher William James observed over a century ago that our experience is shaped by what we agree to attend to. In the attention economy, that agreement is increasingly negotiated on our behalf.",
+  "words": [
+    {
+      "word": "attention span",
+      "forms": [
+        "attention spans"
+      ],
+      "meaningAr": "مدى الانتباه (القدرة على التركيز لفترة)",
+      "example": "Young children have a short attention span."
+    },
+    {
+      "word": "monetize",
+      "forms": [
+        "monetizes",
+        "monetized",
+        "monetizing"
+      ],
+      "meaningAr": "يحوّل إلى مصدر ربح",
+      "example": "The app monetizes users' data through ads."
+    },
+    {
+      "word": "distraction",
+      "forms": [
+        "distractions",
+        "distract"
+      ],
+      "meaningAr": "إلهاء؛ شيء يشتّت الانتباه",
+      "example": "Phones are a constant distraction in class."
+    },
+    {
+      "word": "compulsive",
+      "forms": [
+        "compulsively"
+      ],
+      "meaningAr": "قهري؛ لا يمكن مقاومته",
+      "example": "He is a compulsive gambler."
+    },
+    {
+      "word": "deliberate",
+      "forms": [
+        "deliberately"
+      ],
+      "meaningAr": "متعمَّد؛ مدروس",
+      "example": "She made a deliberate choice to quit social media."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the business model of most free apps, according to the text?",
+      "options": [
+        "Selling user data to governments",
+        "Keeping users engaged longer to sell more advertising",
+        "Charging monthly fees"
+      ],
+      "answer": "Keeping users engaged longer to sell more advertising"
+    },
+    {
+      "question": "Which design technique is compared to gambling?",
+      "options": [
+        "Infinite scroll",
+        "Autoplay",
+        "Unpredictable notifications"
+      ],
+      "answer": "Unpredictable notifications"
+    },
+    {
+      "question": "What does the text say about the \"goldfish\" claim?",
+      "options": [
+        "It is scientifically proven",
+        "It is poorly supported by evidence",
+        "It applies only to children"
+      ],
+      "answer": "It is poorly supported by evidence"
+    },
+    {
+      "question": "What do some people argue about individual willpower?",
+      "options": [
+        "It is enough to solve the problem",
+        "It cannot reasonably compete with teams of engineers",
+        "It is increasing"
+      ],
+      "answer": "It cannot reasonably compete with teams of engineers"
+    }
+  ],
+  "prompts": [
+    "How many times a day do you think you check your phone? Is it ever compulsive?",
+    "What are the biggest distractions in your daily life? Has your attention span changed?",
+    "Should companies be allowed to monetize our attention without limits? What deliberate changes could you make to use technology better?"
+  ]
+}

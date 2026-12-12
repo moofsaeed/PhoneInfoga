@@ -1,0 +1,96 @@
+{
+  "id": "c1-privacy-or-security",
+  "level": "C1",
+  "book": 2,
+  "order": 7,
+  "title": "Privacy or Security?",
+  "titleAr": "الخصوصية أم الأمن؟",
+  "text": "Following major terrorist attacks in the early 2000s, many governments dramatically expanded their surveillance powers. Security agencies gained access to phone records, internet communications and financial transactions, often with limited public debate. Two decades later, the balance between privacy and security remains one of the most contested questions in democratic societies.\n\nProponents of expanded surveillance argue that, in an age of encrypted communication and global networks, intelligence agencies require extensive powers to prevent attacks, organized crime and the exploitation of children. Had certain warning signs been detected earlier, they contend, some atrocities might have been prevented. For many citizens, moreover, the trade-off appears acceptable: if one has nothing to hide, the argument goes, one has nothing to fear.\n\nCritics consider this reasoning dangerously simplistic. Privacy, they argue, is not merely about concealing wrongdoing; it is a precondition for freedom of thought, association and expression. People who know they are being watched tend to censor themselves, avoiding controversial topics or legitimate political activity. Furthermore, surveillance systems established for one purpose are frequently extended to others. Data collected to combat terrorism may later be used against journalists, activists or minorities. The revelations made by Edward Snowden in 2013 demonstrated that mass collection of citizens' data had occurred far beyond what most people had imagined.\n\nThe key distinction, many legal experts suggest, lies between targeted and mass surveillance. Investigating a specific suspect, authorized by a judicial warrant and subject to independent review, is widely regarded as legitimate. Collecting data on entire populations indiscriminately is far harder to justify.\n\nIf democratic societies were to abandon these safeguards, they would risk becoming more vulnerable, not less, since the tools built to protect citizens could be turned against them. Any intrusive measure should therefore be necessary, proportionate and subject to meaningful oversight.\n\nSecurity and privacy are not simply opposing values. A society that sacrifices one entirely is unlikely to enjoy much of the other.",
+  "words": [
+    {
+      "word": "trade-off",
+      "forms": [
+        "trade-offs"
+      ],
+      "meaningAr": "مقايضة (التنازل عن شيء مقابل آخر)",
+      "example": "There is a trade-off between speed and quality."
+    },
+    {
+      "word": "intrusive",
+      "forms": [
+        "intrude",
+        "intrusion"
+      ],
+      "meaningAr": "متطفّل؛ يتدخّل في الخصوصية",
+      "example": "The questions were too intrusive."
+    },
+    {
+      "word": "safeguard",
+      "forms": [
+        "safeguards",
+        "safeguarded"
+      ],
+      "meaningAr": "ضمانة؛ إجراء حماية",
+      "example": "The law includes safeguards against abuse."
+    },
+    {
+      "word": "warrant",
+      "forms": [
+        "warrants"
+      ],
+      "meaningAr": "أمر قضائي (بالتفتيش أو القبض)",
+      "example": "The police needed a warrant to search the house."
+    },
+    {
+      "word": "proportionate",
+      "forms": [
+        "disproportionate"
+      ],
+      "meaningAr": "متناسب",
+      "example": "The punishment should be proportionate to the crime."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What happened after major terrorist attacks in the early 2000s?",
+      "options": [
+        "Surveillance was banned",
+        "Many governments expanded their surveillance powers",
+        "Privacy laws became stricter"
+      ],
+      "answer": "Many governments expanded their surveillance powers"
+    },
+    {
+      "question": "Why do critics say privacy matters beyond hiding wrongdoing?",
+      "options": [
+        "It saves money",
+        "It is a precondition for freedom of thought, association and expression",
+        "It helps the police"
+      ],
+      "answer": "It is a precondition for freedom of thought, association and expression"
+    },
+    {
+      "question": "What did Edward Snowden's revelations show?",
+      "options": [
+        "Surveillance had stopped",
+        "Mass collection of citizens' data had gone far beyond what people imagined",
+        "Terrorists use social media"
+      ],
+      "answer": "Mass collection of citizens' data had gone far beyond what people imagined"
+    },
+    {
+      "question": "What distinction do many legal experts emphasize?",
+      "options": [
+        "Between old and new technology",
+        "Between targeted surveillance with a warrant and mass surveillance",
+        "Between rich and poor countries"
+      ],
+      "answer": "Between targeted surveillance with a warrant and mass surveillance"
+    }
+  ],
+  "prompts": [
+    "Would you accept more surveillance in exchange for greater security? Where is the trade-off acceptable?",
+    "Do you agree that \"if you have nothing to hide, you have nothing to fear\"? Why?",
+    "Which surveillance measures seem intrusive to you? What safeguards should exist, and when should police need a warrant? What makes a measure proportionate?"
+  ]
+}

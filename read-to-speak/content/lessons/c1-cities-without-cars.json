@@ -1,0 +1,88 @@
+{
+  "id": "c1-cities-without-cars",
+  "level": "C1",
+  "book": 2,
+  "order": 1,
+  "title": "Cities Without Cars",
+  "titleAr": "مدن بلا سيارات",
+  "text": "For most of the twentieth century, cities were redesigned around the automobile. Highways cut through neighborhoods, parking lots replaced public squares, and walking became, in many places, an act of endurance. Today, a growing number of cities are asking whether that bargain was worth it, and some are beginning to reverse it.\n\nConsider the evidence. In Oslo, Ghent and Pontevedra, city centers have been made largely car-free, with dramatic results: lower air pollution, fewer traffic deaths and, contrary to shopkeepers' fears, thriving local businesses. Pedestrians, it turns out, linger and spend more than drivers who must find parking. Paris has converted riverside highways into parks and is adding hundreds of kilometers of cycle lanes.\n\nWhy does this matter? Because the car-dependent model carries enormous hidden costs. Urban sprawl forces residents to drive for every errand, consuming land, time and fuel. Space devoted to parking, sometimes a third of a city center, could instead house homes, trees and playgrounds. Above all, cities built for cars are rarely livable for children, the elderly or anyone unable to drive.\n\nCritics raise legitimate objections. In hot climates such as the Gulf, walking or cycling for much of the year can be genuinely difficult. Car restrictions without good alternatives can penalize low-income workers who commute from distant suburbs.\n\nYet these are arguments for doing it well, not for doing nothing. Shaded walkways, air-conditioned stations and reliable transit can transform what is possible. Riyadh's new metro and Dubai's expanding network show that Gulf cities are already investing in alternatives.\n\nImagine a city where children walk to school safely, where streets are places to meet rather than merely pass through. That is not nostalgia; it is a choice. Cities that reclaim their streets from traffic are not going backwards. They are rediscovering what cities are for.",
+  "words": [
+    {
+      "word": "car-free",
+      "forms": [],
+      "meaningAr": "خالٍ من السيارات",
+      "example": "The old town is a car-free zone."
+    },
+    {
+      "word": "livable",
+      "forms": [],
+      "meaningAr": "صالح للعيش؛ مريح للسكن",
+      "example": "Vienna is often named the most livable city."
+    },
+    {
+      "word": "sprawl",
+      "forms": [],
+      "meaningAr": "الامتداد العمراني العشوائي",
+      "example": "Urban sprawl has destroyed farmland."
+    },
+    {
+      "word": "reclaim",
+      "forms": [
+        "reclaims",
+        "reclaimed",
+        "reclaiming"
+      ],
+      "meaningAr": "يستعيد",
+      "example": "Residents reclaimed the empty lot as a garden."
+    },
+    {
+      "word": "transit",
+      "forms": [],
+      "meaningAr": "النقل العام",
+      "example": "The city is investing in public transit."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What happened to businesses in car-free city centers, according to the text?",
+      "options": [
+        "Many closed",
+        "They thrived, contrary to shopkeepers' fears",
+        "They moved to the suburbs"
+      ],
+      "answer": "They thrived, contrary to shopkeepers' fears"
+    },
+    {
+      "question": "What hidden cost of car-dependent cities is mentioned?",
+      "options": [
+        "Higher salaries",
+        "Sprawl and large areas devoted to parking",
+        "Fewer jobs"
+      ],
+      "answer": "Sprawl and large areas devoted to parking"
+    },
+    {
+      "question": "What legitimate objection do critics raise for the Gulf?",
+      "options": [
+        "Cars are cheap",
+        "Walking or cycling can be difficult in hot climates",
+        "People prefer taxis"
+      ],
+      "answer": "Walking or cycling can be difficult in hot climates"
+    },
+    {
+      "question": "What does the writer conclude about reclaiming streets?",
+      "options": [
+        "It is nostalgic",
+        "Cities are rediscovering what they are for",
+        "It is too expensive"
+      ],
+      "answer": "Cities are rediscovering what they are for"
+    }
+  ],
+  "prompts": [
+    "Would you like to live in a car-free city center? Why or why not?",
+    "How livable is your city for children and elderly people?",
+    "What would help people in your city reduce sprawl and rely more on transit? Which spaces would you reclaim from cars?"
+  ]
+}

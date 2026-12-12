@@ -1,0 +1,91 @@
+{
+  "id": "c1-is-a-degree-still-worth-it",
+  "level": "C1",
+  "book": 2,
+  "order": 5,
+  "title": "Is a Degree Still Worth It?",
+  "titleAr": "هل ما زالت الشهادة الجامعية تستحق؟",
+  "text": "For generations, a university degree has been regarded as the surest path to a stable, respectable career. In much of the Arab world, the prestige attached to certain fields, medicine and engineering above all, has shaped family expectations and individual ambitions alike. Yet rising costs, graduate unemployment and rapid technological change are prompting a reassessment. Is a degree still worth it?\n\nMeasured purely in financial terms, the answer is, on average, yes. Graduates in most countries earn considerably more over their lifetimes than non-graduates, and they are less likely to be unemployed. That is to say, the return on investment for higher education remains positive overall.\n\nAverages, however, conceal enormous variation. Returns depend heavily on the subject studied, the institution attended and the labor market of the country concerned. In several Arab countries, graduate unemployment is paradoxically higher than unemployment among those with less education, suggesting a mismatch between what universities produce and what employers need.\n\nMeanwhile, alternatives are gaining credibility. Vocational training in fields such as electrical engineering, healthcare and advanced manufacturing can lead to well-paid, secure employment, often more quickly and cheaply than a degree. In Germany and Switzerland, a respected apprenticeship system has long offered young people a route into skilled work that carries little social stigma. Some major technology companies have dropped degree requirements for certain roles, prioritizing demonstrable skills over formal qualifications.\n\nIn other words, the question is not whether degrees have value, but whether they are the right choice for everyone. A credential signals certain abilities to employers, but it is no guarantee of competence or success.\n\nPerhaps the wisest approach is to evaluate education as one would any significant investment: by considering costs, likely outcomes and personal aptitude, rather than defaulting to the path that society regards as most prestigious.",
+  "words": [
+    {
+      "word": "credential",
+      "forms": [
+        "credentials"
+      ],
+      "meaningAr": "مؤهّل؛ شهادة تثبت الكفاءة",
+      "example": "Employers checked her credentials carefully."
+    },
+    {
+      "word": "vocational",
+      "forms": [],
+      "meaningAr": "مهني؛ تدريب على مهنة",
+      "example": "He attended a vocational school for mechanics."
+    },
+    {
+      "word": "prestige",
+      "forms": [
+        "prestigious"
+      ],
+      "meaningAr": "المكانة الرفيعة؛ الهيبة",
+      "example": "Medicine has great prestige in our society."
+    },
+    {
+      "word": "return on investment",
+      "forms": [],
+      "meaningAr": "العائد على الاستثمار",
+      "example": "The return on investment for this project is high."
+    },
+    {
+      "word": "apprenticeship",
+      "forms": [
+        "apprenticeships",
+        "apprentice"
+      ],
+      "meaningAr": "التلمذة المهنية؛ تدريب على رأس العمل",
+      "example": "He did a four-year apprenticeship as an electrician."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "On average, is a degree financially worth it, according to the text?",
+      "options": [
+        "No",
+        "Yes, graduates earn more over their lifetimes",
+        "Only in medicine"
+      ],
+      "answer": "Yes, graduates earn more over their lifetimes"
+    },
+    {
+      "question": "What paradox exists in several Arab countries?",
+      "options": [
+        "Degrees are free",
+        "Graduate unemployment is higher than among less educated people",
+        "There are too few universities"
+      ],
+      "answer": "Graduate unemployment is higher than among less educated people"
+    },
+    {
+      "question": "What do Germany and Switzerland have, according to the text?",
+      "options": [
+        "Free degrees for all",
+        "A respected apprenticeship system",
+        "No vocational training"
+      ],
+      "answer": "A respected apprenticeship system"
+    },
+    {
+      "question": "What does the writer suggest?",
+      "options": [
+        "Everyone should go to university",
+        "Evaluate education like an investment: costs, outcomes and aptitude",
+        "Nobody needs a degree"
+      ],
+      "answer": "Evaluate education like an investment: costs, outcomes and aptitude"
+    }
+  ],
+  "prompts": [
+    "Was your degree, or the degree you want, a good return on investment?",
+    "Is vocational training respected in your society? Would you consider an apprenticeship?",
+    "Why do some fields carry more prestige than others? Do employers value credentials more than skills?"
+  ]
+}

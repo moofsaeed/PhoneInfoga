@@ -1,0 +1,90 @@
+{
+  "id": "c1-should-zoos-exist",
+  "level": "C1",
+  "book": 1,
+  "order": 7,
+  "title": "Should Zoos Exist?",
+  "titleAr": "هل يجب أن توجد حدائق الحيوان؟",
+  "text": "It is the image of a lion pacing endlessly behind glass that troubles many visitors to zoos. For animal rights advocates, such scenes are evidence that zoos, however modern, remain prisons. For their defenders, zoos are vital arks in an age of extinction. Which view holds up to scrutiny?\n\nWhat critics object to above all is captivity itself. Wild animals, they argue, evolved to roam vast territories, hunt and live in complex social groups; no enclosure, however large, can replicate this. Studies have documented repetitive, stress-related behaviors in some captive species, particularly elephants, large carnivores and marine mammals such as orcas. Moreover, critics contend that many zoos prioritize entertainment and ticket sales over animal welfare.\n\nSupporters, however, emphasize conservation. Accredited zoos participate in breeding programs for endangered species, some of which would otherwise have disappeared entirely. The Arabian oryx is a striking example: hunted to extinction in the wild by the early 1970s, it was saved through captive breeding and successfully reintroduced to Oman, Saudi Arabia and the UAE. Zoos also fund field research and protect habitats, and they introduce millions of children to animals they would never otherwise encounter.\n\nIt is precisely this tension that has led to calls for reform rather than abolition. Many experts argue that zoos should specialize in species that genuinely benefit from conservation programs and adapt well to captivity, while phasing out those that suffer most, such as elephants and orcas. Larger, more natural enclosures, and partnerships with wildlife sanctuaries, represent further steps forward.\n\nThe real question, perhaps, is not whether zoos should exist, but what kind of zoos deserve to. What matters is whether an institution exists primarily for the animals or for the audience.",
+  "words": [
+    {
+      "word": "captivity",
+      "forms": [
+        "captive"
+      ],
+      "meaningAr": "الأسر (حبس الحيوانات)",
+      "example": "The tiger was born in captivity."
+    },
+    {
+      "word": "conservation",
+      "forms": [],
+      "meaningAr": "الحفاظ على البيئة والكائنات",
+      "example": "The group works on the conservation of turtles."
+    },
+    {
+      "word": "enclosure",
+      "forms": [
+        "enclosures"
+      ],
+      "meaningAr": "حظيرة؛ مكان مسوّر للحيوانات",
+      "example": "The bears have a large enclosure with a pool."
+    },
+    {
+      "word": "endangered",
+      "forms": [],
+      "meaningAr": "مهدَّد بالانقراض",
+      "example": "The Arabian leopard is an endangered species."
+    },
+    {
+      "word": "habitat",
+      "forms": [
+        "habitats"
+      ],
+      "meaningAr": "موطن طبيعي",
+      "example": "Many animals are losing their natural habitat."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What do critics object to above all?",
+      "options": [
+        "The cost of tickets",
+        "Captivity itself",
+        "The food given to animals"
+      ],
+      "answer": "Captivity itself"
+    },
+    {
+      "question": "Which animals show stress-related behaviors, according to studies?",
+      "options": [
+        "Small birds",
+        "Elephants, large carnivores and orcas",
+        "Insects"
+      ],
+      "answer": "Elephants, large carnivores and orcas"
+    },
+    {
+      "question": "How was the Arabian oryx saved?",
+      "options": [
+        "By banning tourism",
+        "Through captive breeding and reintroduction",
+        "By moving it to Africa"
+      ],
+      "answer": "Through captive breeding and reintroduction"
+    },
+    {
+      "question": "What do many experts call for?",
+      "options": [
+        "Closing all zoos",
+        "Reform, including phasing out species that suffer most",
+        "Building more zoos"
+      ],
+      "answer": "Reform, including phasing out species that suffer most"
+    }
+  ],
+  "prompts": [
+    "Do you enjoy visiting zoos? How do you feel about animals in captivity?",
+    "Should zoos focus on conservation rather than entertainment?",
+    "Which endangered animals in your region need protection? Is a large enclosure an acceptable substitute for a natural habitat?"
+  ]
+}

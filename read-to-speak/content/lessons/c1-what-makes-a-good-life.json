@@ -1,0 +1,96 @@
+{
+  "id": "c1-what-makes-a-good-life",
+  "level": "C1",
+  "book": 2,
+  "order": 10,
+  "title": "What Makes a Good Life?",
+  "titleAr": "ما الذي يجعل الحياة طيبة؟",
+  "text": "Throughout this course, we have read about work and money, technology and tradition, cities and the planet. Beneath many of these discussions lies an older question, one that philosophers, religious thinkers and ordinary people have asked for millennia: what makes a life truly good?\n\nAncient philosophy offers one influential answer. Aristotle distinguished between pleasure and what he called eudaimonia, often translated as \"flourishing\": a life lived in accordance with virtue, in which a person develops their capacities and acts well towards others. Happiness, in this view, is not a feeling but an activity, cultivated through character over a lifetime. Islamic tradition, likewise, links the good life to moral conduct, self-discipline and service to others, alongside gratitude for what one has been given.\n\nModern research echoes many of these insights. The Harvard Study of Adult Development, which has followed participants for over eighty years, concluded that the quality of close relationships was among the strongest predictors of long-term health and happiness, more so than wealth or fame. Psychologists have found that practicing gratitude is associated with greater wellbeing, and that a sense of meaning, rather than constant pleasure, sustains people through difficulty.\n\nAwareness of mortality may also play a role. Hospice workers frequently report that dying patients regret not having lived according to their own values, not having expressed their feelings, or having worked at the expense of family. Far from being morbid, reflecting on the limits of life can clarify priorities.\n\nNone of this offers a universal formula. A good life for one person may look very different for another. Yet certain themes recur across cultures and centuries: meaningful relationships, purposeful activity, integrity and an appreciation of the present.\n\nPerhaps wisdom lies not in finding a final answer, but in continuing to ask the question honestly, and in allowing the answer to shape how we live each day.",
+  "words": [
+    {
+      "word": "virtue",
+      "forms": [
+        "virtues"
+      ],
+      "meaningAr": "فضيلة",
+      "example": "Patience is a virtue."
+    },
+    {
+      "word": "gratitude",
+      "forms": [
+        "grateful"
+      ],
+      "meaningAr": "الامتنان؛ الشكر",
+      "example": "She expressed her gratitude to the doctors."
+    },
+    {
+      "word": "wisdom",
+      "forms": [
+        "wise"
+      ],
+      "meaningAr": "الحكمة",
+      "example": "My grandmother's wisdom guided our family."
+    },
+    {
+      "word": "mortality",
+      "forms": [
+        "mortal"
+      ],
+      "meaningAr": "الفناء؛ كون الإنسان فانيًا؛ معدّل الوفيات",
+      "example": "Illness made him think about his own mortality."
+    },
+    {
+      "word": "flourish",
+      "forms": [
+        "flourishes",
+        "flourished",
+        "flourishing"
+      ],
+      "meaningAr": "يزدهر؛ ينمو بقوة",
+      "example": "Children flourish when they feel loved."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How did Aristotle view happiness?",
+      "options": [
+        "As a pleasant feeling",
+        "As an activity: a life lived in accordance with virtue",
+        "As wealth and status"
+      ],
+      "answer": "As an activity: a life lived in accordance with virtue"
+    },
+    {
+      "question": "What did the Harvard Study of Adult Development conclude?",
+      "options": [
+        "Wealth predicts happiness best",
+        "The quality of close relationships was among the strongest predictors",
+        "Fame brings long life"
+      ],
+      "answer": "The quality of close relationships was among the strongest predictors"
+    },
+    {
+      "question": "What do hospice workers report about dying patients' regrets?",
+      "options": [
+        "They wished they had worked more",
+        "They regretted not living by their values or working at the expense of family",
+        "They had no regrets"
+      ],
+      "answer": "They regretted not living by their values or working at the expense of family"
+    },
+    {
+      "question": "What does the writer suggest wisdom lies in?",
+      "options": [
+        "Finding one final answer",
+        "Continuing to ask the question honestly and letting it shape how we live",
+        "Following other people's advice"
+      ],
+      "answer": "Continuing to ask the question honestly and letting it shape how we live"
+    }
+  ],
+  "prompts": [
+    "What do you think makes a life truly good?",
+    "What are you most grateful for? Does gratitude change how you feel?",
+    "Which virtues do you admire most in other people? Does thinking about mortality help us flourish, and where do you find wisdom?"
+  ]
+}

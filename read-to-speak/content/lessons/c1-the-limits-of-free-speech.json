@@ -1,0 +1,100 @@
+{
+  "id": "c1-the-limits-of-free-speech",
+  "level": "C1",
+  "book": 1,
+  "order": 10,
+  "title": "The Limits of Free Speech",
+  "titleAr": "حدود حرية التعبير",
+  "text": "Freedom of expression is widely regarded as a cornerstone of open societies. It enables citizens to criticize those in power, exposes wrongdoing and allows ideas to be tested through debate. Yet virtually every society places some limits on speech. The question, therefore, is not whether limits should exist, but where they should be drawn.\n\nThe classic liberal position, articulated by John Stuart Mill in the nineteenth century, holds that individual liberty should be restricted only to prevent harm to others. Under this principle, speech that merely offends is protected, since a free society must tolerate opinions that many find objectionable. Mill argued, moreover, that even false opinions have value, because confronting them strengthens our understanding of the truth.\n\nCritics, however, contend that the distinction between offense and harm is less clear than Mill suggested. Hate speech targeting people for their ethnicity, religion or other characteristics may not cause physical injury, yet it can contribute to discrimination, exclude minorities from public life and, in extreme cases, precede violence. Many legal systems therefore prohibit incitement to hatred, while others, notably the United States, offer broad constitutional protection to most expression.\n\nCultural context plays a significant role. Societies differ in how they balance individual liberty against communal values, religious sensitivities and social harmony. Deliberate provocation, such as insulting sacred symbols, may be considered legitimate expression in one country and a serious offense in another.\n\nThe digital age has intensified these dilemmas. Private platforms now make decisions affecting billions of users, often through opaque processes. Who should determine what is acceptable: governments, corporations or users themselves?\n\nPerhaps the most defensible position combines a strong presumption in favor of free expression with narrowly defined, transparently applied exceptions. Restrictions should be precise, proportionate and subject to independent oversight, lest the power to silence harmful speech become a power to silence dissent.",
+  "words": [
+    {
+      "word": "hate speech",
+      "forms": [],
+      "meaningAr": "خطاب الكراهية",
+      "example": "The law bans hate speech against minorities."
+    },
+    {
+      "word": "offend",
+      "forms": [
+        "offends",
+        "offended",
+        "offending",
+        "offense",
+        "offensive"
+      ],
+      "meaningAr": "يسيء إلى؛ يجرح مشاعر",
+      "example": "I'm sorry; I didn't mean to offend you."
+    },
+    {
+      "word": "liberty",
+      "forms": [
+        "liberties"
+      ],
+      "meaningAr": "الحرية",
+      "example": "People fought hard for their liberty."
+    },
+    {
+      "word": "tolerate",
+      "forms": [
+        "tolerates",
+        "tolerated",
+        "tolerating",
+        "tolerance"
+      ],
+      "meaningAr": "يتسامح مع؛ يتحمّل",
+      "example": "The school does not tolerate bullying."
+    },
+    {
+      "word": "provocation",
+      "forms": [
+        "provocations",
+        "provoke"
+      ],
+      "meaningAr": "استفزاز",
+      "example": "He reacted angrily to the provocation."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is Mill's principle about restricting liberty?",
+      "options": [
+        "Liberty should never be restricted",
+        "It should be restricted only to prevent harm to others",
+        "Only the government can decide"
+      ],
+      "answer": "It should be restricted only to prevent harm to others"
+    },
+    {
+      "question": "Why did Mill think even false opinions have value?",
+      "options": [
+        "They are entertaining",
+        "Confronting them strengthens our understanding of the truth",
+        "They are usually true in the end"
+      ],
+      "answer": "Confronting them strengthens our understanding of the truth"
+    },
+    {
+      "question": "How do critics view hate speech?",
+      "options": [
+        "As harmless offense",
+        "As something that can contribute to discrimination and even precede violence",
+        "As always legal"
+      ],
+      "answer": "As something that can contribute to discrimination and even precede violence"
+    },
+    {
+      "question": "What does the writer propose as most defensible?",
+      "options": [
+        "Banning all offensive speech",
+        "A strong presumption for free expression with narrow, transparent exceptions",
+        "Letting platforms decide everything"
+      ],
+      "answer": "A strong presumption for free expression with narrow, transparent exceptions"
+    }
+  ],
+  "prompts": [
+    "Where do you think the limits of free speech should be drawn?",
+    "Should societies tolerate opinions that offend many people? What about deliberate provocation?",
+    "How should hate speech be defined, and who should decide? Is liberty of expression more important than social harmony?"
+  ]
+}

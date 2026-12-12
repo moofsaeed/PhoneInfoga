@@ -1,0 +1,95 @@
+{
+  "id": "c1-can-money-buy-happiness",
+  "level": "C1",
+  "book": 1,
+  "order": 9,
+  "title": "Can Money Buy Happiness?",
+  "titleAr": "هل يشتري المال السعادة؟",
+  "text": "The question is as old as money itself, yet modern research has given it fresh precision. For decades, the prevailing answer was based on a famous 2010 study by psychologist Daniel Kahneman and economist Angus Deaton. They found that emotional wellbeing rose with income up to approximately seventy-five thousand dollars a year in the United States, beyond which it appeared to level off. Above this threshold, it seemed, additional affluence brought little additional happiness.\n\nMore recent research has complicated this picture. A 2021 study by Matthew Killingsworth, using real-time data from tens of thousands of participants, found that wellbeing continued to rise with income well beyond the earlier threshold. Subsequent collaboration between the researchers suggested that, for most people, happiness does keep increasing with income, while for an unhappy minority, it plateaus. It may be, then, that money relieves misery more reliably than it creates joy.\n\nHow money is spent may matter as much as how much one has. Studies suggest that spending on experiences, such as travel or shared meals, tends to produce more lasting satisfaction than spending on possessions. Spending on others, from gifts to charitable donations, appears to boost happiness more than spending on oneself. Buying time, by paying for services that free up hours, also seems to improve wellbeing.\n\nMaterialism, by contrast, is consistently associated with lower contentment. People who place great value on wealth and possessions tend to report less satisfaction, perhaps because there is always someone with more, and because material goals can crowd out relationships.\n\nPhilosophical traditions, from Aristotle to Islamic ethics, have long distinguished between pleasure and deeper fulfillment derived from purpose and virtue. Money, it seems, can buy comfort and security. Whether it can buy meaning is another question entirely.",
+  "words": [
+    {
+      "word": "affluence",
+      "forms": [
+        "affluent"
+      ],
+      "meaningAr": "الثراء؛ الرخاء",
+      "example": "The affluence of the city is clear from its buildings."
+    },
+    {
+      "word": "contentment",
+      "forms": [
+        "content"
+      ],
+      "meaningAr": "القناعة؛ الرضا",
+      "example": "She found contentment in a simple life."
+    },
+    {
+      "word": "materialism",
+      "forms": [
+        "materialistic"
+      ],
+      "meaningAr": "المادية (حب الممتلكات)",
+      "example": "Many people worry about growing materialism."
+    },
+    {
+      "word": "fulfillment",
+      "forms": [
+        "fulfilling",
+        "fulfill"
+      ],
+      "meaningAr": "الشعور بالإنجاز والرضا العميق",
+      "example": "Teaching gives him a sense of fulfillment."
+    },
+    {
+      "word": "threshold",
+      "forms": [
+        "thresholds"
+      ],
+      "meaningAr": "عتبة؛ حدّ فاصل",
+      "example": "Your income must be below a certain threshold."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Kahneman and Deaton find in 2010?",
+      "options": [
+        "Money has no effect on happiness",
+        "Wellbeing rose with income up to about $75,000, then seemed to level off",
+        "Rich people are always unhappier"
+      ],
+      "answer": "Wellbeing rose with income up to about $75,000, then seemed to level off"
+    },
+    {
+      "question": "What did Killingsworth's 2021 study find?",
+      "options": [
+        "The threshold was lower",
+        "Wellbeing continued to rise beyond the earlier threshold",
+        "Income doesn't matter at all"
+      ],
+      "answer": "Wellbeing continued to rise beyond the earlier threshold"
+    },
+    {
+      "question": "Which kind of spending tends to produce more lasting satisfaction?",
+      "options": [
+        "Spending on possessions",
+        "Spending on experiences and on others",
+        "Saving everything"
+      ],
+      "answer": "Spending on experiences and on others"
+    },
+    {
+      "question": "How is materialism associated with contentment?",
+      "options": [
+        "Positively",
+        "With lower contentment",
+        "Not at all"
+      ],
+      "answer": "With lower contentment"
+    }
+  ],
+  "prompts": [
+    "Do you think money can buy happiness? Up to what threshold?",
+    "What has brought you more contentment: experiences or possessions?",
+    "Is materialism increasing in your society? Where do you find real fulfillment, and how does affluence change people?"
+  ]
+}

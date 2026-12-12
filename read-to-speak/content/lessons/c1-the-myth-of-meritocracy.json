@@ -1,0 +1,95 @@
+{
+  "id": "c1-the-myth-of-meritocracy",
+  "level": "C1",
+  "book": 1,
+  "order": 2,
+  "title": "The Myth of Meritocracy",
+  "titleAr": "أسطورة الجدارة",
+  "text": "Meritocracy, the idea that rewards should be distributed according to talent and effort rather than birth, is among the most attractive principles of modern societies. Its appeal is easy to understand: it promises fairness, and it suggests that success is deserved. Yet a growing body of research questions whether genuine meritocracy has ever existed.\n\nThe central difficulty lies in the starting line. Children born into wealthy families benefit from private tutoring, extracurricular activities, professional networks and, crucially, the financial security to take risks. Such privilege is rarely visible to those who possess it. Consequently, achievements that appear to reflect individual merit often reflect accumulated advantage. Studies in several countries show that a child's family income remains one of the strongest predictors of their future earnings.\n\nSocial mobility, the ability to move between economic classes, has stagnated or declined in many developed economies since the 1980s. Rising inequality compounds the problem: when the gap between top and bottom widens, the cost of falling behind increases, and wealthy parents invest ever more heavily in securing their children's position.\n\nThe philosopher Michael Sandel argues that meritocratic thinking carries a moral cost as well. If the successful attribute their position entirely to their own efforts, they may come to view those who struggle as deserving their fate. This belief, he suggests, breeds arrogance among winners and resentment among those left behind.\n\nNone of this implies that effort is irrelevant or that talent should go unrewarded. Rather, it suggests that a fairer society requires investment in early education, healthcare and opportunity, so that the race begins closer to equal. Recognizing the role of luck is not an insult to the successful; it is an acknowledgment of reality.",
+  "words": [
+    {
+      "word": "merit",
+      "forms": [
+        "meritocracy",
+        "meritocratic"
+      ],
+      "meaningAr": "الجدارة؛ الاستحقاق",
+      "example": "Promotions should be based on merit."
+    },
+    {
+      "word": "privilege",
+      "forms": [
+        "privileged"
+      ],
+      "meaningAr": "امتياز؛ ميزة غير متاحة للجميع",
+      "example": "Education is a right, not a privilege."
+    },
+    {
+      "word": "inequality",
+      "forms": [
+        "inequalities"
+      ],
+      "meaningAr": "عدم المساواة",
+      "example": "Income inequality is growing in many countries."
+    },
+    {
+      "word": "mobility",
+      "forms": [],
+      "meaningAr": "الحراك (الاجتماعي أو الاقتصادي)",
+      "example": "Education increases social mobility."
+    },
+    {
+      "word": "attribute",
+      "forms": [
+        "attributes",
+        "attributed",
+        "attributing"
+      ],
+      "meaningAr": "ينسب (شيئًا إلى سبب)",
+      "example": "He attributes his success to hard work."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the \"central difficulty\" with meritocracy, according to the text?",
+      "options": [
+        "Talent cannot be measured",
+        "People start from very different positions",
+        "Effort is not rewarded"
+      ],
+      "answer": "People start from very different positions"
+    },
+    {
+      "question": "What do studies show about family income?",
+      "options": [
+        "It has no effect on future earnings",
+        "It is one of the strongest predictors of future earnings",
+        "It matters only in poor countries"
+      ],
+      "answer": "It is one of the strongest predictors of future earnings"
+    },
+    {
+      "question": "What moral cost does Michael Sandel describe?",
+      "options": [
+        "People stop working hard",
+        "Winners may see strugglers as deserving their fate",
+        "Governments spend too much"
+      ],
+      "answer": "Winners may see strugglers as deserving their fate"
+    },
+    {
+      "question": "What does the writer suggest a fairer society requires?",
+      "options": [
+        "Abolishing rewards for talent",
+        "Investment in early education, healthcare and opportunity",
+        "Higher taxes on everyone"
+      ],
+      "answer": "Investment in early education, healthcare and opportunity"
+    }
+  ],
+  "prompts": [
+    "Do you think your society rewards merit fairly? Why or why not?",
+    "What privileges have helped you, or people you know, succeed?",
+    "Is social mobility possible in your country today? To what do you attribute your own achievements, and how can inequality be reduced?"
+  ]
+}
