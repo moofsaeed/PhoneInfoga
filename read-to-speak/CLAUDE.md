@@ -1,0 +1,41 @@
+# Project guide for AI coding agents
+
+Read `AGENTS.md` first. It holds the Next.js 16 rule: read the guide in `node_modules/next/dist/docs/` before you use an API.
+
+## What this is
+
+"اقرأ لتتكلم / Read to Speak" is an English-speaking course for Arabic-speaking adults, A2 → C1. It has 6 levels, and each level has 2 books.
+
+Every lesson is one study session in six steps:
+- input: `listen`, `shadow`, `read`, `words`;
+- output: `speak` (AI correction) and `chat` (AI study partner).
+
+A word tracking grid sits beside the steps. It fills itself when the learner uses a target word in `speak` or `chat`.
+
+The product's one rule: **every new word is used in speech in the same session.**
+
+## Stack
+
+- Next.js 16 App Router (`cacheComponents` on), React 19, TypeScript strict, Tailwind v4, zod 4.
+- **AI:** only through `src/lib/ai/index.ts`. It is server-only. Its two providers are the Anthropic SDK and any OpenAI-compatible server.
+- **Speech:** the browser's Web Speech API, in `src/hooks/use-tts.ts` and `src/hooks/use-speech-recognition.ts`.
+- **Progress:** `src/lib/progress/store.ts`, through the hook in `src/hooks/use-progress.ts`. It is kept in localStorage behind a replaceable `ProgressStorage` adapter (`setProgressStorage`). Supabase plugs in there in phase 2, using `supabase/schema.sql`.
+
+## Conventions
+
+- **Language and direction:** the UI is Arabic, `dir="rtl"`. English learning text uses the `.en` class (LTR, Inter font). Headings use the display font (Space Grotesk).
+- **Colours:** use only the CSS variables in `src/app/globals.css`, through Tailwind:
+  - `ground`, `surface`, `surface-2`, `ink`, `muted`, `line`;
+  - `accent`, `accent-ink`, `accent-soft`;
+  - `success`, `success-soft`, `danger`, `danger-soft`.
+
+  Every colour must work in both the light and the dark theme. Hot pink (`accent`) is the only accent.
+- **Accessibility:** touch targets are at least 44px (`.btn`, `min-h-11`). Keep focus visible and respect `prefers-reduced-motion`.
+- **Lessons:** JSON files in `content/lessons/`, checked by `LessonSchema` in `src/lib/lesson-schema.ts`. The schema also checks that every target word appears in the passage. The file name must equal the lesson `id`.
+  - After you add or edit a file, run `npm run lessons:index`.
+  - Never edit `src/content/lessons.generated.ts` by hand.
+  - To generate a lesson: `npm run lesson:new -- --level B1 --book 1 --title "…" [--topic "…"] [--order N] [--force]`.
+- **AI prompts:** all of them live in `src/lib/ai/prompts.ts`.
+- **API routes:** they read input through `readJson` in `src/lib/api.ts` (zod, size cap, Arabic errors). They look lessons up on the server, and trust client text only as the learner's own answer.
+- **Secrets stay on the server.** The AI module imports `server-only`. Never add `NEXT_PUBLIC_` to a key.
+- **Before finishing any change:** run `npm run check` (lint, typecheck, build). For UI changes, also open the page in a browser at phone width.
