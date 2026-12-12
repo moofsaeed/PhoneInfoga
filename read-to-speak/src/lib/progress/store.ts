@@ -1,0 +1,162 @@
+import { z } from "zod";
+
+/**
+ * Learner progress lives behind a tiny storage adapter. Today it is localStorage;
+ * to sync with Supabase later, implement `ProgressStorage` (load/save/subscribe)
+ * and pass it to `setProgressStorage` once at startup. Components never touch
+ * storage directly: they use the hooks in `src/hooks/use-progress.ts`.
+ */
+
+export const STEP_IDS = ["listen", "shadow", "read", "words", "speak", "chat"] as const;
+export type StepId = (typeof STEP_IDS)[number];
+
+export const SQUARES_PER_WORD = 5;
+export const MAX_SAVED_CHAT = 40;
+
+const ChatMessageSchema = z.object({ role: z.enum(["user", "assistant"]), content: z.string().max(4000) });
+export type ChatMessage = z.infer<typeof ChatMessageSchema>;
+
+const LessonProgressSchema = z.object({
+  steps: z.partialRecord(z.enum(STEP_IDS), z.boolean()).catch({}),
+  currentStep: z.number().int().min(0).max(STEP_IDS.length - 1).catch(0),
+  wordUses: z.record(z.string(), z.number().int().min(0).max(SQUARES_PER_WORD)).catch({}),
+  shadowDone: z.array(z.number().int().min(0)).catch([]),
+  quizAnswers: z.record(z.string(), z.string()).catch({}),
+  chat: z.array(ChatMessageSchema).max(MAX_SAVED_CHAT).catch([]),
+  updatedAt: z.number().catch(0),
+});
+export type LessonProgress = z.infer<typeof LessonProgressSchema>;
+
+const ProgressStateSchema = z.object({
+  version: z.literal(1),
+  lessons: z.record(z.string(), LessonProgressSchema),
+});
+export type ProgressState = z.infer<typeof ProgressStateSchema>;
+
+export const EMPTY_LESSON: LessonProgress = Object.freeze({
+  steps: {},
+  currentStep: 0,
+  wordUses: {},
+  shadowDone: [],
+  quizAnswers: {},
+  chat: [],
+  updatedAt: 0,
+}) as LessonProgress;
+
+const EMPTY_STATE: ProgressState = Object.freeze({ version: 1, lessons: {} }) as ProgressState;
+
+export interface ProgressStorage {
+  load(): unknown;
+  save(state: ProgressState): void;
+  /** Optional: notify when data changed elsewhere (another tab, a remote sync). */
+  subscribe?(onExternalChange: () => void): () => void;
+}
+
+const STORAGE_KEY = "iqra-progress-v1";
+
+export const localStorageAdapter: ProgressStorage = {
+  load() {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  },
+  save(state) {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch {
+      // Storage full or disabled (private mode): progress stays in memory for this visit.
+    }
+  },
+  subscribe(onExternalChange) {
+    const handler = (e: StorageEvent) => {
+      if (e.key === STORAGE_KEY) onExternalChange();
+    };
+    window.addEventListener("storage", handler);
+    return () => window.removeEventListener("storage", handler);
+  },
+};
+
+let storage: ProgressStorage = localStorageAdapter;
+let state: ProgressState | null = null;
+const listeners = new Set<() => void>();
+let unsubscribeStorage: (() => void) | null = null;
+
+function parse(raw: unknown): ProgressState {
+  const parsed = ProgressStateSchema.safeParse(raw);
+  return parsed.success ? parsed.data : { version: 1, lessons: {} };
+}
+
+function ensureLoaded(): ProgressState {
+  if (state === null) state = parse(storage.load());
+  return state;
+}
+
+function emit() {
+  for (const l of listeners) l();
+}
+
+export function setProgressStorage(next: ProgressStorage): void {
+  unsubscribeStorage?.();
+  storage = next;
+  state = null;
+  if (listeners.size) unsubscribeStorage = storage.subscribe?.(reloadFromStorage) ?? null;
+  emit();
+}
+
+function reloadFromStorage() {
+  state = parse(storage.load());
+  emit();
+}
+
+export function subscribe(listener: () => void): () => void {
+  listeners.add(listener);
+  if (listeners.size === 1) unsubscribeStorage = storage.subscribe?.(reloadFromStorage) ?? null;
+  return () => {
+    listeners.delete(listener);
+    if (listeners.size === 0) {
+      unsubscribeStorage?.();
+      unsubscribeStorage = null;
+    }
+  };
+}
+
+export function getSnapshot(): ProgressState {
+  return ensureLoaded();
+}
+
+export function getServerSnapshot(): ProgressState {
+  return EMPTY_STATE;
+}
+
+export function updateLesson(lessonId: string, fn: (prev: LessonProgress) => LessonProgress): void {
+  const current = ensureLoaded();
+  const prev = current.lessons[lessonId] ?? EMPTY_LESSON;
+  const next = { ...fn(prev), updatedAt: Date.now() };
+  state = { ...current, lessons: { ...current.lessons, [lessonId]: next } };
+  storage.save(state);
+  emit();
+}
+
+export function resetLesson(lessonId: string): void {
+  const current = ensureLoaded();
+  const lessons = { ...current.lessons };
+  delete lessons[lessonId];
+  state = { ...current, lessons };
+  storage.save(state);
+  emit();
+}
+
+export function lessonStats(p: LessonProgress, wordCount: number) {
+  const stepsDone = STEP_IDS.filter((s) => p.steps[s]).length;
+  const squares = Object.values(p.wordUses).reduce((a, n) => a + Math.min(n, SQUARES_PER_WORD), 0);
+  return {
+    stepsDone,
+    allStepsDone: stepsDone === STEP_IDS.length,
+    squares,
+    totalSquares: wordCount * SQUARES_PER_WORD,
+    started: p.updatedAt > 0,
+  };
+}

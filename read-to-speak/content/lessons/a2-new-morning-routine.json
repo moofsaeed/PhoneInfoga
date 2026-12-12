@@ -1,0 +1,97 @@
+{
+  "id": "a2-new-morning-routine",
+  "level": "A2",
+  "book": 1,
+  "order": 1,
+  "title": "A New Morning Routine",
+  "titleAr": "روتين صباحي جديد",
+  "text": "Last month, Sara decided to change her morning routine. Before, she woke up late, checked her phone in bed, and ran to work without breakfast. She always felt tired and stressed.\n\nNow her alarm rings at six thirty. She does not press the snooze button. First, she drinks a big glass of water. Then she stretches for ten minutes next to her window. Stretching helps her body wake up slowly.\n\nAfter that, she makes a healthy breakfast: eggs, bread, and some fruit. She eats at the table, not in front of the TV. She leaves her phone in the kitchen until she finishes.\n\nSara says the new habit was hard in the first week. \"I wanted to stay in bed every day,\" she laughs. But now she feels calm and has more energy at work. Her friends want to try her routine too. Small habits, she says, can make a big difference.",
+  "words": [
+    {
+      "word": "routine",
+      "forms": [
+        "routines"
+      ],
+      "meaningAr": "روتين؛ أشياء تفعلها كل يوم بنفس الترتيب",
+      "example": "My morning routine starts with a glass of water."
+    },
+    {
+      "word": "alarm",
+      "forms": [
+        "alarms"
+      ],
+      "meaningAr": "منبّه",
+      "example": "I set my alarm for six o'clock."
+    },
+    {
+      "word": "stretch",
+      "forms": [
+        "stretches",
+        "stretched",
+        "stretching"
+      ],
+      "meaningAr": "يتمدّد؛ يمدّ عضلات جسمه",
+      "example": "I stretch my arms and legs after I wake up."
+    },
+    {
+      "word": "healthy",
+      "forms": [
+        "healthier",
+        "healthiest"
+      ],
+      "meaningAr": "صحّي",
+      "example": "Fruit is a healthy snack."
+    },
+    {
+      "word": "habit",
+      "forms": [
+        "habits"
+      ],
+      "meaningAr": "عادة",
+      "example": "Reading before bed is a good habit."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What time does Sara's alarm ring now?",
+      "options": [
+        "At six o'clock",
+        "At six thirty",
+        "At seven thirty"
+      ],
+      "answer": "At six thirty"
+    },
+    {
+      "question": "What does Sara do first in the morning?",
+      "options": [
+        "She checks her phone",
+        "She drinks a glass of water",
+        "She eats eggs"
+      ],
+      "answer": "She drinks a glass of water"
+    },
+    {
+      "question": "Where does Sara leave her phone during breakfast?",
+      "options": [
+        "In the bedroom",
+        "In her bag",
+        "In the kitchen"
+      ],
+      "answer": "In the kitchen"
+    },
+    {
+      "question": "How does Sara feel now?",
+      "options": [
+        "Calm and full of energy",
+        "Tired and stressed",
+        "Bored at work"
+      ],
+      "answer": "Calm and full of energy"
+    }
+  ],
+  "prompts": [
+    "Describe your morning routine. What do you do first when your alarm rings?",
+    "Do you usually eat a healthy breakfast? Why or why not?",
+    "What is one new habit you want to start? How will it help you?"
+  ]
+}
