@@ -1,0 +1,96 @@
+{
+  "id": "b2-the-sharing-economy",
+  "level": "B2",
+  "book": 1,
+  "order": 9,
+  "title": "The Sharing Economy",
+  "titleAr": "اقتصاد المشاركة",
+  "text": "Ten years ago, the idea of sleeping in a stranger's apartment or riding in a stranger's car would have seemed strange to most people. Today, it is completely normal. Using apps like Uber, Careem and Airbnb, millions of people around the world now share cars, homes, tools and even clothes. This is known as the sharing economy.\n\nThe central idea is simple: instead of everyone owning things that sit unused most of the time, people can rent them from each other. An average private car, for example, is parked for more than ninety percent of the day. Recognizing this, many young people in cities are choosing not to buy a car at all, relying instead on ride-hailing apps and car-sharing services.\n\nFor individuals, the sharing economy offers a way to earn money from an asset they already have, such as a spare room or a car. For users, it makes many services more accessible and often cheaper. Peer-to-peer platforms, connecting ordinary people directly, have also created income opportunities for millions of drivers, hosts and freelancers.\n\nHowever, the model has created serious problems. In some popular cities, so many apartments have been turned into short-term rentals that local residents can no longer afford to live there. Drivers, classified as independent contractors rather than employees, often have no health insurance or paid holidays.\n\nGovernments are responding with new regulation. Dubai, for instance, requires holiday-home owners to register with the tourism authority, and several European cities limit how many nights a year an apartment can be rented. Having changed how we think about ownership, the sharing economy now faces a harder question: how to grow without leaving people behind.",
+  "words": [
+    {
+      "word": "ownership",
+      "forms": [
+        "owner",
+        "owners"
+      ],
+      "meaningAr": "الملكية",
+      "example": "Home ownership is rising among young people."
+    },
+    {
+      "word": "asset",
+      "forms": [
+        "assets"
+      ],
+      "meaningAr": "أصل؛ شيء ذو قيمة",
+      "example": "Her biggest asset is her house."
+    },
+    {
+      "word": "peer",
+      "forms": [
+        "peers"
+      ],
+      "meaningAr": "نظير؛ شخص مماثل",
+      "example": "Teenagers are influenced by their peers."
+    },
+    {
+      "word": "regulation",
+      "forms": [
+        "regulations",
+        "regulate"
+      ],
+      "meaningAr": "تنظيم؛ لوائح",
+      "example": "There are strict regulations on food safety."
+    },
+    {
+      "word": "accessible",
+      "forms": [
+        "access"
+      ],
+      "meaningAr": "سهل الوصول إليه أو الحصول عليه",
+      "example": "The museum is accessible to wheelchair users."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the central idea of the sharing economy?",
+      "options": [
+        "Buying more things online",
+        "Renting unused things from each other instead of owning them",
+        "Giving things away for free"
+      ],
+      "answer": "Renting unused things from each other instead of owning them"
+    },
+    {
+      "question": "How much of the day is an average private car parked?",
+      "options": [
+        "About half",
+        "More than ninety percent",
+        "About ten percent"
+      ],
+      "answer": "More than ninety percent"
+    },
+    {
+      "question": "What problem have short-term rentals caused in some cities?",
+      "options": [
+        "Hotels have become cheaper",
+        "Local residents can no longer afford to live there",
+        "Tourists have stopped visiting"
+      ],
+      "answer": "Local residents can no longer afford to live there"
+    },
+    {
+      "question": "What does Dubai require of holiday-home owners?",
+      "options": [
+        "To pay no taxes",
+        "To register with the tourism authority",
+        "To rent only to families"
+      ],
+      "answer": "To register with the tourism authority"
+    }
+  ],
+  "prompts": [
+    "Have you used any sharing economy services? What was your experience?",
+    "Do you think ownership of a car or a home is still important for young people?",
+    "Should governments introduce more regulation of these apps? Would you rent out an asset you own, like a room or a car, to a peer through an app?"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "b2-can-we-feed-ourselves",
+  "level": "B2",
+  "book": 2,
+  "order": 5,
+  "title": "Can We Feed Ourselves?",
+  "titleAr": "هل نستطيع إطعام أنفسنا؟",
+  "text": "The Gulf states face a serious challenge: they import around eighty-five percent of their food. With very little rain, limited fresh water and harsh summers, growing crops has always been difficult. For most of history, this was not a problem as long as trade continued. But recent events have shown how fragile global supply chains can be.\n\nDuring the pandemic, borders closed and shipping slowed. Some supermarkets reported shortages of rice, flour and fresh vegetables. In 2017, when Qatar's land border with Saudi Arabia was closed, the country had to find new suppliers almost overnight. These crises pushed food security to the top of governments' agendas.\n\nSince then, investment in local farming has grown rapidly. Qatar is now largely self-sufficient in dairy products, having imported thousands of cows and built huge, air-conditioned farms. Across the region, high-tech vertical farms, where vegetables are grown indoors in stacked layers under LED lights, are being built. They use up to ninety-five percent less water than traditional irrigation.\n\nLooking ahead, experts forecast that demand for food in the region will be driven higher by population growth. By 2050, it is estimated that the Gulf's population will have grown by several million people. At the same time, climate change is expected to make farming even harder, both locally and in the countries the region imports from.\n\nComplete self-sufficiency is probably not realistic, analysts say. Instead, Gulf countries will be investing in a mix of local high-tech farming, strategic food reserves, and farmland abroad. The goal is not to stop importing food, but to make sure that the shelves will never be empty again.",
+  "words": [
+    {
+      "word": "import",
+      "forms": [
+        "imports",
+        "imported",
+        "importing"
+      ],
+      "meaningAr": "يستورد؛ واردات",
+      "example": "The country imports most of its cars."
+    },
+    {
+      "word": "shortage",
+      "forms": [
+        "shortages"
+      ],
+      "meaningAr": "نقص",
+      "example": "There is a shortage of doctors in rural areas."
+    },
+    {
+      "word": "crop",
+      "forms": [
+        "crops"
+      ],
+      "meaningAr": "محصول زراعي",
+      "example": "Wheat is the main crop in this region."
+    },
+    {
+      "word": "irrigation",
+      "forms": [
+        "irrigate"
+      ],
+      "meaningAr": "الري",
+      "example": "The farmers use drip irrigation to save water."
+    },
+    {
+      "word": "self-sufficient",
+      "forms": [
+        "self-sufficiency"
+      ],
+      "meaningAr": "مكتفٍ ذاتيًّا",
+      "example": "The country wants to be self-sufficient in energy."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How much of their food do the Gulf states import?",
+      "options": [
+        "About half",
+        "Around eighty-five percent",
+        "About ten percent"
+      ],
+      "answer": "Around eighty-five percent"
+    },
+    {
+      "question": "What happened to Qatar in 2017?",
+      "options": [
+        "It had a drought",
+        "Its land border with Saudi Arabia was closed",
+        "It stopped importing food"
+      ],
+      "answer": "Its land border with Saudi Arabia was closed"
+    },
+    {
+      "question": "What is special about vertical farms?",
+      "options": [
+        "They are built in the desert",
+        "They use up to ninety-five percent less water than traditional irrigation",
+        "They grow only rice"
+      ],
+      "answer": "They use up to ninety-five percent less water than traditional irrigation"
+    },
+    {
+      "question": "What do analysts say about complete self-sufficiency?",
+      "options": [
+        "It will happen by 2030",
+        "It is probably not realistic",
+        "It is already achieved"
+      ],
+      "answer": "It is probably not realistic"
+    }
+  ],
+  "prompts": [
+    "What food does your country import, and what does it grow itself?",
+    "Do you remember any food shortages? What happened?",
+    "Should countries try to be self-sufficient in food? Would you buy vegetables grown in vertical farms instead of crops grown with traditional irrigation?"
+  ]
+}

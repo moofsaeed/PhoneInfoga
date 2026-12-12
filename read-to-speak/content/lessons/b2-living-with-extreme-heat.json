@@ -1,0 +1,94 @@
+{
+  "id": "b2-living-with-extreme-heat",
+  "level": "B2",
+  "book": 1,
+  "order": 7,
+  "title": "Living with Extreme Heat",
+  "titleAr": "العيش مع الحر الشديد",
+  "text": "In the summer of 2021, a weather station in Kuwait recorded a temperature of over fifty degrees Celsius. For people in the Gulf, extreme heat is nothing new, but scientists warn that it is getting worse. Due to climate change, heatwaves are becoming longer, more frequent and more intense across the region.\n\nHeat is not just uncomfortable; it is dangerous. Prolonged exposure to high temperatures can lead to heat exhaustion and heatstroke, which can be fatal. As a result of sweating, the body loses water and salts quickly, so dehydration can develop in less than an hour of hard outdoor work. Older people, young children and outdoor workers are most at risk.\n\nGovernments have responded in several ways. Most Gulf countries now ban outdoor work during the hottest hours of the afternoon in summer. Consequently, construction sites often start work at dawn and stop at midday. Cities are also adding more shade: covered walkways, trees along streets and shaded bus stops.\n\nIndividuals can take simple precautions. Drink water regularly, even if you don't feel thirsty, since thirst is a late sign of dehydration. Avoid going out between noon and four in the afternoon if possible. Wear light, loose clothing, and never leave children or pets in a parked car, even for a few minutes, because the temperature inside can rise above seventy degrees.\n\nIronically, the main way we fight heat also makes the problem worse. Air conditioning uses huge amounts of electricity, which is often produced by burning fossil fuels. Therefore, many experts argue that the long-term solution lies in better building design, with thicker walls, smaller windows and natural shade, just as traditional Gulf architecture did centuries ago.",
+  "words": [
+    {
+      "word": "heatwave",
+      "forms": [
+        "heatwaves"
+      ],
+      "meaningAr": "موجة حر",
+      "example": "The heatwave lasted for two weeks."
+    },
+    {
+      "word": "shade",
+      "forms": [
+        "shaded"
+      ],
+      "meaningAr": "الظل",
+      "example": "Let's sit in the shade of that tree."
+    },
+    {
+      "word": "dehydration",
+      "forms": [
+        "dehydrated"
+      ],
+      "meaningAr": "الجفاف (نقص الماء في الجسم)",
+      "example": "Dehydration can cause headaches."
+    },
+    {
+      "word": "exposure",
+      "forms": [
+        "exposed"
+      ],
+      "meaningAr": "التعرّض (لشيء ضار)",
+      "example": "Long exposure to the sun can damage your skin."
+    },
+    {
+      "word": "precaution",
+      "forms": [
+        "precautions"
+      ],
+      "meaningAr": "احتياط؛ إجراء وقائي",
+      "example": "Take precautions when you drive in fog."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why are heatwaves getting worse in the region?",
+      "options": [
+        "Because of more cars in cities",
+        "Due to climate change",
+        "Because of fewer trees"
+      ],
+      "answer": "Due to climate change"
+    },
+    {
+      "question": "How quickly can dehydration develop during hard outdoor work?",
+      "options": [
+        "In less than an hour",
+        "In about a day",
+        "In a week"
+      ],
+      "answer": "In less than an hour"
+    },
+    {
+      "question": "What has happened as a result of afternoon work bans?",
+      "options": [
+        "Construction has stopped completely",
+        "Construction sites often start at dawn and stop at midday",
+        "Workers work at night only"
+      ],
+      "answer": "Construction sites often start at dawn and stop at midday"
+    },
+    {
+      "question": "What long-term solution do many experts suggest?",
+      "options": [
+        "More air conditioning",
+        "Better building design, like traditional Gulf architecture",
+        "Moving cities to the mountains"
+      ],
+      "answer": "Better building design, like traditional Gulf architecture"
+    }
+  ],
+  "prompts": [
+    "How do you deal with summer heat where you live?",
+    "What precautions do you take on very hot days? Have you ever suffered from dehydration?",
+    "Should cities provide more shade for people? How can we reduce our exposure to heat without using more air conditioning?"
+  ]
+}

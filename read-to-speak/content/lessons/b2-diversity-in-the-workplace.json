@@ -1,0 +1,96 @@
+{
+  "id": "b2-diversity-in-the-workplace",
+  "level": "B2",
+  "book": 2,
+  "order": 1,
+  "title": "Diversity in the Workplace",
+  "titleAr": "التنوّع في بيئة العمل",
+  "text": "Walk into a large office in Dubai and you may hear a dozen languages before lunch. With more than two hundred nationalities living in the city, few workplaces in the world are as diverse. Yet a diverse workforce does not automatically mean an inclusive one.\n\nDiversity is about who is in the room; inclusion is about whether everyone in the room is heard. Companies with diverse teams are often said to make better decisions, because people with different backgrounds notice different risks and opportunities. Large international studies are widely reported to show that such companies tend to be more profitable. However, these benefits are believed to appear only when employees feel genuinely valued.\n\nThe obstacles are often invisible. Unconscious bias, the quick judgments we make about people without realizing it, can affect who gets hired and who gets promoted. In one well-known experiment, identical CVs were sent to employers with different names at the top. Applicants with certain names were found to receive significantly fewer interview invitations, even though their qualifications were exactly the same.\n\nIn the Gulf, the conversation also includes nationality and gender. Women's participation in the workforce has risen dramatically in Saudi Arabia in recent years, and companies are now expected to offer equal pay and equal opportunities for promotion.\n\nExperts suggest practical steps. Removing names and photos from CVs during the first stage of hiring can reduce bias. Interview panels that include people from different groups can make fairer decisions. Above all, managers need to create meetings where quieter voices, often those of newer or younger colleagues, are actively invited to speak.\n\nAs one HR director in Riyadh puts it, \"Hiring diverse people is the easy part. Making them feel they belong is the real work.\"",
+  "words": [
+    {
+      "word": "diverse",
+      "forms": [
+        "diversity"
+      ],
+      "meaningAr": "متنوّع",
+      "example": "Our class is very diverse: we come from ten countries."
+    },
+    {
+      "word": "inclusion",
+      "forms": [
+        "inclusive",
+        "include"
+      ],
+      "meaningAr": "الشمول؛ دمج الجميع",
+      "example": "The company has a strong policy of inclusion."
+    },
+    {
+      "word": "bias",
+      "forms": [
+        "biased"
+      ],
+      "meaningAr": "تحيّز",
+      "example": "The judge must not show any bias."
+    },
+    {
+      "word": "background",
+      "forms": [
+        "backgrounds"
+      ],
+      "meaningAr": "خلفية (اجتماعية أو ثقافية أو مهنية)",
+      "example": "Students from different backgrounds study here."
+    },
+    {
+      "word": "equal",
+      "forms": [
+        "equally",
+        "equality"
+      ],
+      "meaningAr": "متساوٍ",
+      "example": "Men and women should get equal pay."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the difference between diversity and inclusion, according to the text?",
+      "options": [
+        "There is no difference",
+        "Diversity is who is in the room; inclusion is whether everyone is heard",
+        "Inclusion is about nationality only"
+      ],
+      "answer": "Diversity is who is in the room; inclusion is whether everyone is heard"
+    },
+    {
+      "question": "What did the CV experiment show?",
+      "options": [
+        "Women received more invitations",
+        "Applicants with certain names received fewer invitations despite identical qualifications",
+        "Photos made no difference"
+      ],
+      "answer": "Applicants with certain names received fewer invitations despite identical qualifications"
+    },
+    {
+      "question": "What has risen dramatically in Saudi Arabia, according to the text?",
+      "options": [
+        "The number of nationalities",
+        "Women's participation in the workforce",
+        "Salaries in all companies"
+      ],
+      "answer": "Women's participation in the workforce"
+    },
+    {
+      "question": "What step can reduce bias in the first stage of hiring?",
+      "options": [
+        "Interviewing more people",
+        "Removing names and photos from CVs",
+        "Hiring only young people"
+      ],
+      "answer": "Removing names and photos from CVs"
+    }
+  ],
+  "prompts": [
+    "How diverse is your workplace, school or neighborhood?",
+    "Have you ever noticed bias in hiring or in how people are treated? What happened?",
+    "What can managers do to make people from different backgrounds feel included and equal?"
+  ]
+}

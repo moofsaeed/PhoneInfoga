@@ -1,0 +1,95 @@
+{
+  "id": "b2-tourism-and-local-culture",
+  "level": "B2",
+  "book": 2,
+  "order": 8,
+  "title": "Tourism and Local Culture",
+  "titleAr": "السياحة والثقافة المحلية",
+  "text": "Tourism is one of the fastest-growing industries in the Arab world. Saudi Arabia, which only began offering tourist visas in 2019, aims to attract well over a hundred million visits a year by 2030, while Egypt, Jordan and Morocco have depended on tourism for decades. Tourism brings jobs and income, but it also raises a difficult question: can a place welcome millions of visitors without losing its soul?\n\nIn Al-Ula, in north-western Saudi Arabia, the ancient Nabataean tombs of Hegra are now visited by tens of thousands of people. Authorities have tried to preserve the site by limiting visitor numbers and training local guides, many of whom grew up in the area. Whereas some heritage sites around the world have been damaged by mass tourism, Al-Ula has been designed from the start with protection in mind.\n\nOther places tell a different story. In parts of Marrakech's old medina, traditional houses have been turned into boutique hotels, and many local families have moved out. While visitors enjoy what looks like an authentic experience, some residents complain that the old city is becoming a stage set for tourists, increasingly commercial and decreasingly lived in.\n\nThe challenge is finding balance. Responsible tourism means respecting local customs, such as dressing modestly where it is expected, buying handicrafts directly from the people who make them, and staying in locally owned guesthouses rather than international chains.\n\nAs one guide in Petra put it, \"Tourists come here for something real. If we change everything to please them, there will be nothing real left to see.\" While tourism can protect heritage by giving it economic value, it can also destroy the very thing that makes a place worth visiting.",
+  "words": [
+    {
+      "word": "heritage",
+      "forms": [],
+      "meaningAr": "التراث",
+      "example": "The old city is part of our national heritage."
+    },
+    {
+      "word": "authentic",
+      "forms": [
+        "authenticity"
+      ],
+      "meaningAr": "أصيل؛ حقيقي غير مزيّف",
+      "example": "This restaurant serves authentic Lebanese food."
+    },
+    {
+      "word": "preserve",
+      "forms": [
+        "preserves",
+        "preserved",
+        "preserving",
+        "preservation"
+      ],
+      "meaningAr": "يحافظ على",
+      "example": "We must preserve these old buildings."
+    },
+    {
+      "word": "visitor",
+      "forms": [
+        "visitors"
+      ],
+      "meaningAr": "زائر",
+      "example": "The museum had a million visitors last year."
+    },
+    {
+      "word": "commercial",
+      "forms": [
+        "commercialized"
+      ],
+      "meaningAr": "تجاري",
+      "example": "The festival has become too commercial."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "When did Saudi Arabia begin offering tourist visas?",
+      "options": [
+        "2010",
+        "2019",
+        "2030"
+      ],
+      "answer": "2019"
+    },
+    {
+      "question": "How have authorities tried to preserve Hegra?",
+      "options": [
+        "By closing it completely",
+        "By limiting visitor numbers and training local guides",
+        "By building hotels inside the site"
+      ],
+      "answer": "By limiting visitor numbers and training local guides"
+    },
+    {
+      "question": "What has happened in parts of Marrakech's old medina?",
+      "options": [
+        "It has been rebuilt as a modern city",
+        "Traditional houses have become hotels, and many families have moved out",
+        "Tourists have stopped visiting"
+      ],
+      "answer": "Traditional houses have become hotels, and many families have moved out"
+    },
+    {
+      "question": "What does responsible tourism include, according to the text?",
+      "options": [
+        "Staying in international chains",
+        "Buying handicrafts directly from the people who make them",
+        "Visiting as many places as possible"
+      ],
+      "answer": "Buying handicrafts directly from the people who make them"
+    }
+  ],
+  "prompts": [
+    "Which heritage sites in your country do visitors come to see?",
+    "Have you ever visited a place that felt too commercial? What would make it more authentic?",
+    "How can a country preserve its culture while welcoming millions of tourists?"
+  ]
+}

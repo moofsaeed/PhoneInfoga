@@ -1,0 +1,95 @@
+{
+  "id": "b2-who-does-the-housework",
+  "level": "B2",
+  "book": 2,
+  "order": 9,
+  "title": "Who Does the Housework?",
+  "titleAr": "من يقوم بالأعمال المنزلية؟",
+  "text": "In many Arab households, the traditional division of labor was clear: the husband was the breadwinner, and the wife took care of the home and children. In recent years, however, this model has been changing rapidly. Women's education and employment have risen sharply, and in many families both partners now work full-time. Consequently, the question of who does the housework has become a common source of tension.\n\nStudies around the world consistently show that even when both partners work, women still do most of the household tasks, often several more hours a week than men. Researchers call this the \"second shift\": after a full day at the office, many women begin a second job at home, cooking, cleaning and helping children with homework.\n\nIn the Gulf, the picture is complicated by the widespread use of domestic workers. Many families employ a housekeeper, which reduces the physical work. Nevertheless, the mental load of planning meals, remembering appointments and managing the household often still falls on women.\n\nAttitudes are shifting, especially among younger couples. Many young men say they expect to share household responsibilities equally. However, expectations do not always match reality, and some men still face mockery from relatives if they are seen cooking or cleaning. Such stereotypes, experts say, take time to disappear.\n\nSociologists suggest that couples discuss the division of tasks openly before problems arise, rather than assuming that one partner will automatically take responsibility. Furthermore, children who see both parents sharing housework are more likely to do the same as adults.\n\nAs one young father in Muscat put it, \"My father never cooked a meal in his life. I cook three times a week. My son will probably think that's completely normal, and that's exactly the point.\"",
+  "words": [
+    {
+      "word": "household",
+      "forms": [
+        "households"
+      ],
+      "meaningAr": "الأسرة؛ أهل البيت؛ منزلي",
+      "example": "Most households in the city have two cars."
+    },
+    {
+      "word": "division",
+      "forms": [
+        "divide"
+      ],
+      "meaningAr": "تقسيم",
+      "example": "We need a fair division of the work."
+    },
+    {
+      "word": "expectation",
+      "forms": [
+        "expectations",
+        "expect"
+      ],
+      "meaningAr": "توقّع",
+      "example": "My parents have high expectations of me."
+    },
+    {
+      "word": "breadwinner",
+      "forms": [
+        "breadwinners"
+      ],
+      "meaningAr": "العائل؛ معيل الأسرة",
+      "example": "He became the family breadwinner at eighteen."
+    },
+    {
+      "word": "stereotype",
+      "forms": [
+        "stereotypes"
+      ],
+      "meaningAr": "صورة نمطية",
+      "example": "It's a stereotype that men can't cook."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What was the traditional division of labor in many Arab households?",
+      "options": [
+        "Both partners worked outside",
+        "The husband was the breadwinner, and the wife took care of the home",
+        "Children did most of the housework"
+      ],
+      "answer": "The husband was the breadwinner, and the wife took care of the home"
+    },
+    {
+      "question": "What is the \"second shift\"?",
+      "options": [
+        "A night job",
+        "Housework women do after a full day at work",
+        "A second job outside the home"
+      ],
+      "answer": "Housework women do after a full day at work"
+    },
+    {
+      "question": "What still often falls on women, even with domestic workers?",
+      "options": [
+        "All the cleaning",
+        "The mental load of planning and managing the household",
+        "Paying the bills"
+      ],
+      "answer": "The mental load of planning and managing the household"
+    },
+    {
+      "question": "What do sociologists suggest couples do?",
+      "options": [
+        "Hire more domestic workers",
+        "Discuss the division of tasks openly before problems arise",
+        "Let one partner do everything"
+      ],
+      "answer": "Discuss the division of tasks openly before problems arise"
+    }
+  ],
+  "prompts": [
+    "How was housework divided in your family when you were growing up?",
+    "Do you think young couples today have different expectations about household tasks?",
+    "What stereotypes about men and women still exist in your community? Is the idea of a single breadwinner disappearing?"
+  ]
+}

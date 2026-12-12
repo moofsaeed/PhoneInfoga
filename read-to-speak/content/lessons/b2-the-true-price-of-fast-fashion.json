@@ -1,0 +1,93 @@
+{
+  "id": "b2-the-true-price-of-fast-fashion",
+  "level": "B2",
+  "book": 1,
+  "order": 3,
+  "title": "The True Price of Fast Fashion",
+  "titleAr": "السعر الحقيقي للأزياء السريعة",
+  "text": "A T-shirt for twenty riyals, a dress for fifty: fast fashion has made clothes cheaper than ever before. Big brands now release new collections every few weeks, and many consumers buy clothes the way they buy snacks, quickly and without much thought. But the low price on the label hides a much higher cost.\n\nConsider the environment first. Producing a single cotton T-shirt can use around 2,700 liters of water. Cheap synthetic fabrics are made from oil and release tiny plastic fibers every time they are washed. Because garments are so cheap, they are treated as disposable: many are worn only a handful of times before being thrown away, and most end up in landfill.\n\nThen there are the workers. In 2013, a garment factory building near Dhaka, Bangladesh, collapsed, killing more than a thousand people. If safety inspections had been taken seriously, the disaster would never have happened. If the brands buying from the factory had paid fairer prices, owners might not have cut so many corners. The tragedy forced the industry to sign new safety agreements, but low wages remain common.\n\nSo what can an ordinary consumer do? Experts suggest buying fewer, better-quality items, choosing second-hand clothes, and supporting brands that are open about where and how their clothes are made. Some brands now advertise their clothes as sustainable or ethical, but critics warn that these labels are not always backed by evidence.\n\nPerhaps the simplest rule is this: before buying something new, ask yourself whether you will wear it at least thirty times. If the answer is no, the true price is probably too high.",
+  "words": [
+    {
+      "word": "garment",
+      "forms": [
+        "garments"
+      ],
+      "meaningAr": "قطعة ملابس",
+      "example": "The factory produces ten thousand garments a day."
+    },
+    {
+      "word": "disposable",
+      "forms": [],
+      "meaningAr": "يُستخدم مرة ثم يُرمى",
+      "example": "Disposable cups create a lot of waste."
+    },
+    {
+      "word": "sustainable",
+      "forms": [
+        "sustainability"
+      ],
+      "meaningAr": "مستدام؛ لا يضر بالبيئة على المدى البعيد",
+      "example": "We need more sustainable sources of energy."
+    },
+    {
+      "word": "ethical",
+      "forms": [
+        "ethics",
+        "unethical"
+      ],
+      "meaningAr": "أخلاقي",
+      "example": "Is it ethical to test products on animals?"
+    },
+    {
+      "word": "consumer",
+      "forms": [
+        "consumers"
+      ],
+      "meaningAr": "مستهلك",
+      "example": "Consumers are spending less this year."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How much water can one cotton T-shirt use?",
+      "options": [
+        "About 27 liters",
+        "About 270 liters",
+        "About 2,700 liters"
+      ],
+      "answer": "About 2,700 liters"
+    },
+    {
+      "question": "Why are cheap garments treated as disposable?",
+      "options": [
+        "They are made from paper",
+        "They are so cheap that people throw them away after a few uses",
+        "They cannot be washed"
+      ],
+      "answer": "They are so cheap that people throw them away after a few uses"
+    },
+    {
+      "question": "What does the text say about the factory collapse near Dhaka?",
+      "options": [
+        "It was caused by an earthquake",
+        "It would not have happened if safety inspections had been taken seriously",
+        "Nobody was hurt"
+      ],
+      "answer": "It would not have happened if safety inspections had been taken seriously"
+    },
+    {
+      "question": "What warning do critics give about \"sustainable\" labels?",
+      "options": [
+        "They make clothes too expensive",
+        "They are not always backed by evidence",
+        "They are illegal"
+      ],
+      "answer": "They are not always backed by evidence"
+    }
+  ],
+  "prompts": [
+    "How often do you buy new clothes? Do you think of yourself as a careful consumer?",
+    "Would you buy second-hand garments? Why or why not?",
+    "Is it worth paying more for ethical or sustainable clothes? Have you ever bought something disposable that you regretted?"
+  ]
+}

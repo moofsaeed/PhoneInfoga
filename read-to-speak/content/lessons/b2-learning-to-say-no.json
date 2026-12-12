@@ -1,0 +1,96 @@
+{
+  "id": "b2-learning-to-say-no",
+  "level": "B2",
+  "book": 1,
+  "order": 8,
+  "title": "Learning to Say No",
+  "titleAr": "تعلّم قول \"لا\"",
+  "text": "Dana is the kind of colleague everyone loves. When someone needs help with a presentation, she stays late. When her manager asks for a report by tomorrow, she agrees. When a cousin wants help planning a wedding, she says yes. The problem is that Dana is exhausted. \"If I had learned to say no years ago, I wouldn't be so tired now,\" she admits.\n\nFor many people in Arab culture, refusing a request feels deeply uncomfortable. Generosity and hospitality are core values, and saying no can feel rude or even selfish. Many people feel a strong sense of obligation, especially towards family and older colleagues. As a result, they take on too much and then feel guilt when they can't do everything well.\n\nPsychologists say the answer is not to become selfish, but to become assertive. Being assertive means expressing your needs honestly and calmly, without being aggressive and without apologizing too much. \"If you were more assertive, you would have more energy for the things that really matter,\" explains one counselor in Amman.\n\nThe first step is to know your priorities. If your priority this month is finishing a degree, then every new request should be measured against that. The second step is to learn a few polite ways to decline. \"I'd love to help, but I can't this week\" is honest and kind. You can also offer an alternative: \"I can't do the whole presentation, but I can check your slides.\"\n\nDana has been practicing. Last month, she declined to organize the office party for the third year in a row. \"Nobody was angry,\" she says, surprised. \"If I'd known it was that easy, I would have done it long ago.\"",
+  "words": [
+    {
+      "word": "assertive",
+      "forms": [],
+      "meaningAr": "حازم؛ واثق في التعبير عن رأيه",
+      "example": "You need to be more assertive in meetings."
+    },
+    {
+      "word": "guilt",
+      "forms": [
+        "guilty"
+      ],
+      "meaningAr": "الشعور بالذنب",
+      "example": "She felt a lot of guilt about missing the party."
+    },
+    {
+      "word": "obligation",
+      "forms": [
+        "obligations",
+        "obliged"
+      ],
+      "meaningAr": "التزام؛ واجب",
+      "example": "Parents have an obligation to protect their children."
+    },
+    {
+      "word": "priority",
+      "forms": [
+        "priorities",
+        "prioritize"
+      ],
+      "meaningAr": "أولوية",
+      "example": "My family is my first priority."
+    },
+    {
+      "word": "decline",
+      "forms": [
+        "declines",
+        "declined",
+        "declining"
+      ],
+      "meaningAr": "يرفض بأدب",
+      "example": "He declined the job offer."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is Dana's problem?",
+      "options": [
+        "Her colleagues don't like her",
+        "She says yes to everything and is exhausted",
+        "She has too little work"
+      ],
+      "answer": "She says yes to everything and is exhausted"
+    },
+    {
+      "question": "Why does saying no feel uncomfortable in Arab culture, according to the text?",
+      "options": [
+        "People are afraid of their managers",
+        "Generosity is a core value, and refusing can feel rude",
+        "Nobody ever asks for help"
+      ],
+      "answer": "Generosity is a core value, and refusing can feel rude"
+    },
+    {
+      "question": "What does being assertive mean?",
+      "options": [
+        "Always refusing requests",
+        "Expressing your needs honestly and calmly",
+        "Shouting to get what you want"
+      ],
+      "answer": "Expressing your needs honestly and calmly"
+    },
+    {
+      "question": "What happened when Dana declined to organize the office party?",
+      "options": [
+        "Her manager was angry",
+        "Nobody was angry",
+        "She lost her job"
+      ],
+      "answer": "Nobody was angry"
+    }
+  ],
+  "prompts": [
+    "Is it easy for you to decline a request? Why or why not?",
+    "Do you ever feel guilt when you say no to family or friends? Where does this sense of obligation come from?",
+    "What are your priorities this year? How could you be more assertive about them?"
+  ]
+}

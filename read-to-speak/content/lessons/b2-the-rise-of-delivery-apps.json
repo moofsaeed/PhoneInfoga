@@ -1,0 +1,97 @@
+{
+  "id": "b2-the-rise-of-delivery-apps",
+  "level": "B2",
+  "book": 1,
+  "order": 2,
+  "title": "The Rise of Delivery Apps",
+  "titleAr": "صعود تطبيقات التوصيل",
+  "text": "Open your front door in almost any Gulf city at dinner time and you are likely to see a motorbike courier racing past. Over the past decade, food delivery apps have transformed the way people eat, and the change is still being felt across the region.\n\nThe numbers are striking. In some Gulf countries, the average household orders delivery several times a week, one of the highest rates in the world. Demand rose sharply during the pandemic and has never really returned to earlier levels. Today, everything from groceries to medicine is being delivered within thirty minutes, and new services are being launched almost every month.\n\nFor customers, the appeal is obvious: convenience and choice. For restaurants, however, the picture is more complicated. Apps charge commissions of up to thirty percent on each order, and many small restaurants say their profits are being squeezed. Some have opened \"dark kitchens\" that cook only for delivery, with no tables at all.\n\nThe couriers themselves face the toughest conditions. Most are migrant workers who are paid per delivery, not per hour. During a surge, such as a rainy evening or a football final, they can earn more, but they also ride faster and take more risks in heavy traffic. In summer, they work in temperatures above forty-five degrees. Some cities are now building shaded rest stops for them, and several apps have introduced minimum pay rules.\n\nCustomers can make a difference too. A small tip, given directly to the courier, can matter far more than people realize. As the industry chases ever greater efficiency, it is worth remembering that every fast delivery depends on a person on a motorbike.",
+  "words": [
+    {
+      "word": "courier",
+      "forms": [
+        "couriers"
+      ],
+      "meaningAr": "عامل توصيل؛ ساعٍ",
+      "example": "The courier left the parcel at the door."
+    },
+    {
+      "word": "demand",
+      "forms": [
+        "demands"
+      ],
+      "meaningAr": "طلب (على سلعة أو خدمة)",
+      "example": "There is high demand for nurses in the region."
+    },
+    {
+      "word": "surge",
+      "forms": [
+        "surges"
+      ],
+      "meaningAr": "ارتفاع مفاجئ وحاد",
+      "example": "There was a surge in orders during the match."
+    },
+    {
+      "word": "tip",
+      "forms": [
+        "tips",
+        "tipped",
+        "tipping"
+      ],
+      "meaningAr": "بقشيش؛ إكرامية",
+      "example": "We left a tip for the waiter."
+    },
+    {
+      "word": "efficiency",
+      "forms": [
+        "efficient",
+        "efficiently"
+      ],
+      "meaningAr": "الكفاءة",
+      "example": "The new system has improved efficiency."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What happened to demand for delivery during the pandemic?",
+      "options": [
+        "It fell sharply",
+        "It rose sharply and never fully returned to earlier levels",
+        "It stayed the same"
+      ],
+      "answer": "It rose sharply and never fully returned to earlier levels"
+    },
+    {
+      "question": "Why are some restaurants unhappy with the apps?",
+      "options": [
+        "Couriers are often late",
+        "The apps charge commissions of up to thirty percent",
+        "Customers prefer to eat in"
+      ],
+      "answer": "The apps charge commissions of up to thirty percent"
+    },
+    {
+      "question": "What happens to couriers during a surge?",
+      "options": [
+        "They stop working",
+        "They earn more but take more risks",
+        "They get a fixed salary"
+      ],
+      "answer": "They earn more but take more risks"
+    },
+    {
+      "question": "What does the writer suggest customers can do?",
+      "options": [
+        "Order less often",
+        "Give a small tip directly to the courier",
+        "Use only one app"
+      ],
+      "answer": "Give a small tip directly to the courier"
+    }
+  ],
+  "prompts": [
+    "How often do you order food or groceries through an app? Why?",
+    "Do you usually give the courier a tip? Why or why not?",
+    "Should apps focus more on efficiency or on fair conditions for couriers? What happens to demand in your city during a surge, like a big match?"
+  ]
+}

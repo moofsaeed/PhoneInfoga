@@ -1,0 +1,89 @@
+{
+  "id": "b2-building-smart-cities",
+  "level": "B2",
+  "book": 1,
+  "order": 4,
+  "title": "Building Smart Cities",
+  "titleAr": "بناء المدن الذكية",
+  "text": "Across the Gulf, governments are investing billions in so-called smart cities, which use data and technology to manage everything from traffic to rubbish collection. Projects like NEOM in Saudi Arabia, which is still under construction, and Masdar City in Abu Dhabi, which was designed to run largely on renewable energy, are being promoted as models for the future.\n\nAt the heart of a smart city is digital infrastructure. Thousands of sensors measure traffic, air quality and energy use, and the information is analyzed in real time. Traffic lights, which normally follow fixed timings, can adjust themselves to reduce congestion. Street lights dim when nobody is around. Bins report when they are full, so collection trucks don't waste fuel on empty ones.\n\nSupporters argue that this innovation will make cities cleaner, safer and more efficient. Dubai, which has been one of the region's pioneers, has moved most government services online, saving residents millions of hours of waiting.\n\nHowever, critics raise important questions. Smart cities depend on cameras and data, and the line between public safety and surveillance can be thin. Who stores the data, and who can see it? Residents, who rarely read the privacy policies, may not know how much information is being collected about them.\n\nThere is also a human question. Some urban planners argue that the smartest city is not the one with the most technology, but the one that is pleasant to live in. A city with shaded streets, safe crossings for pedestrians and parks within walking distance may do more for residents than any app.\n\nThe real challenge, perhaps, is to use technology to serve people, rather than designing people's lives around the technology.",
+  "words": [
+    {
+      "word": "infrastructure",
+      "forms": [],
+      "meaningAr": "البنية التحتية",
+      "example": "The country is investing in roads and other infrastructure."
+    },
+    {
+      "word": "surveillance",
+      "forms": [],
+      "meaningAr": "المراقبة (خاصة بالكاميرات)",
+      "example": "There are surveillance cameras on every street."
+    },
+    {
+      "word": "pedestrian",
+      "forms": [
+        "pedestrians"
+      ],
+      "meaningAr": "أحد المشاة",
+      "example": "This street is only for pedestrians."
+    },
+    {
+      "word": "innovation",
+      "forms": [
+        "innovations",
+        "innovative"
+      ],
+      "meaningAr": "ابتكار",
+      "example": "The company is famous for its innovation."
+    },
+    {
+      "word": "urban",
+      "forms": [],
+      "meaningAr": "حضري؛ متعلق بالمدن",
+      "example": "More people now live in urban areas than in villages."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What can smart traffic lights do?",
+      "options": [
+        "Give drivers fines automatically",
+        "Adjust themselves to reduce congestion",
+        "Turn off at night"
+      ],
+      "answer": "Adjust themselves to reduce congestion"
+    },
+    {
+      "question": "What has Dubai done, according to the text?",
+      "options": [
+        "Banned cars from the city center",
+        "Moved most government services online",
+        "Built a new airport"
+      ],
+      "answer": "Moved most government services online"
+    },
+    {
+      "question": "What concern do critics raise?",
+      "options": [
+        "Smart cities are too expensive",
+        "The line between public safety and surveillance can be thin",
+        "Sensors break too often"
+      ],
+      "answer": "The line between public safety and surveillance can be thin"
+    },
+    {
+      "question": "What do some urban planners say makes the smartest city?",
+      "options": [
+        "The most technology",
+        "Being pleasant to live in, with shade, safe crossings and parks",
+        "The tallest buildings"
+      ],
+      "answer": "Being pleasant to live in, with shade, safe crossings and parks"
+    }
+  ],
+  "prompts": [
+    "What smart technology have you noticed in your city?",
+    "Would you accept more surveillance cameras in exchange for more safety? Why?",
+    "Is your city friendly for pedestrians? What urban innovation would improve life where you live?"
+  ]
+}
