@@ -1,0 +1,93 @@
+{
+  "id": "b2-plus-living-longer",
+  "level": "B2+",
+  "book": 2,
+  "order": 6,
+  "title": "Living Longer",
+  "titleAr": "العيش لفترة أطول",
+  "text": "For most of human history, few people lived beyond sixty. Today, global life expectancy is above seventy, and in many countries it is well over eighty. This increase in longevity is one of humanity's greatest achievements. It also presents one of its greatest challenges.\n\nThe figures are striking. According to United Nations estimates, the number of people aged sixty-five and over worldwide is expected to roughly double over the next three decades. In Japan, nearly thirty percent of the population is already over sixty-five. Gulf countries, which currently have very young populations, are also ageing. In Saudi Arabia, the proportion of older people is projected to rise sharply by 2050 as birth rates decline.\n\nThis shift has major economic consequences. As the share of older people grows, the workforce shrinks relative to the population it must support. Economists use the \"old-age dependency ratio\" to measure this: the number of people over sixty-five for every hundred people of working age. In many European countries, the ratio has been rising steadily and is projected to climb much higher in the coming decades. Fewer workers paying taxes means less money for pensions and healthcare, precisely when demand for both is increasing.\n\nGovernments are responding in different ways. Many have raised the age at which people can retire, often to sixty-seven or higher. Some encourage older people to keep working part-time, while others are trying to increase birth rates or attract young migrant workers.\n\nYet the picture is not entirely negative. Many people in their sixties and seventies are healthy, active and keen to contribute. Older workers bring experience and reliability, and \"silver\" consumers represent a fast-growing market for travel, health products and technology.\n\nResearchers increasingly argue that the key question is not how long we live, but how long we stay healthy. Investing in prevention, exercise and lifelong learning could mean that longer lives become better lives, rather than simply longer periods of dependency.",
+  "words": [
+    {
+      "word": "pension",
+      "forms": [
+        "pensions"
+      ],
+      "meaningAr": "معاش التقاعد",
+      "example": "My grandfather lives on a small pension."
+    },
+    {
+      "word": "retire",
+      "forms": [
+        "retires",
+        "retired",
+        "retiring",
+        "retirement"
+      ],
+      "meaningAr": "يتقاعد",
+      "example": "She retired at sixty after thirty years of teaching."
+    },
+    {
+      "word": "workforce",
+      "forms": [],
+      "meaningAr": "القوى العاملة",
+      "example": "Women now make up half of the workforce."
+    },
+    {
+      "word": "longevity",
+      "forms": [],
+      "meaningAr": "طول العمر",
+      "example": "The people of this island are famous for their longevity."
+    },
+    {
+      "word": "dependency",
+      "forms": [
+        "dependent"
+      ],
+      "meaningAr": "الاعتماد على الغير؛ الإعالة",
+      "example": "The program aims to reduce dependency on government support."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the UN expect to happen to the number of people aged 65 and over?",
+      "options": [
+        "It will fall",
+        "It will roughly double over the next three decades",
+        "It will stay the same"
+      ],
+      "answer": "It will roughly double over the next three decades"
+    },
+    {
+      "question": "What does the \"old-age dependency ratio\" measure?",
+      "options": [
+        "The number of hospitals per city",
+        "The number of people over 65 for every hundred people of working age",
+        "The average pension"
+      ],
+      "answer": "The number of people over 65 for every hundred people of working age"
+    },
+    {
+      "question": "How have many governments responded?",
+      "options": [
+        "By lowering taxes",
+        "By raising the retirement age",
+        "By closing hospitals"
+      ],
+      "answer": "By raising the retirement age"
+    },
+    {
+      "question": "What do researchers increasingly argue is the key question?",
+      "options": [
+        "How rich we are",
+        "How long we stay healthy",
+        "How many children we have"
+      ],
+      "answer": "How long we stay healthy"
+    }
+  ],
+  "prompts": [
+    "At what age would you like to retire? What would you do with your time?",
+    "Will your pension be enough to live on? Who should pay for older people's care?",
+    "What is the secret of longevity, in your opinion? How can a society support its workforce and reduce dependency in old age?"
+  ]
+}

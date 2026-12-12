@@ -1,0 +1,91 @@
+{
+  "id": "b2-plus-the-end-of-cash",
+  "level": "B2+",
+  "book": 2,
+  "order": 5,
+  "title": "The End of Cash?",
+  "titleAr": "نهاية النقود الورقية؟",
+  "text": "Ten years ago, Abdulrahman was going to open a small café in Riyadh with a simple cash register and a drawer full of coins. By the time he actually opened, his plans had changed completely. Today, fewer than one in twenty of his customers pay with cash. Most simply tap their phone or card on a contactless reader, and the transaction is complete in under two seconds.\n\nHis experience reflects a dramatic shift across the region. In Saudi Arabia, electronic payments overtook cash in retail transactions in recent years, reaching the government's target years earlier than planned. Across the Gulf, governments, banks and technology companies are actively promoting a cashless future.\n\nThe benefits are clear. Digital payments are fast and convenient, and they reduce the risk of theft. Because each transaction is recorded, they make it harder to avoid taxes or hide illegal activity. Businesses save time counting money and making trips to the bank.\n\nHowever, the move away from cash raises concerns. Not everyone has easy access to digital banking. Elderly people, low-income workers and those without bank accounts risk being excluded from everyday life if shops stop accepting cash. In some countries, including Sweden, which was going to become almost entirely cashless, authorities have now asked major banks to keep handling cash for exactly this reason.\n\nThere are also worries about security and privacy. Digital fraud, from fake payment links to stolen card details, is increasing rapidly. Every electronic payment also leaves a trace, creating detailed records of where people go and what they buy. Moreover, if a payment system fails because of a power cut or cyberattack, people with no cash may be unable to buy food or fuel.\n\nMany experts believe that cash will not disappear completely in the near future, but its role will continue to shrink. The challenge for governments is to embrace the convenience of digital payments while making sure that nobody is left behind.\n\nAbdulrahman still keeps a small box of coins under the counter. \"Most days I don't open it,\" he says. \"But one customer, an old man, always pays in cash. I'm not going to turn him away.\"",
+  "words": [
+    {
+      "word": "cashless",
+      "forms": [],
+      "meaningAr": "دون نقود ورقية (بالدفع الإلكتروني)",
+      "example": "Many young people live an almost cashless life."
+    },
+    {
+      "word": "transaction",
+      "forms": [
+        "transactions"
+      ],
+      "meaningAr": "معاملة؛ عملية دفع",
+      "example": "The bank charges a fee for each transaction."
+    },
+    {
+      "word": "contactless",
+      "forms": [],
+      "meaningAr": "لاتلامسي (دفع بتقريب البطاقة)",
+      "example": "I paid with my contactless card."
+    },
+    {
+      "word": "exclude",
+      "forms": [
+        "excludes",
+        "excluded",
+        "excluding",
+        "exclusion"
+      ],
+      "meaningAr": "يستبعد؛ يُقصي",
+      "example": "The new rules exclude part-time workers."
+    },
+    {
+      "word": "fraud",
+      "forms": [],
+      "meaningAr": "احتيال",
+      "example": "He was arrested for credit card fraud."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Abdulrahman originally plan for his café?",
+      "options": [
+        "A contactless reader",
+        "A simple cash register and a drawer of coins",
+        "Only online orders"
+      ],
+      "answer": "A simple cash register and a drawer of coins"
+    },
+    {
+      "question": "What happened in Saudi Arabia, according to the text?",
+      "options": [
+        "Cash was banned",
+        "Electronic payments overtook cash in retail transactions",
+        "Banks stopped issuing cards"
+      ],
+      "answer": "Electronic payments overtook cash in retail transactions"
+    },
+    {
+      "question": "Why have authorities in Sweden asked banks to keep handling cash?",
+      "options": [
+        "To reduce fraud",
+        "So that people without digital access are not excluded",
+        "To help tourists"
+      ],
+      "answer": "So that people without digital access are not excluded"
+    },
+    {
+      "question": "Why does Abdulrahman still keep a box of coins?",
+      "options": [
+        "For emergencies",
+        "One old customer always pays in cash",
+        "For tips"
+      ],
+      "answer": "One old customer always pays in cash"
+    }
+  ],
+  "prompts": [
+    "How do you usually pay: cash, card or phone? Why?",
+    "Would you like to live in a completely cashless society? Who might be excluded?",
+    "Have you or anyone you know been a victim of fraud? Do contactless transactions feel safe to you?"
+  ]
+}

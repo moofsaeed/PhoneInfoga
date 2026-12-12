@@ -1,0 +1,97 @@
+{
+  "id": "b2-plus-when-teams-disagree",
+  "level": "B2+",
+  "book": 1,
+  "order": 3,
+  "title": "When Teams Disagree",
+  "titleAr": "عندما يختلف الفريق",
+  "text": "Most people think of conflict at work as something to avoid. However, research on high-performing teams tends to suggest the opposite: teams that never disagree often make worse decisions, because problems are not discussed openly. The real question, it seems, is not whether teams disagree, but how.\n\nConsider a marketing team in a bank in Doha, which was preparing a major campaign. The creative director wanted bold, humorous advertisements; the compliance manager was worried that humor might seem unprofessional for a bank. In meetings, the tension grew. Comments became personal, and junior colleagues stopped speaking. Within weeks, the project was behind schedule.\n\nOrganizational psychologists distinguish between two types of conflict. Task conflict, disagreement about ideas and methods, can be constructive, since it forces people to examine assumptions. Relationship conflict, on the other hand, which involves personal dislike and blame, tends to damage trust and performance. The danger is that task conflict can easily turn into relationship conflict if it is not handled carefully.\n\nIn the Doha bank, the department head decided to mediate before the situation could escalate further. She met each person separately and listened to their concerns. It appeared that the compliance manager's real grievance was not humor itself, but the feeling that she was always consulted too late. The creative director, for his part, felt that his ideas were dismissed without discussion.\n\nThe solution was surprisingly simple. Compliance was invited to the very first brainstorming session of future projects, and the team agreed on a few ground rules: criticize ideas, not people; let everyone speak before decisions are made.\n\nLanguage plays a role too. Phrases such as \"It seems to me that…\" or \"I tend to think…\" allow people to express disagreement without sounding aggressive. They signal an opinion rather than a fact, which makes it easier for others to respond.\n\nThe campaign was eventually launched, slightly less humorous than originally planned, and it was the bank's most successful in years.",
+  "words": [
+    {
+      "word": "tension",
+      "forms": [
+        "tensions"
+      ],
+      "meaningAr": "توتّر",
+      "example": "There was tension between the two managers."
+    },
+    {
+      "word": "mediate",
+      "forms": [
+        "mediates",
+        "mediated",
+        "mediating",
+        "mediator"
+      ],
+      "meaningAr": "يتوسّط لحل خلاف",
+      "example": "A lawyer mediated between the two families."
+    },
+    {
+      "word": "escalate",
+      "forms": [
+        "escalates",
+        "escalated",
+        "escalating"
+      ],
+      "meaningAr": "يتصاعد؛ يتفاقم",
+      "example": "The argument escalated into a fight."
+    },
+    {
+      "word": "constructive",
+      "forms": [],
+      "meaningAr": "بنّاء",
+      "example": "Thank you for your constructive comments."
+    },
+    {
+      "word": "grievance",
+      "forms": [
+        "grievances"
+      ],
+      "meaningAr": "شكوى؛ شعور بالظلم",
+      "example": "Workers can raise grievances with HR."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does research on high-performing teams tend to suggest?",
+      "options": [
+        "They never disagree",
+        "Teams that never disagree often make worse decisions",
+        "Conflict should always be avoided"
+      ],
+      "answer": "Teams that never disagree often make worse decisions"
+    },
+    {
+      "question": "What is the difference between task conflict and relationship conflict?",
+      "options": [
+        "There is no difference",
+        "Task conflict is about ideas; relationship conflict involves personal dislike",
+        "Relationship conflict is always constructive"
+      ],
+      "answer": "Task conflict is about ideas; relationship conflict involves personal dislike"
+    },
+    {
+      "question": "What was the compliance manager's real grievance?",
+      "options": [
+        "She disliked the creative director",
+        "She was always consulted too late",
+        "She wanted a bigger budget"
+      ],
+      "answer": "She was always consulted too late"
+    },
+    {
+      "question": "Which ground rule did the team agree on?",
+      "options": [
+        "Only managers can speak",
+        "Criticize ideas, not people",
+        "No humor in advertisements"
+      ],
+      "answer": "Criticize ideas, not people"
+    }
+  ],
+  "prompts": [
+    "Have you ever been part of a team where people disagreed strongly? What happened?",
+    "How can disagreement at work be constructive rather than personal?",
+    "What would you do to mediate between two colleagues before a conflict escalates? What causes tension and grievances at work?"
+  ]
+}

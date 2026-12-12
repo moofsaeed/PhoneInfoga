@@ -1,0 +1,96 @@
+{
+  "id": "b2-plus-do-we-still-need-libraries",
+  "level": "B2+",
+  "book": 2,
+  "order": 9,
+  "title": "Do We Still Need Libraries?",
+  "titleAr": "هل ما زلنا بحاجة إلى المكتبات؟",
+  "text": "With almost any book, article or film available on a phone in seconds, it might seem that public libraries have outlived their purpose. Why would anyone travel to a building to borrow a book that can be downloaded instantly? Yet in many parts of the world, including the Arab region, libraries are not disappearing. They are being reinvented.\n\nConsider the Qatar National Library, which opened in Doha in 2017. Its striking building, designed by the Dutch architect Rem Koolhaas, holds more than a million books, but books are only part of its role. It offers coding classes, 3D printers, recording studios, children's programs and quiet study spaces, and it has become one of the busiest public spaces in the city. Its heritage collection includes rare manuscripts and maps which are being digitized so that researchers worldwide can access them online.\n\nThis reflects a broader transformation. Libraries are increasingly seen not just as storage for books, but as community hubs: places where people can learn, meet and access services that might otherwise be unavailable to them. For people without a computer at home, a library may be the only place to apply for jobs online or complete school assignments.\n\nLibraries also play a vital role in promoting literacy. Children's reading programs, storytelling sessions and summer reading challenges can encourage a lifelong habit of reading, which research links to better educational outcomes. Increasingly, libraries also teach digital literacy, helping people distinguish reliable information from misinformation.\n\nNevertheless, challenges remain. Many libraries face budget cuts, and some argue that public money could be better spent elsewhere. Libraries that fail to adapt risk losing their relevance, particularly among younger generations.\n\nArguably, it is precisely in a digital age that libraries should be protected. As archives, they preserve knowledge that might otherwise be lost when websites disappear. As free public spaces, they belong to everyone, regardless of income. Perhaps the question should not be whether libraries can survive, but what our cities would lose without them.",
+  "words": [
+    {
+      "word": "archive",
+      "forms": [
+        "archives"
+      ],
+      "meaningAr": "أرشيف",
+      "example": "The newspaper's archive goes back a hundred years."
+    },
+    {
+      "word": "digitize",
+      "forms": [
+        "digitizes",
+        "digitized",
+        "digitizing"
+      ],
+      "meaningAr": "يرقمن؛ يحوّل إلى صيغة رقمية",
+      "example": "The museum is digitizing its old photographs."
+    },
+    {
+      "word": "literacy",
+      "forms": [
+        "literate"
+      ],
+      "meaningAr": "معرفة القراءة والكتابة؛ محو الأمية",
+      "example": "The country has a high literacy rate."
+    },
+    {
+      "word": "hub",
+      "forms": [
+        "hubs"
+      ],
+      "meaningAr": "مركز؛ محور نشاط",
+      "example": "Dubai is a major transport hub."
+    },
+    {
+      "word": "relevance",
+      "forms": [
+        "relevant"
+      ],
+      "meaningAr": "الأهمية؛ الصلة بالواقع",
+      "example": "This old law has lost its relevance."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the Qatar National Library offer besides books?",
+      "options": [
+        "Only cafés",
+        "Coding classes, 3D printers, recording studios and study spaces",
+        "A cinema and a shopping mall"
+      ],
+      "answer": "Coding classes, 3D printers, recording studios and study spaces"
+    },
+    {
+      "question": "Why are rare manuscripts being digitized?",
+      "options": [
+        "To sell them",
+        "So that researchers worldwide can access them online",
+        "Because the paper is being thrown away"
+      ],
+      "answer": "So that researchers worldwide can access them online"
+    },
+    {
+      "question": "Why are libraries important for people without a computer at home?",
+      "options": [
+        "They can borrow computers to take home",
+        "They may be the only place to apply for jobs online or do assignments",
+        "They get free internet at home"
+      ],
+      "answer": "They may be the only place to apply for jobs online or do assignments"
+    },
+    {
+      "question": "What is the writer's final argument?",
+      "options": [
+        "Libraries should close",
+        "In a digital age, libraries should be protected",
+        "Libraries should only hold e-books"
+      ],
+      "answer": "In a digital age, libraries should be protected"
+    }
+  ],
+  "prompts": [
+    "When did you last visit a library? What did you do there?",
+    "Should libraries digitize all their collections? What is the value of a physical archive?",
+    "How can libraries keep their relevance for young people? Should they become community hubs that also teach digital literacy?"
+  ]
+}

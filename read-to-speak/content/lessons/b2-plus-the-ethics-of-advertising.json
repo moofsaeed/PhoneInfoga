@@ -1,0 +1,103 @@
+{
+  "id": "b2-plus-the-ethics-of-advertising",
+  "level": "B2+",
+  "book": 2,
+  "order": 2,
+  "title": "The Ethics of Advertising",
+  "titleAr": "أخلاقيات الإعلان",
+  "text": "Advertising is everywhere: on billboards along the highway, before every video we watch, and increasingly woven into the content we scroll through on social media. Its purpose is simple: to make us want things. But where does persuasion end and manipulation begin?\n\nAdvertisers have always used psychology. Limited-time offers create a sense of urgency; images of happy families suggest that a product will bring us happiness; celebrity faces borrow trust that the product itself has not earned. Most adults recognize these techniques. The ethical concerns arise when advertising targets people who are less able to recognize them.\n\nChildren are the clearest example. Studies suggest that young children cannot reliably distinguish between advertising and normal content. Yet many games and video channels aimed at children are filled with ads for sugary snacks and toys. Many health experts argue that advertising unhealthy food to children shouldn't be allowed at all, and several countries have already introduced restrictions.\n\nOther vulnerable groups include people struggling with debt, who may be targeted with ads for high-interest loans, and teenagers, who may be shown unrealistic body images that damage their self-esteem. Online advertising makes this targeting more precise than ever. Algorithms can identify a target audience based on searches, location and behavior, sometimes detecting emotional states such as loneliness or anxiety.\n\nInfluencer marketing raises further questions. When a popular personality on Instagram praises a skincare product, followers may assume it is a genuine recommendation. If the influencer has been paid to endorse it, many argue, they ought to disclose this clearly. In the UAE, influencers must hold a license, and authorities expect paid posts to be labeled as advertising.\n\nCritics argue that companies should take more responsibility, and that regulators ought to have acted sooner. Defenders of the industry respond that advertising funds free content and that consumers are capable of making their own choices.\n\nPerhaps the real test is simple: would a company be comfortable if its customers fully understood how they were being persuaded? If the answer is no, something has probably gone wrong.",
+  "words": [
+    {
+      "word": "manipulate",
+      "forms": [
+        "manipulates",
+        "manipulated",
+        "manipulating",
+        "manipulation"
+      ],
+      "meaningAr": "يتلاعب بـ",
+      "example": "Some ads try to manipulate our emotions."
+    },
+    {
+      "word": "target audience",
+      "forms": [
+        "target audiences"
+      ],
+      "meaningAr": "الجمهور المستهدف",
+      "example": "The target audience for this app is teenagers."
+    },
+    {
+      "word": "vulnerable",
+      "forms": [
+        "vulnerability"
+      ],
+      "meaningAr": "ضعيف؛ عرضة للأذى",
+      "example": "Elderly people are vulnerable to online scams."
+    },
+    {
+      "word": "disclose",
+      "forms": [
+        "discloses",
+        "disclosed",
+        "disclosing",
+        "disclosure"
+      ],
+      "meaningAr": "يكشف عن؛ يُفصح",
+      "example": "The company did not disclose its profits."
+    },
+    {
+      "word": "endorse",
+      "forms": [
+        "endorses",
+        "endorsed",
+        "endorsing",
+        "endorsement"
+      ],
+      "meaningAr": "يروّج لـ؛ يؤيّد علنًا",
+      "example": "The famous player endorses a sports brand."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "When do ethical concerns about advertising arise, according to the text?",
+      "options": [
+        "When ads are too expensive",
+        "When ads target people less able to recognize the techniques",
+        "When ads use music"
+      ],
+      "answer": "When ads target people less able to recognize the techniques"
+    },
+    {
+      "question": "Why are children a particular concern?",
+      "options": [
+        "They have money to spend",
+        "Young children cannot reliably distinguish ads from normal content",
+        "They watch too much TV"
+      ],
+      "answer": "Young children cannot reliably distinguish ads from normal content"
+    },
+    {
+      "question": "What can algorithms detect, according to the text?",
+      "options": [
+        "Only people's ages",
+        "Emotional states such as loneliness or anxiety",
+        "People's passwords"
+      ],
+      "answer": "Emotional states such as loneliness or anxiety"
+    },
+    {
+      "question": "What is expected of paid posts in the UAE?",
+      "options": [
+        "They must be in Arabic",
+        "They should be labeled as advertising",
+        "They are banned"
+      ],
+      "answer": "They should be labeled as advertising"
+    }
+  ],
+  "prompts": [
+    "Which advertisements do you find most persuasive? Have you ever felt manipulated by an ad?",
+    "Who do you think is most vulnerable to advertising? Should some kinds of ads be banned completely?",
+    "Should influencers always disclose when they are paid to endorse a product? Who is the target audience for the ads you see most often?"
+  ]
+}

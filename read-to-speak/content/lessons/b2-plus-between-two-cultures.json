@@ -1,0 +1,95 @@
+{
+  "id": "b2-plus-between-two-cultures",
+  "level": "B2+",
+  "book": 2,
+  "order": 4,
+  "title": "Between Two Cultures",
+  "titleAr": "بين ثقافتين",
+  "text": "Karim was born in Manchester to Egyptian parents. At home, he spoke Arabic, ate his mother's molokhia and prayed with his father on Fridays. At school, he spoke English, played football with his friends and celebrated birthdays with pizza. For most of his childhood, he moved between these two worlds without thinking about it. It was only as a teenager that he began to wonder where he really belonged.\n\nHis experience is shared by millions of children of immigrants, and increasingly by the children of expatriate families in the Gulf. In cities like Dubai and Doha, where foreign residents make up the majority of the population, many children grow up in one country while holding the passport of another, which they may visit only during summer holidays. They are sometimes called \"third culture kids\": they absorb elements of their parents' culture and their host country's culture, and create a third identity that belongs fully to neither.\n\nThe advantages are considerable. Many are bilingual or multilingual, which research associates with greater mental flexibility. They often adapt easily to new environments and feel comfortable with people from different backgrounds, skills that employers increasingly value.\n\nYet the challenges, although less visible, can be significant. Some feel pressure to assimilate completely into the mainstream culture, while their families expect them to preserve traditions. Others feel alienated in both places: too foreign in the country where they live, and too foreign when they \"go home.\" Questions as simple as \"Where are you from?\" can be surprisingly hard to answer.\n\nPsychologists suggest that the most successful approach is not to choose one culture over the other, but to integrate both. Families can help by talking openly about identity, maintaining the heritage language while valuing the local one, and accepting that their children's sense of home may differ from their own.\n\nKarim, now thirty, has made his peace with the question. \"For years, I thought I had to choose,\" he says. \"Now I realize I don't have half of two identities. I have two whole ones.\"",
+  "words": [
+    {
+      "word": "expatriate",
+      "forms": [
+        "expatriates"
+      ],
+      "meaningAr": "مغترب؛ وافد يعيش خارج بلده",
+      "example": "Many expatriates in Dubai work in banking."
+    },
+    {
+      "word": "assimilate",
+      "forms": [
+        "assimilates",
+        "assimilated",
+        "assimilating",
+        "assimilation"
+      ],
+      "meaningAr": "يندمج (في ثقافة أخرى)",
+      "example": "Immigrant children often assimilate quickly."
+    },
+    {
+      "word": "identity",
+      "forms": [
+        "identities"
+      ],
+      "meaningAr": "هوية",
+      "example": "Language is an important part of our identity."
+    },
+    {
+      "word": "bilingual",
+      "forms": [],
+      "meaningAr": "ثنائي اللغة",
+      "example": "Their children are bilingual in Arabic and French."
+    },
+    {
+      "word": "alienated",
+      "forms": [
+        "alienation"
+      ],
+      "meaningAr": "يشعر بالغربة أو العزلة",
+      "example": "He felt alienated from his old friends."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "When did Karim begin to wonder where he belonged?",
+      "options": [
+        "As a young child",
+        "As a teenager",
+        "After he got married"
+      ],
+      "answer": "As a teenager"
+    },
+    {
+      "question": "What are \"third culture kids\"?",
+      "options": [
+        "Children who speak three languages",
+        "Children who create an identity that belongs fully to neither culture",
+        "Children of diplomats only"
+      ],
+      "answer": "Children who create an identity that belongs fully to neither culture"
+    },
+    {
+      "question": "What advantage does research associate with being bilingual?",
+      "options": [
+        "Higher salaries",
+        "Greater mental flexibility",
+        "Better memory for numbers"
+      ],
+      "answer": "Greater mental flexibility"
+    },
+    {
+      "question": "What approach do psychologists suggest?",
+      "options": [
+        "Choose one culture",
+        "Integrate both cultures",
+        "Avoid talking about identity"
+      ],
+      "answer": "Integrate both cultures"
+    }
+  ],
+  "prompts": [
+    "Do you know people who grew up between two cultures? What was their experience?",
+    "Is it better for immigrants to assimilate or to keep their own culture? Why?",
+    "Are you bilingual, or would you like your children to be? Have you ever felt alienated, and what shapes your identity most?"
+  ]
+}

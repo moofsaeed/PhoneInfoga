@@ -1,0 +1,92 @@
+{
+  "id": "b2-plus-doing-business-across-cultures",
+  "level": "B2+",
+  "book": 1,
+  "order": 5,
+  "title": "Doing Business Across Cultures",
+  "titleAr": "العمل التجاري عبر الثقافات",
+  "text": "When a Saudi delegation first visited a German manufacturing company to discuss a partnership, the meeting nearly failed within the first hour. The German team had prepared a detailed agenda and expected to start discussing technical specifications immediately. The Saudi visitors, on the other hand, expected to spend time getting to know their hosts, drinking coffee and talking about family and travel. Each side left the first meeting slightly puzzled by the other.\n\nSituations like this are common in international business, and they are rarely about bad intentions. Cultural researchers have identified several areas where expectations tend to differ. It is important to remember, though, that these are generalizations: individuals vary enormously, and many professionals adapt their style to the situation.\n\nOn the whole, business in the Gulf tends to be relationship-based. Trust is built personally before contracts are signed, and building rapport over several meetings, meals and phone calls is seen as an essential part of the process. Many Northern European and North American companies, by contrast, tend to be more task-focused, separating personal relationships from business decisions.\n\nAttitudes to time also vary. In some cultures, being punctual is a sign of respect, and a meeting that starts ten minutes late is a problem. In others, schedules are generally treated as more flexible, and relationships take priority over the clock.\n\nHierarchy is another important difference. In many Arab and Asian organizations, decisions are often made by senior figures, and junior staff may hesitate to contradict their managers in public. In flatter organizations, such as many in Scandinavia, an intern might openly challenge the CEO in a meeting.\n\nBusiness etiquette covers smaller details too: how to exchange business cards, whether to use first names, and which topics to avoid in conversation.\n\nThe German and Saudi teams eventually signed a successful agreement. Both sides had learned something. As the German project manager later said, \"The coffee wasn't a waste of time. It was the most important part of the deal.\" Most cultural misunderstanding, it seems, comes not from difference itself, but from assuming that everyone thinks the way we do.",
+  "words": [
+    {
+      "word": "etiquette",
+      "forms": [],
+      "meaningAr": "آداب السلوك والتعامل",
+      "example": "Business etiquette varies from country to country."
+    },
+    {
+      "word": "hierarchy",
+      "forms": [
+        "hierarchies",
+        "hierarchical"
+      ],
+      "meaningAr": "التسلسل الهرمي؛ التراتبية",
+      "example": "The company has a very strict hierarchy."
+    },
+    {
+      "word": "punctual",
+      "forms": [
+        "punctuality"
+      ],
+      "meaningAr": "دقيق في مواعيده",
+      "example": "Please be punctual: the meeting starts at nine."
+    },
+    {
+      "word": "rapport",
+      "forms": [],
+      "meaningAr": "علاقة ودّية وتفاهم",
+      "example": "She quickly built a rapport with her students."
+    },
+    {
+      "word": "misunderstanding",
+      "forms": [
+        "misunderstandings",
+        "misunderstand"
+      ],
+      "meaningAr": "سوء فهم",
+      "example": "There was a misunderstanding about the price."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did the first meeting nearly fail?",
+      "options": [
+        "The Saudi team arrived late",
+        "The two sides had different expectations about how to start",
+        "The German team was rude"
+      ],
+      "answer": "The two sides had different expectations about how to start"
+    },
+    {
+      "question": "What does the text say about generalizations?",
+      "options": [
+        "They are always true",
+        "Individuals vary enormously, and many adapt their style",
+        "They should never be used"
+      ],
+      "answer": "Individuals vary enormously, and many adapt their style"
+    },
+    {
+      "question": "How is business in the Gulf described \"on the whole\"?",
+      "options": [
+        "Task-focused",
+        "Relationship-based",
+        "Very informal"
+      ],
+      "answer": "Relationship-based"
+    },
+    {
+      "question": "What did the German project manager say later?",
+      "options": [
+        "The coffee wasted time",
+        "The coffee was the most important part of the deal",
+        "They should have used email instead"
+      ],
+      "answer": "The coffee was the most important part of the deal"
+    }
+  ],
+  "prompts": [
+    "Have you ever worked or studied with people from very different cultures? What surprised you?",
+    "Is it important to be punctual in your culture? How strong is hierarchy in workplaces you know?",
+    "How do you build rapport with new colleagues? Tell me about a cultural misunderstanding or a point of etiquette that confused you."
+  ]
+}

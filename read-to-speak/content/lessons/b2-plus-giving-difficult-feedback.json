@@ -1,0 +1,90 @@
+{
+  "id": "b2-plus-giving-difficult-feedback",
+  "level": "B2+",
+  "book": 1,
+  "order": 4,
+  "title": "Giving Difficult Feedback",
+  "titleAr": "تقديم الملاحظات الصعبة",
+  "text": "Hamad had been managing a small team at an engineering firm in Abu Dhabi for six months when he faced the conversation he had been dreading. One of his most experienced engineers, Sanjay, had missed three deadlines in a row, and the client was beginning to complain. Hamad had hinted at the problem twice, but nothing had changed.\n\nMany managers struggle with situations like this. In cultures that value politeness and harmony, including much of the Arab world, direct criticism can feel uncomfortable, even rude. As a result, feedback is often so indirect that the message is lost entirely. Yet avoiding the conversation tends to make things worse: problems continue, other team members become frustrated, and morale falls.\n\nExperts suggest finding a balance between being candid and being tactful. Candid feedback is honest and specific; tactful feedback is delivered with care and respect. Tentative language can help soften a message without hiding it. Compare \"Your work is late and unacceptable\" with \"I might be wrong, but it seems that the last three deliverables have been late. Could we perhaps talk about what's been happening?\"\n\nIt also helps to describe behavior rather than judge character. \"The report arrived two days after the deadline\" is a fact; \"You're unreliable\" is a label, and it is likely to make the person defensive.\n\nWhen Hamad finally spoke to Sanjay privately, he used this approach. He described the missed deadlines and their effect on the client, and then asked a question rather than making an accusation. It turned out that Sanjay's father was seriously ill, and he had been travelling back and forth to India. He had not wanted to mention it.\n\nTogether, they agreed on a plan: a temporary reduction in Sanjay's workload, and a weekly check-in. Hamad made it clear that Sanjay was still accountable for his projects, but that the team would support him.\n\n\"I should have spoken to him two months earlier,\" Hamad admits. \"Difficult conversations rarely get easier when you wait.\"",
+  "words": [
+    {
+      "word": "candid",
+      "forms": [
+        "candidly"
+      ],
+      "meaningAr": "صريح",
+      "example": "I'll be candid with you: the plan won't work."
+    },
+    {
+      "word": "defensive",
+      "forms": [],
+      "meaningAr": "دفاعي؛ يتخذ موقف الدفاع",
+      "example": "He gets defensive when anyone criticizes him."
+    },
+    {
+      "word": "tactful",
+      "forms": [
+        "tact"
+      ],
+      "meaningAr": "لبق؛ يراعي المشاعر في كلامه",
+      "example": "She gave a tactful answer to a difficult question."
+    },
+    {
+      "word": "morale",
+      "forms": [],
+      "meaningAr": "الروح المعنوية",
+      "example": "Team morale was low after the bad results."
+    },
+    {
+      "word": "accountable",
+      "forms": [
+        "accountability"
+      ],
+      "meaningAr": "مسؤول ومُحاسَب",
+      "example": "Managers must be accountable for their decisions."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What problem did Hamad have with Sanjay?",
+      "options": [
+        "He was rude to clients",
+        "He had missed three deadlines in a row",
+        "He wanted a higher salary"
+      ],
+      "answer": "He had missed three deadlines in a row"
+    },
+    {
+      "question": "What happens when managers avoid difficult conversations, according to the text?",
+      "options": [
+        "Problems solve themselves",
+        "Problems continue, and morale falls",
+        "The team becomes more productive"
+      ],
+      "answer": "Problems continue, and morale falls"
+    },
+    {
+      "question": "Why should feedback describe behavior rather than character?",
+      "options": [
+        "It is shorter",
+        "Labels are likely to make the person defensive",
+        "It is required by HR"
+      ],
+      "answer": "Labels are likely to make the person defensive"
+    },
+    {
+      "question": "What did Hamad learn from the conversation?",
+      "options": [
+        "Sanjay was lazy",
+        "Sanjay's father was seriously ill",
+        "Sanjay wanted to leave the company"
+      ],
+      "answer": "Sanjay's father was seriously ill"
+    }
+  ],
+  "prompts": [
+    "Is it easy for you to be candid with colleagues or friends? Why?",
+    "How can you give feedback that is tactful but still clear? How do you react when you feel defensive?",
+    "What makes team morale go up or down? How can a manager keep people accountable and still support them?"
+  ]
+}

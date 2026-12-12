@@ -1,0 +1,95 @@
+{
+  "id": "b2-plus-negotiating-your-salary",
+  "level": "B2+",
+  "book": 1,
+  "order": 2,
+  "title": "Negotiating Your Salary",
+  "titleAr": "التفاوض على راتبك",
+  "text": "When Noor received a job offer from a technology company in Dubai, her first instinct was to accept immediately. The salary was higher than in her current job, and she was afraid that asking for more might make the company withdraw the offer. A friend in HR persuaded her otherwise. \"If you don't negotiate now,\" she said, \"you'll be paying for it for years.\"\n\nResearch supports this. Starting salaries tend to shape future pay rises, bonuses and even pensions, so a small difference at the start can grow into a large sum over a career. Yet surveys suggest that many employees, women in particular, never negotiate their first offer.\n\nThe first step is preparation. Noor researched benchmark salaries for similar roles in the UAE, using industry reports and conversations with people in the field. She discovered that the offer was about fifteen percent below the market average.\n\nNext, she prepared to justify her request. Instead of saying she needed more money, she focused on her value to the company: her experience with a specific software platform, two successful projects she had led, and her Arabic and English skills, which would be useful with regional clients.\n\nWhen she replied to the offer, she was polite but clear. \"I'm very excited about this role. Based on my research and experience, I was hoping for a salary closer to twenty-three thousand dirhams. If we could reach that figure, I'd be happy to sign this week.\"\n\nThe company came back with a counteroffer: twenty-one thousand, plus a housing allowance and an extra week of annual leave. Noor accepted. \"If the salary had been fixed, I would have asked about other perks, like training or flexible hours,\" she says.\n\nHer advice is simple: \"Know your worth, and be ready to explain it. Most employers expect you to negotiate. If you don't, they assume you're happy with less.\"",
+  "words": [
+    {
+      "word": "benchmark",
+      "forms": [
+        "benchmarks"
+      ],
+      "meaningAr": "معيار مرجعي للمقارنة",
+      "example": "Use last year's sales as a benchmark."
+    },
+    {
+      "word": "counteroffer",
+      "forms": [
+        "counteroffers"
+      ],
+      "meaningAr": "عرض مضاد",
+      "example": "The buyer made a counteroffer of 300,000 riyals."
+    },
+    {
+      "word": "perk",
+      "forms": [
+        "perks"
+      ],
+      "meaningAr": "ميزة إضافية في الوظيفة",
+      "example": "Free lunch is one of the perks of this job."
+    },
+    {
+      "word": "justify",
+      "forms": [
+        "justifies",
+        "justified",
+        "justifying",
+        "justification"
+      ],
+      "meaningAr": "يبرّر",
+      "example": "Can you justify the high cost of this project?"
+    },
+    {
+      "word": "worth",
+      "forms": [],
+      "meaningAr": "قيمة؛ ما يستحقه الشخص أو الشيء",
+      "example": "She knows her worth and asks for a fair salary."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Noor almost accept the first offer?",
+      "options": [
+        "The salary was perfect",
+        "She was afraid the company might withdraw the offer",
+        "Her friend told her to"
+      ],
+      "answer": "She was afraid the company might withdraw the offer"
+    },
+    {
+      "question": "What did her research show?",
+      "options": [
+        "The offer was above average",
+        "The offer was about fifteen percent below the market average",
+        "Salaries in the UAE were falling"
+      ],
+      "answer": "The offer was about fifteen percent below the market average"
+    },
+    {
+      "question": "How did she justify her request?",
+      "options": [
+        "By talking about her expenses",
+        "By focusing on her value to the company",
+        "By mentioning another job offer"
+      ],
+      "answer": "By focusing on her value to the company"
+    },
+    {
+      "question": "What did the company's counteroffer include?",
+      "options": [
+        "Twenty-three thousand dirhams",
+        "Twenty-one thousand, a housing allowance and an extra week of leave",
+        "A company car"
+      ],
+      "answer": "Twenty-one thousand, a housing allowance and an extra week of leave"
+    }
+  ],
+  "prompts": [
+    "Have you ever negotiated your salary or a price? How did it go?",
+    "How can you find out the benchmark salary for your job?",
+    "Which perks matter most to you at work? If an employer made you a counteroffer, how would you decide what you are worth?"
+  ]
+}
