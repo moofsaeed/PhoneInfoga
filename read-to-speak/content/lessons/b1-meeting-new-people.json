@@ -1,0 +1,94 @@
+{
+  "id": "b1-meeting-new-people",
+  "level": "B1",
+  "book": 2,
+  "order": 2,
+  "title": "Meeting New People",
+  "titleAr": "التعرّف على أشخاص جدد",
+  "text": "Hani is a new accountant at a company in Kuwait City. In his second week, the company had a dinner for all the staff. Hani is quite shy, and the idea of talking to fifty strangers made him nervous. His colleague Dina, who loves meeting new people, gave him some advice before the dinner.\n\n\"Don't wait for people to come to you,\" she said. \"Walk up, smile and introduce yourself. Then ask questions. People love talking about themselves, don't they?\"\n\n\"But what do I ask?\" said Hani.\n\n\"Easy questions first. Where are you from? Which department do you work in? How long have you been here? Then listen for something you have in common. Maybe you both like football, or you both studied in the same country.\"\n\nAt the dinner, Hani stood near the table for ten minutes, holding a glass of juice. Then he saw a man standing alone. He took a deep breath, walked over and said, \"Hi, I'm Hani. I've just joined the finance team. You're in IT, aren't you?\"\n\nThe man smiled. \"Yes, I'm Yousef. There are a lot of people tonight, aren't there?\" They started talking. It turned out they had a lot in common: both had studied in Jordan, and both supported the same football team. The conversation lasted the whole evening.\n\nOn the way home, Hani sent Dina a message: \"You were right. Strangers are just friends you haven't met yet.\"",
+  "words": [
+    {
+      "word": "introduce",
+      "forms": [
+        "introduces",
+        "introduced",
+        "introducing"
+      ],
+      "meaningAr": "يقدّم (شخصًا أو نفسه للآخرين)",
+      "example": "Let me introduce my wife, Sara."
+    },
+    {
+      "word": "stranger",
+      "forms": [
+        "strangers"
+      ],
+      "meaningAr": "شخص غريب لا تعرفه",
+      "example": "My children don't talk to strangers."
+    },
+    {
+      "word": "conversation",
+      "forms": [
+        "conversations"
+      ],
+      "meaningAr": "محادثة",
+      "example": "We had a long conversation about football."
+    },
+    {
+      "word": "shy",
+      "forms": [
+        "shyness"
+      ],
+      "meaningAr": "خجول",
+      "example": "My son is shy with new people."
+    },
+    {
+      "word": "common",
+      "forms": [],
+      "meaningAr": "مشترك (in common)؛ شائع",
+      "example": "We have a lot in common."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why was Hani nervous about the dinner?",
+      "options": [
+        "He didn't like the food",
+        "He is shy and didn't know most people",
+        "He was late"
+      ],
+      "answer": "He is shy and didn't know most people"
+    },
+    {
+      "question": "What did Dina tell him to listen for?",
+      "options": [
+        "The other person's job title",
+        "Something they have in common",
+        "Mistakes in English"
+      ],
+      "answer": "Something they have in common"
+    },
+    {
+      "question": "How did Hani start talking to Yousef?",
+      "options": [
+        "Yousef came to him first",
+        "He introduced himself and asked a question",
+        "Dina introduced them"
+      ],
+      "answer": "He introduced himself and asked a question"
+    },
+    {
+      "question": "What did Hani and Yousef have in common?",
+      "options": [
+        "They worked in the same team",
+        "They both studied in Jordan and supported the same team",
+        "They lived in the same building"
+      ],
+      "answer": "They both studied in Jordan and supported the same team"
+    }
+  ],
+  "prompts": [
+    "Are you shy or outgoing with strangers? Why?",
+    "How do you usually introduce yourself to new people?",
+    "What questions do you ask to start a conversation? Tell me about someone you have a lot in common with."
+  ]
+}

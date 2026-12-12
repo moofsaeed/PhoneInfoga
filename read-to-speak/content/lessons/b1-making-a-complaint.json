@@ -1,0 +1,100 @@
+{
+  "id": "b1-making-a-complaint",
+  "level": "B1",
+  "book": 2,
+  "order": 5,
+  "title": "Making a Complaint",
+  "titleAr": "تقديم شكوى",
+  "text": "Last week, Mohammed bought a new laptop from an electronics shop. After two days, the screen started to flicker, and the battery lasted only forty minutes. The laptop was clearly faulty.\n\nMohammed was angry, but he remembered his father's advice: \"If you want to complain, be polite but firm. Shouting never helps.\" So he took the laptop and the receipt back to the shop.\n\n\"Good afternoon,\" he said to the young man at the counter. \"I bought this laptop here on Monday, and unfortunately it's faulty. The screen flickers, and the battery doesn't work properly. Would you be able to exchange it for a new one, please?\"\n\nThe assistant looked at the laptop. \"I'm sorry, but we can't exchange it. We'll have to send it for repair. It takes about three weeks.\"\n\n\"Three weeks? I'm afraid that isn't acceptable,\" said Mohammed calmly. \"I need it for work, and it's only two days old. Could I speak to the manager, please?\"\n\nThe manager came, listened to the problem and checked the laptop. Then she apologized. \"You're right. A product this new shouldn't have any problems. We'll exchange it today, and I'll add a free laptop bag for the trouble.\"\n\nMohammed left the shop twenty minutes later with a new laptop and a free bag. \"Being polite works,\" he told his father that evening. \"When you complain calmly, people want to help you.\"",
+  "words": [
+    {
+      "word": "complain",
+      "forms": [
+        "complains",
+        "complained",
+        "complaining",
+        "complaint",
+        "complaints"
+      ],
+      "meaningAr": "يشتكي؛ شكوى",
+      "example": "She complained about the noise."
+    },
+    {
+      "word": "faulty",
+      "forms": [],
+      "meaningAr": "معيب؛ فيه عطل",
+      "example": "The shop replaced the faulty phone."
+    },
+    {
+      "word": "exchange",
+      "forms": [
+        "exchanges",
+        "exchanged",
+        "exchanging"
+      ],
+      "meaningAr": "يستبدل منتجًا بآخر؛ استبدال",
+      "example": "Can I exchange these shoes for a bigger size?"
+    },
+    {
+      "word": "apologize",
+      "forms": [
+        "apologizes",
+        "apologized",
+        "apologizing"
+      ],
+      "meaningAr": "يعتذر",
+      "example": "He apologized for being late."
+    },
+    {
+      "word": "polite",
+      "forms": [
+        "politely"
+      ],
+      "meaningAr": "مهذّب؛ مؤدّب",
+      "example": "Always be polite to the staff."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What was wrong with the laptop?",
+      "options": [
+        "The keyboard was broken",
+        "The screen flickered, and the battery was weak",
+        "It was the wrong color"
+      ],
+      "answer": "The screen flickered, and the battery was weak"
+    },
+    {
+      "question": "What was the father's advice?",
+      "options": [
+        "Ask for your money back",
+        "Be polite but firm",
+        "Write a bad review online"
+      ],
+      "answer": "Be polite but firm"
+    },
+    {
+      "question": "What did the assistant offer first?",
+      "options": [
+        "A new laptop",
+        "A full refund",
+        "To send it for repair"
+      ],
+      "answer": "To send it for repair"
+    },
+    {
+      "question": "What did the manager give Mohammed?",
+      "options": [
+        "A refund and a discount",
+        "A new laptop and a free bag",
+        "A free repair"
+      ],
+      "answer": "A new laptop and a free bag"
+    }
+  ],
+  "prompts": [
+    "Have you ever bought something faulty? What did you do?",
+    "Is it easy for you to complain in a shop or a restaurant? How do you stay polite?",
+    "When did someone last apologize to you? Did a shop ever exchange something for you?"
+  ]
+}

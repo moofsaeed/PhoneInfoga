@@ -1,0 +1,97 @@
+{
+  "id": "b1-the-job-interview",
+  "level": "B1",
+  "book": 1,
+  "order": 2,
+  "title": "The Job Interview",
+  "titleAr": "مقابلة العمل",
+  "text": "Next Tuesday, Laila has an interview for a job as a marketing assistant at a large company in Riyadh. She has applied for six jobs since she graduated in May, but this is her first interview, so she wants to prepare well.\n\nHer older brother, Nasser, has worked in human resources for ten years and has interviewed hundreds of people. On Saturday, he helped her practice.\n\n\"First,\" he said, \"think about your experience. You haven't worked full-time yet, but you've done a lot. You've volunteered at a festival, and you've managed the social media accounts for your university club. That's real experience.\"\n\nThen they talked about skills. Laila is good at writing, and she has learned to use several design programs. \"Give an example for each skill,\" Nasser said. \"Don't just say 'I'm creative'. Show it.\"\n\nLaila was worried about her English. \"Have you ever had an interview in English?\" Nasser asked. She hadn't. So they practiced the answers in English three times, until she felt more confident.\n\n\"One last thing,\" said Nasser. \"The first impression matters. Arrive ten minutes early, smile, and look the interviewer in the eye. Confident people aren't the ones who know everything. They're the ones who prepare.\"\n\nOn Tuesday evening, Laila called him. \"I think it went well,\" she said. \"They asked me exactly what we practiced!\"",
+  "words": [
+    {
+      "word": "experience",
+      "forms": [
+        "experiences",
+        "experienced"
+      ],
+      "meaningAr": "خبرة؛ تجربة",
+      "example": "Do you have any experience in sales?"
+    },
+    {
+      "word": "skill",
+      "forms": [
+        "skills"
+      ],
+      "meaningAr": "مهارة",
+      "example": "Communication is an important skill."
+    },
+    {
+      "word": "confident",
+      "forms": [
+        "confidently"
+      ],
+      "meaningAr": "واثق من نفسه",
+      "example": "She felt confident before the exam."
+    },
+    {
+      "word": "apply",
+      "forms": [
+        "applies",
+        "applied",
+        "applying"
+      ],
+      "meaningAr": "يتقدّم بطلب (لوظيفة أو جامعة)",
+      "example": "I applied for a job at the airport."
+    },
+    {
+      "word": "impression",
+      "forms": [
+        "impressions"
+      ],
+      "meaningAr": "انطباع",
+      "example": "He made a good impression on the manager."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many jobs has Laila applied for since May?",
+      "options": [
+        "Three",
+        "Six",
+        "Ten"
+      ],
+      "answer": "Six"
+    },
+    {
+      "question": "What experience does Nasser say Laila has?",
+      "options": [
+        "Two years in a marketing company",
+        "Volunteering and managing social media for a club",
+        "Teaching design at university"
+      ],
+      "answer": "Volunteering and managing social media for a club"
+    },
+    {
+      "question": "Why did they practice the answers in English three times?",
+      "options": [
+        "The company asked them to",
+        "Laila had never had an interview in English",
+        "Nasser wanted to test her grammar"
+      ],
+      "answer": "Laila had never had an interview in English"
+    },
+    {
+      "question": "According to Nasser, what do confident people do?",
+      "options": [
+        "They know everything",
+        "They talk a lot",
+        "They prepare"
+      ],
+      "answer": "They prepare"
+    }
+  ],
+  "prompts": [
+    "Tell me about your experience. What jobs or projects have you done?",
+    "What is a skill you are proud of? Give an example of when you used it.",
+    "Have you ever applied for a job or a university? How did you try to make a good impression and feel confident?"
+  ]
+}

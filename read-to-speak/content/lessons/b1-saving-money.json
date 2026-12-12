@@ -1,0 +1,95 @@
+{
+  "id": "b1-saving-money",
+  "level": "B1",
+  "book": 1,
+  "order": 3,
+  "title": "Saving Money",
+  "titleAr": "ادّخار المال",
+  "text": "When Khalid and Asma got married two years ago, they didn't think much about money. They ate out four times a week, bought the newest phones and booked a holiday every summer. By last January, they had a credit card debt of 18,000 riyals, and they couldn't sleep at night.\n\n\"If we don't change something, we'll never buy a house,\" said Asma. So they sat down and made a monthly budget.\n\nFirst, they wrote down every expense: rent, the car, electricity, food, phones and online services. Then they looked for things to cut. \"If we cook at home on weekdays, we'll save about 1,500 riyals a month,\" said Khalid. They stopped paying for two streaming services that they never watched and changed to a cheaper phone plan.\n\nThey also changed the way they shop. Now they look for a bargain before they buy anything big. Last month, Khalid wanted a new television. Instead of buying it on the first day, he waited for the end-of-season sales and found a bargain: the same TV for 900 riyals less.\n\nThey still go out, but only when they can afford it. \"If something isn't in the budget, we don't buy it,\" says Asma.\n\nAfter ten months, they have paid off the whole debt. \"If we continue like this,\" Khalid says, \"we'll have enough for a deposit on a house in three years.\"",
+  "words": [
+    {
+      "word": "budget",
+      "forms": [
+        "budgets"
+      ],
+      "meaningAr": "ميزانية",
+      "example": "We made a budget for our holiday."
+    },
+    {
+      "word": "afford",
+      "forms": [
+        "affords",
+        "afforded"
+      ],
+      "meaningAr": "يقدر على تحمّل تكلفة شيء",
+      "example": "I can't afford a new car this year."
+    },
+    {
+      "word": "expense",
+      "forms": [
+        "expenses"
+      ],
+      "meaningAr": "مصروف؛ نفقة",
+      "example": "Rent is our biggest expense."
+    },
+    {
+      "word": "bargain",
+      "forms": [
+        "bargains"
+      ],
+      "meaningAr": "صفقة رابحة؛ شيء بسعر ممتاز",
+      "example": "This jacket was a real bargain."
+    },
+    {
+      "word": "debt",
+      "forms": [
+        "debts"
+      ],
+      "meaningAr": "دَين",
+      "example": "He paid off all his debts last year."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How much credit card debt did they have last January?",
+      "options": [
+        "1,500 riyals",
+        "9,000 riyals",
+        "18,000 riyals"
+      ],
+      "answer": "18,000 riyals"
+    },
+    {
+      "question": "How much will they save if they cook at home on weekdays?",
+      "options": [
+        "900 riyals a month",
+        "About 1,500 riyals a month",
+        "18,000 riyals a year"
+      ],
+      "answer": "About 1,500 riyals a month"
+    },
+    {
+      "question": "How did Khalid find a bargain on a television?",
+      "options": [
+        "He bought it from abroad",
+        "He waited for the end-of-season sales",
+        "He bought a used one"
+      ],
+      "answer": "He waited for the end-of-season sales"
+    },
+    {
+      "question": "What is their plan for the future?",
+      "options": [
+        "To book a long holiday",
+        "To buy new phones",
+        "To save for a deposit on a house"
+      ],
+      "answer": "To save for a deposit on a house"
+    }
+  ],
+  "prompts": [
+    "What is your biggest monthly expense? Do you make a budget?",
+    "Tell me about a bargain you found. What did you buy, and how much did you save?",
+    "What would you like to buy but can't afford now? What will happen if people get into debt?"
+  ]
+}

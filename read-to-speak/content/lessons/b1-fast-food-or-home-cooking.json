@@ -1,0 +1,92 @@
+{
+  "id": "b1-fast-food-or-home-cooking",
+  "level": "B1",
+  "book": 2,
+  "order": 9,
+  "title": "Fast Food or Home Cooking?",
+  "titleAr": "وجبات سريعة أم طبخ منزلي؟",
+  "text": "Fast food is everywhere in the Gulf. There are burger and fried chicken restaurants on almost every street, and delivery apps can bring a meal to your door in twenty minutes. It's cheap, it's tasty and it's very convenient. But is it as good as home cooking?\n\nDr. Amal Al-Rashid, a nutrition expert in Kuwait, says no. \"A typical fast food meal of a burger, fries and a soft drink can have more than 1,200 calories. That's more than half of what most adults need in a whole day,\" she explains. \"And the portions keep getting bigger. A large drink today is twice as big as a large drink thirty years ago.\"\n\nHomemade food, on the other hand, is usually healthier because you control what goes into it. You can use less oil, less salt and fresher ingredients. \"A homemade chicken and rice dish often has about half as many calories as the same dish from a restaurant,\" Dr. Amal says.\n\nOf course, cooking isn't as convenient as ordering. Many people work long hours and arrive home tired. Dr. Amal's advice is to cook large amounts at the weekend and keep portions in the fridge for weekday meals. \"It takes almost as long to cook four portions as one,\" she says.\n\nShe doesn't tell people to give up fast food completely. \"A healthy diet is about enjoying food sensibly. Have a burger once a week if you want. Just don't make it your daily diet.\"",
+  "words": [
+    {
+      "word": "diet",
+      "forms": [
+        "diets"
+      ],
+      "meaningAr": "النظام الغذائي؛ حِمية",
+      "example": "A good diet includes a lot of vegetables."
+    },
+    {
+      "word": "portion",
+      "forms": [
+        "portions"
+      ],
+      "meaningAr": "حصّة؛ كمية من الطعام لشخص واحد",
+      "example": "The portions at this restaurant are huge."
+    },
+    {
+      "word": "homemade",
+      "forms": [],
+      "meaningAr": "منزلي الصنع",
+      "example": "Nothing tastes better than homemade bread."
+    },
+    {
+      "word": "calorie",
+      "forms": [
+        "calories"
+      ],
+      "meaningAr": "سُعرة حرارية",
+      "example": "This drink has 300 calories."
+    },
+    {
+      "word": "convenient",
+      "forms": [
+        "convenience"
+      ],
+      "meaningAr": "مريح وسهل؛ مناسب",
+      "example": "Online shopping is very convenient."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many calories can a typical fast food meal have?",
+      "options": [
+        "About 500",
+        "About 800",
+        "More than 1,200"
+      ],
+      "answer": "More than 1,200"
+    },
+    {
+      "question": "What has happened to the size of drinks?",
+      "options": [
+        "They are smaller than before",
+        "A large drink is twice as big as thirty years ago",
+        "They have stayed the same"
+      ],
+      "answer": "A large drink is twice as big as thirty years ago"
+    },
+    {
+      "question": "Why is homemade food usually healthier?",
+      "options": [
+        "It is more expensive",
+        "You control what goes into it",
+        "It is cooked faster"
+      ],
+      "answer": "You control what goes into it"
+    },
+    {
+      "question": "What is Dr. Amal's advice for busy people?",
+      "options": [
+        "Order smaller meals",
+        "Cook large amounts at the weekend and keep portions for weekdays",
+        "Stop eating fast food completely"
+      ],
+      "answer": "Cook large amounts at the weekend and keep portions for weekdays"
+    }
+  ],
+  "prompts": [
+    "How often do you eat fast food? Why is it so convenient?",
+    "Do you prefer homemade food or restaurant food? What homemade dish do you love?",
+    "Do you think about calories or portion size when you eat? How would you describe your diet?"
+  ]
+}

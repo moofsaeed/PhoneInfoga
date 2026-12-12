@@ -1,0 +1,101 @@
+{
+  "id": "b1-shopping-online",
+  "level": "B1",
+  "book": 1,
+  "order": 6,
+  "title": "Shopping Online",
+  "titleAr": "التسوّق عبر الإنترنت",
+  "text": "Online shopping is very popular in Saudi Arabia. Millions of orders are placed every day, and most of them are delivered within two or three days. But sometimes things go wrong, as Ruba found out last month.\n\nRuba ordered a pair of running shoes from a big online store. Before she bought them, she read the reviews. Most customers gave them five stars, so she felt safe.\n\nThree days later, the package arrived. When she opened it, she was disappointed. The shoes were the right model, but they were two sizes too big, and one of them was a different color!\n\nRuba checked the store's rules. On most websites, a product can be returned within fourteen days, and the money is refunded if the item is damaged or wrong. She filled in a form on the app and printed a label. The next day, the package was collected from her door by a driver.\n\nA week later, she received an email: \"Your return has been received. Refunds are sent to your card within five working days.\" The money arrived on the fourth day.\n\nThen Ruba wrote her own review. She gave the shoes three stars, but she gave the customer service five. \"The shoes weren't right,\" she wrote, \"but the return was easy, and the refund was fast.\"\n\nNow she always checks the return rules before she buys anything online.",
+  "words": [
+    {
+      "word": "deliver",
+      "forms": [
+        "delivers",
+        "delivered",
+        "delivering",
+        "delivery"
+      ],
+      "meaningAr": "يوصِل (طلبًا إلى مكان)؛ التوصيل",
+      "example": "The store delivers to your door for free."
+    },
+    {
+      "word": "return",
+      "forms": [
+        "returns",
+        "returned",
+        "returning"
+      ],
+      "meaningAr": "يُرجِع (منتجًا)؛ إرجاع",
+      "example": "I returned the shirt because it was too small."
+    },
+    {
+      "word": "review",
+      "forms": [
+        "reviews",
+        "reviewed"
+      ],
+      "meaningAr": "تقييم؛ رأي العملاء في منتج",
+      "example": "I always read the reviews before I buy."
+    },
+    {
+      "word": "refund",
+      "forms": [
+        "refunds",
+        "refunded"
+      ],
+      "meaningAr": "استرداد المال؛ يردّ المبلغ",
+      "example": "They gave me a full refund."
+    },
+    {
+      "word": "package",
+      "forms": [
+        "packages"
+      ],
+      "meaningAr": "طرد؛ شحنة",
+      "example": "Your package will arrive tomorrow."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Ruba feel safe buying the shoes?",
+      "options": [
+        "They were cheap",
+        "Most reviews gave them five stars",
+        "Her friend had the same shoes"
+      ],
+      "answer": "Most reviews gave them five stars"
+    },
+    {
+      "question": "What was wrong with the shoes?",
+      "options": [
+        "They were damaged",
+        "They were too big, and one was a different color",
+        "They were the wrong model"
+      ],
+      "answer": "They were too big, and one was a different color"
+    },
+    {
+      "question": "How was the package collected?",
+      "options": [
+        "She took it to the post office",
+        "A driver collected it from her door",
+        "She took it back to a shop"
+      ],
+      "answer": "A driver collected it from her door"
+    },
+    {
+      "question": "How many stars did she give the customer service?",
+      "options": [
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": "Five"
+    }
+  ],
+  "prompts": [
+    "Do you shop online? What was the last thing you ordered, and how long did it take to deliver it?",
+    "Have you ever returned something? Did you get a refund?",
+    "Do you read reviews before you buy? What was in the last package you received?"
+  ]
+}

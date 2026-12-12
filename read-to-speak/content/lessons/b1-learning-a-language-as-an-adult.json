@@ -1,0 +1,96 @@
+{
+  "id": "b1-learning-a-language-as-an-adult",
+  "level": "B1",
+  "book": 1,
+  "order": 7,
+  "title": "Learning a Language as an Adult",
+  "titleAr": "تعلّم لغة في الكبر",
+  "text": "Abeer is forty-two, and she has been learning English for eight months. She works as a pharmacist in Medina, and many of her customers are pilgrims from all over the world. \"I've been using hand signs and translation apps for years,\" she laughs. \"It was time to learn properly.\"\n\nAt first, it was hard. She had been afraid of making mistakes since school, where her teacher used to correct every word in red pen. So she didn't speak at all. She only read and memorized lists of vocabulary.\n\nThen she joined an evening class with other adults. Her new teacher had a different idea. \"Mistakes are normal,\" he told the class. \"That's how we learn.\"\n\nSince then, Abeer has been practicing every day. She listens to short podcasts on her way to work and repeats the sentences out loud. She writes five new words in a notebook every evening and tries to use them the next day with her customers. Twice a week, she has been practicing conversation online with a teacher from Canada.\n\nHer English has improved a lot. Last week, a woman from Nigeria asked about her son's medicine, and Abeer explained everything in English without any help.\n\n\"I'm not fluent yet,\" she says, \"and I still make mistakes. But I've been enjoying it so much. I want to be fluent by the time I'm forty-five.\"",
+  "words": [
+    {
+      "word": "vocabulary",
+      "forms": [],
+      "meaningAr": "المفردات",
+      "example": "Reading helps you learn new vocabulary."
+    },
+    {
+      "word": "practice",
+      "forms": [
+        "practices",
+        "practiced",
+        "practicing"
+      ],
+      "meaningAr": "يتدرّب؛ تمرين",
+      "example": "I practice speaking English every day."
+    },
+    {
+      "word": "mistake",
+      "forms": [
+        "mistakes"
+      ],
+      "meaningAr": "خطأ",
+      "example": "Don't worry about small mistakes."
+    },
+    {
+      "word": "improve",
+      "forms": [
+        "improves",
+        "improved",
+        "improving"
+      ],
+      "meaningAr": "يتحسّن؛ يحسّن",
+      "example": "My writing has improved a lot this year."
+    },
+    {
+      "word": "fluent",
+      "forms": [
+        "fluently"
+      ],
+      "meaningAr": "طليق في الكلام بلغة ما",
+      "example": "He speaks fluent French."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Abeer decide to learn English properly?",
+      "options": [
+        "For a new job abroad",
+        "Many of her customers are pilgrims from other countries",
+        "Her children asked her to"
+      ],
+      "answer": "Many of her customers are pilgrims from other countries"
+    },
+    {
+      "question": "Why didn't she speak at first?",
+      "options": [
+        "She had no time",
+        "She was afraid of making mistakes",
+        "Her class was online only"
+      ],
+      "answer": "She was afraid of making mistakes"
+    },
+    {
+      "question": "What does she do every evening?",
+      "options": [
+        "Watches English films",
+        "Writes five new words in a notebook",
+        "Talks with a teacher from Canada"
+      ],
+      "answer": "Writes five new words in a notebook"
+    },
+    {
+      "question": "What happened last week?",
+      "options": [
+        "She passed an exam",
+        "She explained a medicine in English without help",
+        "She traveled to Nigeria"
+      ],
+      "answer": "She explained a medicine in English without help"
+    }
+  ],
+  "prompts": [
+    "How long have you been learning English? How do you practice?",
+    "How do you learn new vocabulary? How do you feel when you make a mistake?",
+    "What would you like to improve in your English? When do you think you will be fluent?"
+  ]
+}

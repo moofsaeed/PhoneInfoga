@@ -1,0 +1,98 @@
+{
+  "id": "b1-going-green-at-home",
+  "level": "B1",
+  "book": 2,
+  "order": 4,
+  "title": "Going Green at Home",
+  "titleAr": "منزل صديق للبيئة",
+  "text": "Did you know that the average person in the Gulf produces more than a kilogram and a half of rubbish every day? Much of it is plastic, and most of it ends up in the ground, where it stays for hundreds of years. You don't have to change your whole life to help the environment, but there are some small things everyone ought to do.\n\nFirst, we should reduce the amount of plastic we use. Take a cloth bag to the supermarket instead of using ten plastic bags. Buy a metal water bottle and fill it at home. One family in Sharjah calculated that they used more than two thousand plastic bottles a year before they made this change.\n\nSecond, we should recycle more. Many cities now have recycling bins for paper, plastic, glass and cans. If your building doesn't have recycling bins, you ought to ask the building manager for them.\n\nThird, we shouldn't waste food or water. Plan your meals before you go shopping, and don't cook more than you can eat. Turn off the tap while you brush your teeth. In a dry region like ours, water is too precious to waste.\n\nFinally, think about energy. Set the air conditioner to 24 degrees instead of 18. It is still comfortable, and it uses much less electricity.\n\nNone of these changes is difficult. But if millions of families make them, the difference for our environment will be huge.",
+  "words": [
+    {
+      "word": "recycle",
+      "forms": [
+        "recycles",
+        "recycled",
+        "recycling"
+      ],
+      "meaningAr": "يعيد التدوير",
+      "example": "We recycle paper and glass."
+    },
+    {
+      "word": "waste",
+      "forms": [
+        "wastes",
+        "wasted",
+        "wasting"
+      ],
+      "meaningAr": "يهدر؛ نفايات؛ هدر",
+      "example": "Don't waste water."
+    },
+    {
+      "word": "plastic",
+      "forms": [],
+      "meaningAr": "بلاستيك؛ بلاستيكي",
+      "example": "Plastic bags are bad for the sea."
+    },
+    {
+      "word": "reduce",
+      "forms": [
+        "reduces",
+        "reduced",
+        "reducing"
+      ],
+      "meaningAr": "يقلّل",
+      "example": "We need to reduce the amount of sugar we eat."
+    },
+    {
+      "word": "environment",
+      "forms": [
+        "environmental"
+      ],
+      "meaningAr": "البيئة",
+      "example": "Cars are bad for the environment."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How much rubbish does the average person in the Gulf produce every day?",
+      "options": [
+        "Half a kilogram",
+        "More than a kilogram and a half",
+        "Five kilograms"
+      ],
+      "answer": "More than a kilogram and a half"
+    },
+    {
+      "question": "How many plastic bottles did one family use in a year before they changed?",
+      "options": [
+        "Two hundred",
+        "More than two thousand",
+        "Twenty thousand"
+      ],
+      "answer": "More than two thousand"
+    },
+    {
+      "question": "What should you do if your building has no recycling bins?",
+      "options": [
+        "Take the rubbish to the supermarket",
+        "Ask the building manager for them",
+        "Stop recycling"
+      ],
+      "answer": "Ask the building manager for them"
+    },
+    {
+      "question": "What temperature does the text suggest for the air conditioner?",
+      "options": [
+        "18 degrees",
+        "20 degrees",
+        "24 degrees"
+      ],
+      "answer": "24 degrees"
+    }
+  ],
+  "prompts": [
+    "What do you recycle at home? What do you throw away?",
+    "How could you reduce the plastic you use every week?",
+    "Do people in your city waste water or food? What should we do to protect the environment?"
+  ]
+}

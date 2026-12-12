@@ -1,0 +1,99 @@
+{
+  "id": "b1-what-makes-a-good-friend",
+  "level": "B1",
+  "book": 1,
+  "order": 9,
+  "title": "What Makes a Good Friend",
+  "titleAr": "ما الذي يصنع الصديق الجيد",
+  "text": "As adults, we move cities, start jobs and have families, and many old friendships slowly disappear. So which friends stay, and why? We asked four people in Bahrain to describe a friend who has stayed in their lives.\n\nYaqoub, 38: \"My best friend is a man that I met at university twenty years ago. We don't talk every week, but I know I can rely on him. When my father was in hospital, he drove three hours to sit with me. A friend who comes when you need him is rare.\"\n\nShaikha, 29: \"For me, a good friend is someone who is honest with me, even when it's hard. My friend Nour told me my business plan was weak. It hurt, but she was right, and she helped me fix it.\"\n\nAli, 45: \"I trust my friend Hassan completely. I can tell him things that I don't tell anyone else, and they never go any further.\"\n\nMaryam, 33: \"My friend Dalal is the most loyal person I know. When people said bad things about me after my divorce, she always defended me. She supported me when other people disappeared.\"\n\nSo what do these friends have in common? They are people who support us, who tell us the truth and who stay. In other words, they are friends we can trust.",
+  "words": [
+    {
+      "word": "trust",
+      "forms": [
+        "trusts",
+        "trusted"
+      ],
+      "meaningAr": "يثق بـ؛ ثقة",
+      "example": "I trust my sister with all my secrets."
+    },
+    {
+      "word": "rely",
+      "forms": [
+        "relies",
+        "relied",
+        "relying"
+      ],
+      "meaningAr": "يعتمد على",
+      "example": "You can always rely on me."
+    },
+    {
+      "word": "support",
+      "forms": [
+        "supports",
+        "supported",
+        "supporting"
+      ],
+      "meaningAr": "يدعم؛ يساند؛ دعم",
+      "example": "My family supported me when I lost my job."
+    },
+    {
+      "word": "honest",
+      "forms": [
+        "honestly"
+      ],
+      "meaningAr": "صادق؛ أمين",
+      "example": "Please give me your honest opinion."
+    },
+    {
+      "word": "loyal",
+      "forms": [
+        "loyalty"
+      ],
+      "meaningAr": "وفيّ؛ مخلص",
+      "example": "Dogs are very loyal animals."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Yaqoub's friend do when his father was in hospital?",
+      "options": [
+        "He sent flowers",
+        "He drove three hours to sit with him",
+        "He called every day"
+      ],
+      "answer": "He drove three hours to sit with him"
+    },
+    {
+      "question": "Why was Shaikha hurt by her friend Nour?",
+      "options": [
+        "Nour didn't come to her wedding",
+        "Nour said her business plan was weak",
+        "Nour told her secret to others"
+      ],
+      "answer": "Nour said her business plan was weak"
+    },
+    {
+      "question": "What does Ali say about the things he tells Hassan?",
+      "options": [
+        "Hassan forgets them",
+        "Hassan never tells anyone",
+        "Hassan writes them down"
+      ],
+      "answer": "Hassan never tells anyone"
+    },
+    {
+      "question": "How did Dalal show she was loyal?",
+      "options": [
+        "She lent Maryam money",
+        "She defended Maryam when people said bad things",
+        "She moved to the same city"
+      ],
+      "answer": "She defended Maryam when people said bad things"
+    }
+  ],
+  "prompts": [
+    "Describe a friend you trust. How did you meet?",
+    "Who can you rely on when you have a problem? How do they support you?",
+    "Is it always good to be honest with a friend? What does a loyal friend do?"
+  ]
+}

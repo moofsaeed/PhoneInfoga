@@ -1,0 +1,86 @@
+{
+  "id": "b1-staying-healthy-at-your-desk",
+  "level": "B1",
+  "book": 1,
+  "order": 5,
+  "title": "Staying Healthy at Your Desk",
+  "titleAr": "الصحة أمام المكتب",
+  "text": "Majed is a software developer in Doha. Two years ago, his life looked very different. He used to sit at his desk for ten hours a day. He used to drink four cups of coffee and eat chocolate bars as a snack whenever he felt tired. By three o'clock every afternoon, he had no energy at all. His back hurt, and his neck was stiff.\n\nOne day, his doctor told him, \"Your posture is the problem. You sit like a question mark!\" She gave him some simple advice.\n\nNow Majed works differently. He has a desk that goes up and down, so he can stand for part of the day. He has moved his screen to eye level and sits with his back straight, so his posture has improved a lot.\n\nHe also tries to stay active at work. He used to take the lift, but now he takes the stairs to the fifth floor. Every hour, an alarm on his watch reminds him to get up and walk for five minutes.\n\nHis snacks have changed, too. Instead of chocolate, he keeps nuts, fruit and a big bottle of water on his desk. \"I didn't use to drink water at all,\" he says. \"Now I have much more energy in the afternoon.\"\n\n\"It's all about balance,\" Majed says. \"I still love my job, but I don't let it hurt my body anymore.\"",
+  "words": [
+    {
+      "word": "posture",
+      "forms": [],
+      "meaningAr": "وضعية الجسم في الجلوس أو الوقوف",
+      "example": "Good posture helps your back."
+    },
+    {
+      "word": "energy",
+      "forms": [],
+      "meaningAr": "طاقة؛ نشاط",
+      "example": "I have more energy in the morning."
+    },
+    {
+      "word": "snack",
+      "forms": [
+        "snacks"
+      ],
+      "meaningAr": "وجبة خفيفة",
+      "example": "I eat an apple as a snack."
+    },
+    {
+      "word": "active",
+      "forms": [],
+      "meaningAr": "نشيط؛ كثير الحركة",
+      "example": "My grandfather is still very active."
+    },
+    {
+      "word": "balance",
+      "forms": [],
+      "meaningAr": "توازن",
+      "example": "It's important to have a balance between work and family."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Majed use to eat when he felt tired?",
+      "options": [
+        "Fruit",
+        "Chocolate bars",
+        "Nothing"
+      ],
+      "answer": "Chocolate bars"
+    },
+    {
+      "question": "What did the doctor say was the problem?",
+      "options": [
+        "Too much coffee",
+        "His posture",
+        "His long working hours"
+      ],
+      "answer": "His posture"
+    },
+    {
+      "question": "What reminds Majed to get up every hour?",
+      "options": [
+        "A colleague",
+        "An alarm on his watch",
+        "His doctor"
+      ],
+      "answer": "An alarm on his watch"
+    },
+    {
+      "question": "What does Majed keep on his desk now?",
+      "options": [
+        "Coffee and chocolate",
+        "Nuts, fruit and water",
+        "A second screen"
+      ],
+      "answer": "Nuts, fruit and water"
+    }
+  ],
+  "prompts": [
+    "What did you use to eat as a snack when you were younger? What do you eat now?",
+    "How active are you during the day? When do you have the most energy?",
+    "Is your posture good when you sit at a desk or use your phone? How do you keep a balance between work and health?"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "b1-travelling-alone-for-the-first-time",
+  "level": "B1",
+  "book": 2,
+  "order": 1,
+  "title": "Travelling Alone for the First Time",
+  "titleAr": "السفر وحدي لأول مرة",
+  "text": "Last spring, Razan did something she had never done before: she travelled abroad on her own. She was twenty-seven, and all her earlier trips had been with her family. \"I wanted to see if I could be independent,\" she says.\n\nShe chose Istanbul because it was not too far and many people there were friendly to Arab tourists. For six days, she explored the city on foot and by ferry.\n\nOn her second day, she was walking through the old city when she got completely lost. Her phone was showing the wrong direction, and it was starting to rain. While she was standing under a shop roof, an old man came out and offered her a cup of tea. He didn't speak Arabic or English, but he drew her a map on a napkin.\n\nThe next day, she joined a walking tour with a local guide called Emre. While they were walking around the old palace, he told stories about the sultans and the city's history. \"A good guide makes old stones come alive,\" Razan says.\n\nOn her last afternoon, she was shopping in the Grand Bazaar for souvenirs. She bought a small blue lamp for her mother, Turkish sweets for her colleagues and a painted plate for herself. The plate is now on her bedroom wall.\n\n\"Travelling alone was scary at first,\" she says, \"but I've never felt so independent. Next year, I want to explore somewhere further away, maybe Japan.\"",
+  "words": [
+    {
+      "word": "abroad",
+      "forms": [],
+      "meaningAr": "في الخارج؛ خارج البلد",
+      "example": "My brother is studying abroad."
+    },
+    {
+      "word": "explore",
+      "forms": [
+        "explores",
+        "explored",
+        "exploring"
+      ],
+      "meaningAr": "يستكشف",
+      "example": "We explored the old town on foot."
+    },
+    {
+      "word": "souvenir",
+      "forms": [
+        "souvenirs"
+      ],
+      "meaningAr": "تذكار؛ هدية من مكان زرته",
+      "example": "I bought a small souvenir for my friend."
+    },
+    {
+      "word": "guide",
+      "forms": [
+        "guides"
+      ],
+      "meaningAr": "مرشد سياحي؛ دليل",
+      "example": "Our guide spoke five languages."
+    },
+    {
+      "word": "independent",
+      "forms": [
+        "independence"
+      ],
+      "meaningAr": "مستقل؛ يعتمد على نفسه",
+      "example": "She has been independent since she was eighteen."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Razan choose Istanbul?",
+      "options": [
+        "She had family there",
+        "It was not too far and people were friendly",
+        "It was the cheapest city"
+      ],
+      "answer": "It was not too far and people were friendly"
+    },
+    {
+      "question": "What happened when she got lost?",
+      "options": [
+        "A police officer helped her",
+        "An old man gave her tea and drew a map",
+        "She took a taxi back to the hotel"
+      ],
+      "answer": "An old man gave her tea and drew a map"
+    },
+    {
+      "question": "What did the guide Emre do?",
+      "options": [
+        "He drove her around the city",
+        "He told stories about the city's history",
+        "He taught her Turkish"
+      ],
+      "answer": "He told stories about the city's history"
+    },
+    {
+      "question": "What did Razan buy for herself?",
+      "options": [
+        "A blue lamp",
+        "Turkish sweets",
+        "A painted plate"
+      ],
+      "answer": "A painted plate"
+    }
+  ],
+  "prompts": [
+    "Have you ever travelled abroad? Where did you go, and what did you explore?",
+    "What kind of souvenirs do you like to buy?",
+    "Would you prefer to travel with a guide or alone? Do you feel independent when you travel?"
+  ]
+}
