@@ -1,0 +1,99 @@
+{
+  "id": "b1-moving-to-a-new-city",
+  "level": "B1",
+  "book": 1,
+  "order": 1,
+  "title": "Moving to a New City",
+  "titleAr": "الانتقال إلى مدينة جديدة",
+  "text": "When Omar got a job offer in Toronto, he was excited and nervous at the same time. He had never lived outside his home city, and everything in Canada felt unfamiliar: the weather, the food, even the way people stood in line at the bus stop.\n\nFor the first few weeks, he felt homesick almost every evening. He missed his mother's cooking and the noisy cafés where he used to meet his friends. Video calls helped, but they were not the same as sitting together.\n\nSlowly, Omar started to adjust. He made a list of small goals. Every weekend he explored a different part of his neighborhood, and he discovered a bakery that sold bread just like the bread at home. He joined a football team at the local community center, where he met people from many countries who had also moved there for work.\n\nAfter six months, Omar finally felt settled. He still misses his family, but he has built a new life and a new circle of friends. \"Moving taught me that home is not only a place,\" he says. \"It is also the people you choose to spend time with.\"",
+  "words": [
+    {
+      "word": "settle",
+      "forms": [
+        "settles",
+        "settled",
+        "settling"
+      ],
+      "meaningAr": "يستقرّ (في مكان أو وضع جديد)",
+      "example": "It took me a few months to settle in my new job."
+    },
+    {
+      "word": "neighborhood",
+      "forms": [
+        "neighborhoods",
+        "neighbourhood",
+        "neighbourhoods"
+      ],
+      "meaningAr": "حيّ سكني",
+      "example": "There is a quiet park in my neighborhood."
+    },
+    {
+      "word": "unfamiliar",
+      "forms": [],
+      "meaningAr": "غير مألوف؛ جديد عليك",
+      "example": "The streets were unfamiliar, so I used a map."
+    },
+    {
+      "word": "homesick",
+      "forms": [
+        "homesickness"
+      ],
+      "meaningAr": "يشعر بالحنين إلى البيت أو الوطن",
+      "example": "She felt homesick during her first winter abroad."
+    },
+    {
+      "word": "adjust",
+      "forms": [
+        "adjusts",
+        "adjusted",
+        "adjusting",
+        "adjustment"
+      ],
+      "meaningAr": "يتكيّف؛ يتأقلم",
+      "example": "Children usually adjust to a new school quickly."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Omar move to Toronto?",
+      "options": [
+        "To study at a university",
+        "For a job",
+        "To live near his family"
+      ],
+      "answer": "For a job"
+    },
+    {
+      "question": "When did Omar usually feel homesick at first?",
+      "options": [
+        "In the morning",
+        "In the evening",
+        "At work"
+      ],
+      "answer": "In the evening"
+    },
+    {
+      "question": "What did Omar find in his neighborhood?",
+      "options": [
+        "A bakery with bread like at home",
+        "A café run by his friends",
+        "A football stadium"
+      ],
+      "answer": "A bakery with bread like at home"
+    },
+    {
+      "question": "What did Omar learn from moving?",
+      "options": [
+        "Home is only a place",
+        "Home is also the people you spend time with",
+        "It is better not to move"
+      ],
+      "answer": "Home is also the people you spend time with"
+    }
+  ],
+  "prompts": [
+    "Have you ever moved to a new city or a new home? How did you adjust?",
+    "What would you miss most if you moved abroad? Have you ever felt homesick?",
+    "Describe your neighborhood. What would you show a new neighbor first?"
+  ]
+}
