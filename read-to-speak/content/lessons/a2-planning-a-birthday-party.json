@@ -1,0 +1,101 @@
+{
+  "id": "a2-planning-a-birthday-party",
+  "level": "A2",
+  "book": 1,
+  "order": 9,
+  "title": "Planning a Birthday Party",
+  "titleAr": "التخطيط لحفلة عيد ميلاد",
+  "text": "Next Friday is Mona's thirtieth birthday. Her husband, Tariq, is going to plan a surprise party for her. Mona doesn't know anything about it!\n\nTariq made a list. He is going to invite twenty guests: Mona's parents, her sisters, her best friends and some people from her work. He sent the invitations in a secret group chat. Everybody promised not to tell Mona.\n\nMona's sister, Sara, is going to help. On Friday afternoon, she is going to take Mona shopping. While they are out, Tariq and his brother are going to decorate the living room with balloons, flowers and lights. Mona's mother is going to make a big chocolate cake, because chocolate is Mona's favorite.\n\nThe guests are going to arrive at seven o'clock and wait in the dark. When Mona opens the door, everybody is going to turn on the lights and shout, \"Surprise!\"\n\n\"I hope she likes it,\" says Tariq. \"We usually celebrate her birthday with a small dinner at home. This year, I want to do something special.\"",
+  "words": [
+    {
+      "word": "invite",
+      "forms": [
+        "invites",
+        "invited",
+        "inviting"
+      ],
+      "meaningAr": "يدعو (شخصًا إلى مناسبة)",
+      "example": "I want to invite my friends for dinner."
+    },
+    {
+      "word": "guest",
+      "forms": [
+        "guests"
+      ],
+      "meaningAr": "ضيف",
+      "example": "We had ten guests at our house last night."
+    },
+    {
+      "word": "decorate",
+      "forms": [
+        "decorates",
+        "decorated",
+        "decorating"
+      ],
+      "meaningAr": "يزيّن",
+      "example": "We decorate the house for Eid."
+    },
+    {
+      "word": "celebrate",
+      "forms": [
+        "celebrates",
+        "celebrated",
+        "celebrating"
+      ],
+      "meaningAr": "يحتفل",
+      "example": "How do you celebrate your birthday?"
+    },
+    {
+      "word": "surprise",
+      "forms": [
+        "surprises",
+        "surprised"
+      ],
+      "meaningAr": "مفاجأة؛ يفاجئ",
+      "example": "The party was a big surprise for her."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How old is Mona going to be?",
+      "options": [
+        "Twenty",
+        "Thirty",
+        "Forty"
+      ],
+      "answer": "Thirty"
+    },
+    {
+      "question": "How did Tariq send the invitations?",
+      "options": [
+        "By email",
+        "In a secret group chat",
+        "On paper cards"
+      ],
+      "answer": "In a secret group chat"
+    },
+    {
+      "question": "What is Sara going to do on Friday afternoon?",
+      "options": [
+        "Make a cake",
+        "Decorate the room",
+        "Take Mona shopping"
+      ],
+      "answer": "Take Mona shopping"
+    },
+    {
+      "question": "How does Mona usually celebrate her birthday?",
+      "options": [
+        "With a big party",
+        "With a small dinner at home",
+        "At a restaurant with friends"
+      ],
+      "answer": "With a small dinner at home"
+    }
+  ],
+  "prompts": [
+    "How do you usually celebrate your birthday?",
+    "Imagine you are going to plan a party. Who are you going to invite, and how many guests?",
+    "Do you like surprises? Tell me about a surprise you planned or got. How did you decorate for it?"
+  ]
+}

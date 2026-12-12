@@ -1,0 +1,94 @@
+{
+  "id": "a2-dinner-at-a-restaurant",
+  "level": "A2",
+  "book": 1,
+  "order": 5,
+  "title": "Dinner at a Restaurant",
+  "titleAr": "عشاء في مطعم",
+  "text": "On Thursday evening, Faisal and his two friends went to a new Indian restaurant in the city center. The restaurant was busy, but a friendly waiter found a table for them by the window.\n\nThe waiter brought the menu. \"Would you like something to drink first?\" he asked.\n\n\"Can I have a mango juice, please?\" said Faisal. His friends ordered lemon and mint.\n\nThe menu was long, and everything looked good. Faisal asked, \"Is the chicken curry very spicy?\"\n\n\"Yes, it is quite spicy,\" said the waiter. \"But the butter chicken isn't spicy at all.\"\n\n\"Then I'd like the butter chicken with rice, please,\" said Faisal. Majed loves spicy food, so he ordered the hottest curry on the menu. After two bites, his face was red, and he drank three glasses of water!\n\nAt the end, they asked for the bill. It was 240 riyals. They paid together and thanked the waiter. \"Let's come back next week,\" said Majed, \"but I'm going to order something else!\"",
+  "words": [
+    {
+      "word": "menu",
+      "forms": [
+        "menus"
+      ],
+      "meaningAr": "قائمة الطعام",
+      "example": "Can we see the menu, please?"
+    },
+    {
+      "word": "order",
+      "forms": [
+        "orders",
+        "ordered",
+        "ordering"
+      ],
+      "meaningAr": "يطلب (طعامًا أو شرابًا)",
+      "example": "I want to order a pizza."
+    },
+    {
+      "word": "spicy",
+      "forms": [],
+      "meaningAr": "حارّ (فيه بهارات حارّة)",
+      "example": "I don't like spicy food."
+    },
+    {
+      "word": "bill",
+      "forms": [
+        "bills"
+      ],
+      "meaningAr": "الحساب؛ فاتورة المطعم",
+      "example": "Can we have the bill, please?"
+    },
+    {
+      "word": "waiter",
+      "forms": [
+        "waiters"
+      ],
+      "meaningAr": "النادل",
+      "example": "The waiter brought our food quickly."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where did the waiter find a table for them?",
+      "options": [
+        "Near the kitchen",
+        "By the window",
+        "Outside"
+      ],
+      "answer": "By the window"
+    },
+    {
+      "question": "What did Faisal order to drink?",
+      "options": [
+        "Lemon and mint",
+        "Mango juice",
+        "Water"
+      ],
+      "answer": "Mango juice"
+    },
+    {
+      "question": "Why did Faisal choose the butter chicken?",
+      "options": [
+        "It was cheap",
+        "It isn't spicy",
+        "There was no curry"
+      ],
+      "answer": "It isn't spicy"
+    },
+    {
+      "question": "How much was the bill?",
+      "options": [
+        "140 riyals",
+        "240 riyals",
+        "340 riyals"
+      ],
+      "answer": "240 riyals"
+    }
+  ],
+  "prompts": [
+    "What do you usually order when you eat at a restaurant?",
+    "Do you like spicy food? What is a spicy dish from your country?",
+    "Imagine you are at a restaurant. What do you say to the waiter when you want the menu and when you want the bill?"
+  ]
+}

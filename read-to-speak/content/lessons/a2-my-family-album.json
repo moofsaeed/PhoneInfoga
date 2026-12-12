@@ -1,0 +1,92 @@
+{
+  "id": "a2-my-family-album",
+  "level": "A2",
+  "book": 1,
+  "order": 2,
+  "title": "My Family Album",
+  "titleAr": "ألبوم عائلتي",
+  "text": "Last Friday, my grandmother showed me her old family album. It has got more than two hundred photos, and some of them are fifty years old.\n\nIn the first photo, all our relatives gather in my grandfather's garden for Eid. There are aunts, uncles and a lot of children. My grandmother says, \"I have got twelve grandchildren, and I am proud of every one of them.\"\n\nIn another photo, I see two little boys on a bicycle. One is my father. The other is his cousin Khalid. They look very similar: they have got the same dark eyes and the same big smile. People often thought they were brothers.\n\nMy favorite photo is my parents' wedding. My mother's dress is long and white, and my father looks very proud.\n\nToday our family is bigger, but we still gather at my grandmother's house every Friday. Now I take the photos, and one day I want to show them to my own children.",
+  "words": [
+    {
+      "word": "relative",
+      "forms": [
+        "relatives"
+      ],
+      "meaningAr": "قريب؛ فرد من العائلة",
+      "example": "All my relatives come to our house for Eid."
+    },
+    {
+      "word": "cousin",
+      "forms": [
+        "cousins"
+      ],
+      "meaningAr": "ابن العم أو الخال، أو ابنتهما",
+      "example": "My cousin lives in Dammam."
+    },
+    {
+      "word": "similar",
+      "forms": [],
+      "meaningAr": "متشابه؛ يشبه",
+      "example": "My sister and I have similar hair."
+    },
+    {
+      "word": "proud",
+      "forms": [],
+      "meaningAr": "فخور",
+      "example": "My parents are proud of me."
+    },
+    {
+      "word": "gather",
+      "forms": [
+        "gathers",
+        "gathered",
+        "gathering"
+      ],
+      "meaningAr": "يجتمع",
+      "example": "We gather at my grandmother's house every Friday."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many photos has the album got?",
+      "options": [
+        "About fifty",
+        "More than two hundred",
+        "Twelve"
+      ],
+      "answer": "More than two hundred"
+    },
+    {
+      "question": "Who is the other boy on the bicycle?",
+      "options": [
+        "The writer's uncle",
+        "The writer's brother",
+        "His father's cousin, Khalid"
+      ],
+      "answer": "His father's cousin, Khalid"
+    },
+    {
+      "question": "Why did people think the two boys were brothers?",
+      "options": [
+        "They looked very similar",
+        "They lived in the same house",
+        "They had the same name"
+      ],
+      "answer": "They looked very similar"
+    },
+    {
+      "question": "Where does the family gather every Friday?",
+      "options": [
+        "In the grandfather's garden",
+        "At the grandmother's house",
+        "At the writer's house"
+      ],
+      "answer": "At the grandmother's house"
+    }
+  ],
+  "prompts": [
+    "Tell me about your family. Which relatives do you see most often?",
+    "Do you look similar to anyone in your family? Who? Do you have a cousin you are close to?",
+    "When does your family gather? What makes you proud of your family?"
+  ]
+}

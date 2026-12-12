@@ -20,3 +20,21 @@ export function LessonStatus({ lessonId, wordCount }: { lessonId: string; wordCo
     </span>
   );
 }
+
+/** Completed lessons in one book; shows nothing until the learner has started one of them. */
+export function BookStatus({ lessons }: { lessons: { id: string; wordCount: number }[] }) {
+  const state = useProgressState();
+  let started = 0;
+  let done = 0;
+  for (const l of lessons) {
+    const stats = lessonStats(state.lessons[l.id] ?? EMPTY_LESSON, l.wordCount);
+    if (stats.started) started++;
+    if (stats.allStepsDone) done++;
+  }
+  if (!started) return null;
+  return (
+    <span className="text-sm text-muted">
+      {done} من {lessons.length} مكتمل
+    </span>
+  );
+}

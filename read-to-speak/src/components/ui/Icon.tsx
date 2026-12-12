@@ -1,4 +1,4 @@
-type IconName = "play" | "stop" | "mic" | "check" | "volume" | "send" | "refresh" | "next" | "sun" | "moon" | "auto" | "x" | "eye" | "eyeOff";
+type IconName = "play" | "stop" | "mic" | "check" | "volume" | "send" | "refresh" | "next" | "sun" | "moon" | "auto" | "x" | "eye" | "eyeOff" | "chevron";
 
 const PATHS: Record<IconName, React.ReactNode> = {
   play: <path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none" />,
@@ -34,6 +34,8 @@ const PATHS: Record<IconName, React.ReactNode> = {
     </>
   ),
   x: <path d="M6 6l12 12M18 6L6 18" />,
+  // Points down; rotate it to show an open section.
+  chevron: <path d="M6 9.5l6 6 6-6" />,
   eye: (
     <>
       <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" />

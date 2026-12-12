@@ -1,0 +1,92 @@
+{
+  "id": "a2-my-first-week-at-work",
+  "level": "A2",
+  "book": 1,
+  "order": 6,
+  "title": "My First Week at Work",
+  "titleAr": "أسبوعي الأول في العمل",
+  "text": "Last Sunday, Huda started her first job as an accountant at a bank in Jeddah. She was very nervous.\n\nShe arrived at the office at seven thirty, thirty minutes early. Her manager, Mrs. Al-Harbi, showed her around and introduced her to her new colleagues. There were six people in her team. One colleague, Reem, offered her a cup of tea and helped her with the computer system.\n\nOn Monday, the manager gave her a schedule for the week. It had meetings, training sessions and a lot of new tasks. Huda worked hard and asked many questions. She learned the names of all her colleagues and listened carefully in every meeting.\n\nOn Thursday afternoon, her manager called her into her office. Huda was nervous again. But Mrs. Al-Harbi smiled and said, \"You did very well this week. Welcome to the team.\"\n\nHuda walked home with a big smile. She wasn't nervous anymore.",
+  "words": [
+    {
+      "word": "colleague",
+      "forms": [
+        "colleagues"
+      ],
+      "meaningAr": "زميل في العمل",
+      "example": "My colleague helped me with the report."
+    },
+    {
+      "word": "office",
+      "forms": [
+        "offices"
+      ],
+      "meaningAr": "مكتب؛ مقرّ العمل",
+      "example": "Our office is on the third floor."
+    },
+    {
+      "word": "manager",
+      "forms": [
+        "managers"
+      ],
+      "meaningAr": "مدير",
+      "example": "I need to talk to my manager."
+    },
+    {
+      "word": "schedule",
+      "forms": [
+        "schedules"
+      ],
+      "meaningAr": "جدول (مواعيد أو أعمال)",
+      "example": "My schedule is very busy this week."
+    },
+    {
+      "word": "nervous",
+      "forms": [],
+      "meaningAr": "متوتّر؛ قلِق",
+      "example": "I always feel nervous before an exam."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What time did Huda arrive at the office on her first day?",
+      "options": [
+        "At seven",
+        "At seven thirty",
+        "At eight"
+      ],
+      "answer": "At seven thirty"
+    },
+    {
+      "question": "Who helped her with the computer system?",
+      "options": [
+        "Her manager",
+        "Reem",
+        "Mrs. Al-Harbi"
+      ],
+      "answer": "Reem"
+    },
+    {
+      "question": "What did the manager give Huda on Monday?",
+      "options": [
+        "A cup of tea",
+        "A schedule for the week",
+        "A new computer"
+      ],
+      "answer": "A schedule for the week"
+    },
+    {
+      "question": "How did Huda feel at the end of the week?",
+      "options": [
+        "Still nervous",
+        "Tired and sad",
+        "Happy and not nervous"
+      ],
+      "answer": "Happy and not nervous"
+    }
+  ],
+  "prompts": [
+    "Tell me about your first day at a job or a school. Were you nervous?",
+    "Describe your office or the place where you study. How many colleagues or classmates do you have?",
+    "What is your schedule like this week? What does a good manager do?"
+  ]
+}

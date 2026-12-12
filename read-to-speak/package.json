@@ -10,6 +10,7 @@
     "typecheck": "npm run lessons:index && next typegen && tsc --noEmit",
     "lessons:index": "tsx scripts/lessons-index.ts",
     "lesson:new": "node --conditions=react-server --import tsx scripts/generate-lesson.ts",
+    "curriculum:check": "tsx scripts/curriculum-check.ts",
     "check": "npm run lint && npm run typecheck && npm run build"
   },
   "dependencies": {

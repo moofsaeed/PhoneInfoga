@@ -1,0 +1,92 @@
+{
+  "id": "a2-shopping-at-the-supermarket",
+  "level": "A2",
+  "book": 1,
+  "order": 3,
+  "title": "Shopping at the Supermarket",
+  "titleAr": "التسوّق في السوبرماركت",
+  "text": "Every Saturday morning, Omar goes to the supermarket near his house. He always takes a shopping list, but he doesn't always follow it!\n\nFirst, he takes a basket. He doesn't need a big trolley because he lives alone. He goes to the fruit and vegetable section. He buys some fresh tomatoes, some bananas and a bag of rice. There aren't any fresh strawberries today, so he takes some apples.\n\nIn the next aisle, there is a big sign: \"Discount: 30% off all coffee.\" Omar loves coffee, so he puts two packets in his basket. Then he walks down the dairy aisle and gets some milk and some cheese.\n\nAt the checkout, the cashier says, \"That's 86 riyals, please.\" Omar pays by card and asks for the receipt. At home, he looks at the receipt and laughs. Half of the things are not on his list. \"Next time,\" he says, \"I'm going to shop after breakfast, not before!\"",
+  "words": [
+    {
+      "word": "aisle",
+      "forms": [
+        "aisles"
+      ],
+      "meaningAr": "ممرّ بين الرفوف في المتجر",
+      "example": "The rice is in aisle five."
+    },
+    {
+      "word": "receipt",
+      "forms": [
+        "receipts"
+      ],
+      "meaningAr": "إيصال؛ ورقة تثبت الشراء",
+      "example": "Please keep the receipt."
+    },
+    {
+      "word": "discount",
+      "forms": [
+        "discounts"
+      ],
+      "meaningAr": "خصم؛ تخفيض في السعر",
+      "example": "There is a big discount on shoes today."
+    },
+    {
+      "word": "fresh",
+      "forms": [],
+      "meaningAr": "طازج",
+      "example": "I buy fresh bread every morning."
+    },
+    {
+      "word": "basket",
+      "forms": [
+        "baskets"
+      ],
+      "meaningAr": "سلّة",
+      "example": "She put the eggs in her basket."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why does Omar take a basket, not a trolley?",
+      "options": [
+        "The trolleys are broken",
+        "He lives alone",
+        "He only buys coffee"
+      ],
+      "answer": "He lives alone"
+    },
+    {
+      "question": "What fruit does Omar buy instead of strawberries?",
+      "options": [
+        "Oranges",
+        "Apples",
+        "Grapes"
+      ],
+      "answer": "Apples"
+    },
+    {
+      "question": "How much is the discount on coffee?",
+      "options": [
+        "20%",
+        "30%",
+        "50%"
+      ],
+      "answer": "30%"
+    },
+    {
+      "question": "Why does Omar laugh at home?",
+      "options": [
+        "The receipt is wrong",
+        "Many things are not on his list",
+        "He forgot the milk"
+      ],
+      "answer": "Many things are not on his list"
+    }
+  ],
+  "prompts": [
+    "Where do you buy fresh food? What do you usually put in your basket?",
+    "Do you look for a discount when you shop? Tell me about a good one.",
+    "Do you always keep the receipt? Which aisle do you visit first in a supermarket?"
+  ]
+}

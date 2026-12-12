@@ -2,7 +2,26 @@
 // Run `npm run lessons:index` after adding or editing a file in content/lessons/.
 
 import lesson0 from "../../content/lessons/a2-new-morning-routine.json";
-import lesson1 from "../../content/lessons/b1-moving-to-a-new-city.json";
-import lesson2 from "../../content/lessons/b2-hidden-cost-of-working-from-home.json";
+import lesson1 from "../../content/lessons/a2-my-family-album.json";
+import lesson2 from "../../content/lessons/a2-shopping-at-the-supermarket.json";
+import lesson3 from "../../content/lessons/a2-asking-for-directions.json";
+import lesson4 from "../../content/lessons/a2-dinner-at-a-restaurant.json";
+import lesson5 from "../../content/lessons/a2-my-first-week-at-work.json";
+import lesson6 from "../../content/lessons/a2-a-weekend-by-the-sea.json";
+import lesson7 from "../../content/lessons/a2-feeling-sick.json";
+import lesson8 from "../../content/lessons/a2-planning-a-birthday-party.json";
+import lesson9 from "../../content/lessons/a2-my-new-smartphone.json";
+import lesson10 from "../../content/lessons/a2-renting-a-flat.json";
+import lesson11 from "../../content/lessons/a2-at-the-airport.json";
+import lesson12 from "../../content/lessons/a2-weather-and-seasons.json";
+import lesson13 from "../../content/lessons/a2-learning-to-cook.json";
+import lesson14 from "../../content/lessons/a2-joining-a-gym.json";
+import lesson15 from "../../content/lessons/a2-money-in-my-pocket.json";
+import lesson16 from "../../content/lessons/a2-a-call-to-customer-service.json";
+import lesson17 from "../../content/lessons/a2-my-free-time.json";
+import lesson18 from "../../content/lessons/a2-taking-the-metro.json";
+import lesson19 from "../../content/lessons/a2-getting-ready-for-eid.json";
+import lesson20 from "../../content/lessons/b1-moving-to-a-new-city.json";
+import lesson21 from "../../content/lessons/b2-hidden-cost-of-working-from-home.json";
 
-export const rawLessons: unknown[] = [lesson0, lesson1, lesson2];
+export const rawLessons: unknown[] = [lesson0, lesson1, lesson2, lesson3, lesson4, lesson5, lesson6, lesson7, lesson8, lesson9, lesson10, lesson11, lesson12, lesson13, lesson14, lesson15, lesson16, lesson17, lesson18, lesson19, lesson20, lesson21];

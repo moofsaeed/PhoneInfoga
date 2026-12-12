@@ -1,0 +1,100 @@
+{
+  "id": "a2-learning-to-cook",
+  "level": "A2",
+  "book": 2,
+  "order": 4,
+  "title": "Learning to Cook",
+  "titleAr": "أتعلّم الطبخ",
+  "text": "Rakan lives alone. Last month, he decided to stop ordering food every night. He wanted to learn to cook.\n\nHis mother sent him her recipe for lentil soup by message. It looked easy. He bought all the ingredients: red lentils, an onion, a carrot, garlic, cumin, salt and a lemon.\n\nFirst, he cut the onion, the carrot and the garlic into small pieces. Then he cooked them in a little oil for five minutes. After that, he added the lentils and four cups of water. He waited for the water to boil. When it boiled, he turned the heat down and cooked the soup for twenty minutes.\n\nNext, he added the cumin and some salt and mixed everything with a big spoon. Finally, he tasted the soup. It was good, but something was missing. He called his mother.\n\n\"Did you add the lemon?\" she asked.\n\nHe squeezed half a lemon into the soup and tasted it again. \"Perfect!\" he said. \"It tastes like your soup, Mum.\" His mother laughed. \"Of course it does. It's my recipe!\"",
+  "words": [
+    {
+      "word": "recipe",
+      "forms": [
+        "recipes"
+      ],
+      "meaningAr": "وصفة طبخ",
+      "example": "This is my grandmother's recipe."
+    },
+    {
+      "word": "boil",
+      "forms": [
+        "boils",
+        "boiled",
+        "boiling"
+      ],
+      "meaningAr": "يغلي",
+      "example": "Boil the water before you add the rice."
+    },
+    {
+      "word": "ingredient",
+      "forms": [
+        "ingredients"
+      ],
+      "meaningAr": "مكوِّن (في الطبخ)",
+      "example": "You only need four ingredients for this cake."
+    },
+    {
+      "word": "mix",
+      "forms": [
+        "mixes",
+        "mixed",
+        "mixing"
+      ],
+      "meaningAr": "يخلط",
+      "example": "Mix the eggs and the sugar."
+    },
+    {
+      "word": "taste",
+      "forms": [
+        "tastes",
+        "tasted",
+        "tasting"
+      ],
+      "meaningAr": "يتذوّق؛ يكون طعمه",
+      "example": "Taste the soup and add some salt."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Rakan want to learn to cook?",
+      "options": [
+        "His mother asked him to",
+        "He wanted to stop ordering food every night",
+        "He started a cooking class"
+      ],
+      "answer": "He wanted to stop ordering food every night"
+    },
+    {
+      "question": "How did he get the recipe?",
+      "options": [
+        "From a cookbook",
+        "His mother sent it by message",
+        "From a video"
+      ],
+      "answer": "His mother sent it by message"
+    },
+    {
+      "question": "How long did he cook the soup after the water boiled?",
+      "options": [
+        "Five minutes",
+        "Twenty minutes",
+        "One hour"
+      ],
+      "answer": "Twenty minutes"
+    },
+    {
+      "question": "What was missing from the soup?",
+      "options": [
+        "Salt",
+        "Cumin",
+        "Lemon"
+      ],
+      "answer": "Lemon"
+    }
+  ],
+  "prompts": [
+    "Can you cook? Tell me about a recipe you know.",
+    "What ingredients do you need for your favorite dish? How do you mix them?",
+    "What food do you love the taste of? Do you boil, fry or bake it?"
+  ]
+}
