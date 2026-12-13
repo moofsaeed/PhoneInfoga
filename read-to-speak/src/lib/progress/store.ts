@@ -1,10 +1,10 @@
 import { z } from "zod";
 
 /**
- * Learner progress lives behind a tiny storage adapter. Today it is localStorage;
- * to sync with Supabase later, implement `ProgressStorage` (load/save/subscribe)
- * and pass it to `setProgressStorage` once at startup. Components never touch
- * storage directly: they use the hooks in `src/hooks/use-progress.ts`.
+ * Learner progress lives behind a tiny storage adapter. Signed out, it is localStorage.
+ * Signed in, `src/lib/progress/supabase-storage.ts` takes over through `setProgressStorage`
+ * (see `src/components/account/ProgressSync.tsx`). Components never touch storage directly:
+ * they use the hooks in `src/hooks/use-progress.ts`.
  */
 
 export const STEP_IDS = ["listen", "shadow", "read", "words", "speak", "chat"] as const;
@@ -16,7 +16,7 @@ export const MAX_SAVED_CHAT = 40;
 const ChatMessageSchema = z.object({ role: z.enum(["user", "assistant"]), content: z.string().max(4000) });
 export type ChatMessage = z.infer<typeof ChatMessageSchema>;
 
-const LessonProgressSchema = z.object({
+export const LessonProgressSchema = z.object({
   steps: z.partialRecord(z.enum(STEP_IDS), z.boolean()).catch({}),
   currentStep: z.number().int().min(0).max(STEP_IDS.length - 1).catch(0),
   wordUses: z.record(z.string(), z.number().int().min(0).max(SQUARES_PER_WORD)).catch({}),
@@ -52,7 +52,8 @@ export interface ProgressStorage {
   subscribe?(onExternalChange: () => void): () => void;
 }
 
-const STORAGE_KEY = "iqra-progress-v1";
+/** localStorage key of the signed-out (anonymous) progress. */
+export const STORAGE_KEY = "iqra-progress-v1";
 
 export const localStorageAdapter: ProgressStorage = {
   load() {
@@ -84,13 +85,13 @@ let state: ProgressState | null = null;
 const listeners = new Set<() => void>();
 let unsubscribeStorage: (() => void) | null = null;
 
-function parse(raw: unknown): ProgressState {
+export function parseProgressState(raw: unknown): ProgressState {
   const parsed = ProgressStateSchema.safeParse(raw);
   return parsed.success ? parsed.data : { version: 1, lessons: {} };
 }
 
 function ensureLoaded(): ProgressState {
-  if (state === null) state = parse(storage.load());
+  if (state === null) state = parseProgressState(storage.load());
   return state;
 }
 
@@ -107,7 +108,7 @@ export function setProgressStorage(next: ProgressStorage): void {
 }
 
 function reloadFromStorage() {
-  state = parse(storage.load());
+  state = parseProgressState(storage.load());
   emit();
 }
 

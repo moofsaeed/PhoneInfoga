@@ -1,6 +1,7 @@
 import "server-only";
 import { z } from "zod";
 import { AIError } from "./ai";
+import { createAdminSupabase } from "./supabase/server";
 
 export const MAX_BODY_BYTES = 32 * 1024;
 
@@ -34,12 +35,26 @@ export async function readJson<T extends z.ZodType>(req: Request, schema: T): Pr
   return { data: parsed.data };
 }
 
-/* Best-effort in-memory rate limiter (per server instance). Use a shared store such as Redis when running several instances. */
+/*
+ * Shared rate limit for the AI routes, so limits hold across server instances and cap AI cost.
+ * Keyed by user id when signed in, by IP when signed out, counted per hour in Postgres
+ * (public.hit_rate_limit). Without Supabase, or if the database call fails, a per-instance
+ * in-memory counter is used instead so the app keeps working.
+ */
+const HOUR_SECONDS = 3600;
+
+function limitFromEnv(name: string, fallback: number): number {
+  const n = Number(process.env[name]);
+  return Number.isInteger(n) && n > 0 ? n : fallback;
+}
+
+export function clientIp(req: Request): string {
+  return (req.headers.get("x-forwarded-for")?.split(",")[0] ?? req.headers.get("x-real-ip") ?? "local").trim();
+}
+
 const buckets = new Map<string, { count: number; reset: number }>();
 
-export function rateLimit(req: Request, scope: string, limit: number, windowMs: number): Response | null {
-  const ip = (req.headers.get("x-forwarded-for")?.split(",")[0] ?? req.headers.get("x-real-ip") ?? "local").trim();
-  const key = `${scope}:${ip}`;
+function memoryHit(key: string, limit: number, windowMs: number): number {
   const now = Date.now();
   if (buckets.size > 10_000) {
     for (const [k, b] of buckets) if (b.reset <= now) buckets.delete(k);
@@ -47,12 +62,39 @@ export function rateLimit(req: Request, scope: string, limit: number, windowMs: 
   const bucket = buckets.get(key);
   if (!bucket || bucket.reset <= now) {
     buckets.set(key, { count: 1, reset: now + windowMs });
-    return null;
+    return 0;
   }
   bucket.count++;
-  if (bucket.count > limit) {
-    const retry = Math.ceil((bucket.reset - now) / 1000);
-    return jsonError(429, "طلبات كثيرة خلال وقت قصير. انتظر قليلًا ثم حاول مرة أخرى.", { "retry-after": String(retry) });
+  return bucket.count > limit ? Math.ceil((bucket.reset - now) / 1000) : 0;
+}
+
+/** Arabic minutes after «بعد»: دقيقة، دقيقتين، ٣–١٠ دقائق، ١١+ دقيقة. */
+function minutesLabel(n: number): string {
+  if (n <= 1) return "دقيقة";
+  if (n === 2) return "دقيقتين";
+  if (n <= 10) return `${n} دقائق`;
+  return `${n} دقيقة`;
+}
+
+/** Counts one AI request. Returns a 429 response when the hourly limit is used up. */
+export async function rateLimit(req: Request, userId: string | null): Promise<Response | null> {
+  const key = userId ? `ai:user:${userId}` : `ai:ip:${clientIp(req)}`;
+  const limit = userId ? limitFromEnv("RATE_LIMIT_USER_PER_HOUR", 120) : limitFromEnv("RATE_LIMIT_GUEST_PER_HOUR", 60);
+
+  let retryAfter: number | null = null;
+  const admin = createAdminSupabase();
+  if (admin) {
+    const { data, error } = await admin.rpc("hit_rate_limit", { p_key: key, p_limit: limit, p_window_seconds: HOUR_SECONDS });
+    const row = Array.isArray(data) ? (data[0] as { allowed: boolean; retry_after: number } | undefined) : undefined;
+    if (error || !row) console.error(`[rate-limit] shared limiter unavailable, using memory: ${error?.message ?? "no row"}`);
+    else retryAfter = row.allowed ? 0 : Math.max(1, row.retry_after);
+  }
+  retryAfter ??= memoryHit(key, limit, HOUR_SECONDS * 1000);
+
+  if (retryAfter > 0) {
+    return jsonError(429, `وصلت إلى حدّ التمارين في هذه الساعة. حاول مرة أخرى بعد ${minutesLabel(Math.ceil(retryAfter / 60))} تقريبًا.`, {
+      "retry-after": String(retryAfter),
+    });
   }
   return null;
 }

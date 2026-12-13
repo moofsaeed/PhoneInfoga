@@ -19,7 +19,11 @@ The product's one rule: **every new word is used in speech in the same session.*
 - Next.js 16 App Router (`cacheComponents` on), React 19, TypeScript strict, Tailwind v4, zod 4.
 - **AI:** only through `src/lib/ai/index.ts`. It is server-only. Its two providers are the Anthropic SDK and any OpenAI-compatible server.
 - **Speech:** the browser's Web Speech API, in `src/hooks/use-tts.ts` and `src/hooks/use-speech-recognition.ts`.
-- **Progress:** `src/lib/progress/store.ts`, through the hook in `src/hooks/use-progress.ts`. It is kept in localStorage behind a replaceable `ProgressStorage` adapter (`setProgressStorage`). Supabase plugs in there in phase 2, using `supabase/schema.sql`.
+- **Progress:** `src/lib/progress/store.ts`, through the hook in `src/hooks/use-progress.ts`. It is kept in localStorage behind a replaceable `ProgressStorage` adapter (`setProgressStorage`). For signed-in users, `src/lib/progress/supabase-storage.ts` replaces it (registered by `ProgressSync`): it merges local progress into the account (`merge.ts`) and upserts `lesson_progress` with a debounce. Components never talk to Supabase for progress.
+- **Accounts (optional):** Supabase through `@supabase/ssr`, in `src/lib/supabase/`. Every feature must still work with no Supabase env (signed out, everything open). The database lives in `supabase/migrations/`; add a new migration file, never edit an applied one.
+- **Access:** `src/lib/access.ts` decides who opens which lesson (free = book 1, lesson 1 of each level; `profiles.plan` or `purchases` for the rest). Check it on the server: in the lesson page and in every AI route. `profiles.plan` stays not writable from the browser.
+- **Lessons source:** `src/lib/lessons.ts` merges the JSON files with published rows of the `lessons` table (admin-created in `/admin`). Read lessons only through its functions; after a write, call `updateTag(LESSONS_TAG)`.
+- **Rate limit:** `rateLimit(req, userId)` in `src/lib/api.ts`, shared through Postgres (`hit_rate_limit`).
 
 ## Conventions
 

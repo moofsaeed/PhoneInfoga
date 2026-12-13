@@ -1,5 +1,5 @@
 -- Phase 2: accounts, synced progress and purchases (Supabase / Postgres).
--- Run it in the Supabase SQL editor. Running it again is safe.
+-- Applied by `npx supabase start` / `supabase db push`, or paste it into the Supabase SQL editor. Running it again is safe.
 -- Every table has row-level security: a learner sees only their own rows.
 
 create table if not exists public.profiles (

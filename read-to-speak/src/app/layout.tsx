@@ -1,7 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Sans_Arabic, Inter, Space_Grotesk } from "next/font/google";
 import Link from "next/link";
+import { Suspense } from "react";
+import { AccountLink } from "@/components/account/AccountLink";
+import { ProgressSync } from "@/components/account/ProgressSync";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { isSupabaseConfigured } from "@/lib/supabase/config";
 import "./globals.css";
 
 const arabic = IBM_Plex_Sans_Arabic({
@@ -32,6 +36,7 @@ export const viewport: Viewport = {
 const themeScript = `(function(){try{var t=localStorage.getItem("iqra-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})()`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const accounts = isSupabaseConfigured();
   return (
     <html lang="ar" dir="rtl" className={`${arabic.variable} ${inter.variable} ${space.variable}`} suppressHydrationWarning>
       <head>
@@ -48,12 +53,20 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               اقرأ لتتكلم
               <span className="en hidden text-sm font-medium text-muted sm:inline">Read to Speak</span>
             </Link>
-            <ThemeToggle />
+            <div className="flex items-center gap-1">
+              {accounts && (
+                <Suspense fallback={<span className="inline-block h-11 w-11" aria-hidden="true" />}>
+                  <AccountLink />
+                </Suspense>
+              )}
+              <ThemeToggle />
+            </div>
           </div>
         </header>
         <main id="main" className="mx-auto max-w-6xl px-4 pb-16 pt-6">
           {children}
         </main>
+        {accounts && <ProgressSync />}
         <footer className="border-t border-line py-6 text-center text-sm text-muted">
           اقرأ لتتكلم: اللي تتعلمه اليوم، تتكلم فيه اليوم.
         </footer>

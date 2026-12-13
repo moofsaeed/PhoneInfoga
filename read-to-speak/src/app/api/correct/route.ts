@@ -1,9 +1,11 @@
 import { z } from "zod";
 import { generateJSON } from "@/lib/ai";
 import { correctionSystemPrompt, correctionUserMessage } from "@/lib/ai/prompts";
+import { canOpenLesson } from "@/lib/access";
 import { aiErrorResponse, jsonError, rateLimit, readJson } from "@/lib/api";
 import { type CorrectionResult } from "@/lib/correction";
 import { getLesson } from "@/lib/lessons";
+import { createUserSupabase, getCurrentUser } from "@/lib/supabase/server";
 
 export const maxDuration = 60;
 
@@ -24,15 +26,17 @@ const ModelOutputSchema = z.object({
 });
 
 export async function POST(req: Request): Promise<Response> {
-  const limited = rateLimit(req, "correct", 12, 60_000);
+  const user = await getCurrentUser();
+  const limited = await rateLimit(req, user?.id ?? null);
   if (limited) return limited;
 
   const body = await readJson(req, RequestSchema);
   if ("response" in body) return body.response;
   const { lessonId, promptIndex, answer } = body.data;
 
-  const lesson = getLesson(lessonId);
+  const lesson = await getLesson(lessonId);
   if (!lesson) return jsonError(404, "الدرس غير موجود.");
+  if (!(await canOpenLesson(lesson))) return jsonError(403, "هذا الدرس غير متاح في خطتك الحالية.");
   const question = lesson.prompts[promptIndex];
 
   try {
@@ -55,8 +59,28 @@ export async function POST(req: Request): Promise<Response> {
       score: Math.min(10, Math.max(1, Math.round(Number.isFinite(out.score) ? out.score : 5))),
       followup: out.followup.trim().slice(0, 300),
     };
+    if (user) await saveAttempt(user.id, lessonId, promptIndex, answer, result);
     return Response.json(result, { headers: { "cache-control": "no-store" } });
   } catch (e) {
     return aiErrorResponse(e);
+  }
+}
+
+/** Keeps the learner's history for /me. Uses their own session, so row-level security applies. A failure never blocks the feedback. */
+async function saveAttempt(userId: string, lessonId: string, promptIndex: number, answer: string, result: CorrectionResult) {
+  try {
+    const supabase = await createUserSupabase();
+    if (!supabase) return;
+    const { error } = await supabase.from("speaking_attempts").insert({
+      user_id: userId,
+      lesson_id: lessonId,
+      prompt_index: promptIndex,
+      answer,
+      feedback: result,
+      score: result.score,
+    });
+    if (error) console.error(`[attempts] could not save: ${error.message}`);
+  } catch (e) {
+    console.error(`[attempts] could not save: ${e instanceof Error ? e.message : String(e)}`);
   }
 }

@@ -1,8 +1,10 @@
 import { z } from "zod";
 import { AIError, streamText, type ChatTurn } from "@/lib/ai";
 import { chatSystemPrompt } from "@/lib/ai/prompts";
+import { canOpenLesson } from "@/lib/access";
 import { aiErrorResponse, jsonError, rateLimit, readJson } from "@/lib/api";
 import { getLesson } from "@/lib/lessons";
+import { getCurrentUser } from "@/lib/supabase/server";
 import { countWordUses } from "@/lib/words";
 
 export const maxDuration = 60;
@@ -20,15 +22,17 @@ const RequestSchema = z.object({
 });
 
 export async function POST(req: Request): Promise<Response> {
-  const limited = rateLimit(req, "chat", 30, 60_000);
+  const user = await getCurrentUser();
+  const limited = await rateLimit(req, user?.id ?? null);
   if (limited) return limited;
 
   const body = await readJson(req, RequestSchema);
   if ("response" in body) return body.response;
   const { lessonId, wordUses = {} } = body.data;
 
-  const lesson = getLesson(lessonId);
+  const lesson = await getLesson(lessonId);
   if (!lesson) return jsonError(404, "الدرس غير موجود.");
+  if (!(await canOpenLesson(lesson))) return jsonError(403, "هذا الدرس غير متاح في خطتك الحالية.");
 
   // Keep the last 20 turns. The model needs the conversation to start with the learner,
   // so a leading partner message (e.g. the opening question) gets a short learner turn before it.

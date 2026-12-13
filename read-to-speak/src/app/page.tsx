@@ -2,6 +2,7 @@ import Link from "next/link";
 import { BookStatus, LessonStatus } from "@/components/LessonStatus";
 import { Icon } from "@/components/ui/Icon";
 import { LEVELS, type Level } from "@/lib/lesson-schema";
+import { accessControlEnabled, isFreeLesson } from "@/lib/access";
 import { getAllLessons } from "@/lib/lessons";
 import { METHOD } from "@/lib/method";
 
@@ -14,8 +15,9 @@ const LEVEL_NAMES: Record<Level, string> = {
   C1: "متقدّم",
 };
 
-export default function HomePage() {
-  const lessons = getAllLessons();
+export default async function HomePage() {
+  const lessons = await getAllLessons();
+  const gated = accessControlEnabled();
   const first = lessons[0];
 
   return (
@@ -122,6 +124,9 @@ export default function HomePage() {
                                     <span className="block font-semibold">
                                       <span className="text-muted">{l.order}. </span>
                                       {l.titleAr}
+                                      {gated && isFreeLesson(l) && (
+                                        <span className="ms-2 rounded-full bg-accent-soft px-2 py-0.5 text-xs font-semibold text-ink">مجاني</span>
+                                      )}
                                     </span>
                                     <span className="en block truncate text-sm text-muted">{l.title}</span>
                                   </span>
