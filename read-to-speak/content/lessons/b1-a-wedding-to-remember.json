@@ -1,0 +1,94 @@
+{
+  "id": "b1-a-wedding-to-remember",
+  "level": "B1",
+  "book": 2,
+  "order": 3,
+  "title": "A Wedding to Remember",
+  "titleAr": "زفاف لا يُنسى",
+  "text": "Last month, my cousin Muna got married in Amman, and it was a wedding none of us will forget.\n\nThe preparations started six months earlier. The wedding hall was booked, the menu was chosen, and more than four hundred invitations were printed in gold. My aunt checked every invitation herself before it was sent.\n\nThe day before the wedding, there was a henna party for the bride. The women of both families were invited, and the bride's hands were decorated with beautiful patterns.\n\nThe next evening, the official ceremony was held in the hall. The groom, Hisham, arrived with his family to the sound of drums. A huge crowd was waiting at the door, clapping and cheering. Then the bride entered in a white dress, and the whole crowd went quiet. Even my uncle, who never shows his feelings, had tears in his eyes.\n\nAfter the ceremony, dinner was served: lamb, rice and enough sweets for a thousand people. But there was one surprise. Halfway through the evening, the electricity went off! For a moment, the hall was completely dark. Then someone started singing, the crowd joined in, and hundreds of phone lights were turned on. The bride and groom danced in a sea of tiny lights.\n\n\"It was the most beautiful moment of the night,\" Muna told me later. \"Nobody planned it, and nobody will forget it.\"",
+  "words": [
+    {
+      "word": "ceremony",
+      "forms": [
+        "ceremonies"
+      ],
+      "meaningAr": "مراسم؛ حفل رسمي",
+      "example": "The wedding ceremony started at nine."
+    },
+    {
+      "word": "invitation",
+      "forms": [
+        "invitations"
+      ],
+      "meaningAr": "دعوة؛ بطاقة دعوة",
+      "example": "We got an invitation to their wedding."
+    },
+    {
+      "word": "bride",
+      "forms": [
+        "brides"
+      ],
+      "meaningAr": "العروس",
+      "example": "The bride wore a white dress."
+    },
+    {
+      "word": "groom",
+      "forms": [
+        "grooms"
+      ],
+      "meaningAr": "العريس",
+      "example": "The groom arrived with his brothers."
+    },
+    {
+      "word": "crowd",
+      "forms": [
+        "crowds"
+      ],
+      "meaningAr": "حشد؛ جمهور كبير",
+      "example": "A big crowd was waiting outside the stadium."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many invitations were printed?",
+      "options": [
+        "About two hundred",
+        "More than four hundred",
+        "One thousand"
+      ],
+      "answer": "More than four hundred"
+    },
+    {
+      "question": "What happened at the henna party?",
+      "options": [
+        "The groom's family arrived with drums",
+        "The bride's hands were decorated",
+        "Dinner was served"
+      ],
+      "answer": "The bride's hands were decorated"
+    },
+    {
+      "question": "How did the crowd react when the bride entered?",
+      "options": [
+        "They cheered loudly",
+        "They went quiet",
+        "They took photos"
+      ],
+      "answer": "They went quiet"
+    },
+    {
+      "question": "What happened when the electricity went off?",
+      "options": [
+        "Everybody went home",
+        "People turned on their phone lights and sang",
+        "The ceremony was stopped"
+      ],
+      "answer": "People turned on their phone lights and sang"
+    }
+  ],
+  "prompts": [
+    "Tell me about a wedding you went to. Where was the ceremony?",
+    "What do the bride and groom usually wear at weddings in your country?",
+    "Do you like big crowds at parties, or small events? How many people get an invitation to a typical wedding?"
+  ]
+}

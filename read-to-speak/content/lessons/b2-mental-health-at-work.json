@@ -1,0 +1,93 @@
+{
+  "id": "b2-mental-health-at-work",
+  "level": "B2",
+  "book": 1,
+  "order": 5,
+  "title": "Mental Health at Work",
+  "titleAr": "الصحة النفسية في العمل",
+  "text": "Two years ago, Rami, a project manager at a consulting firm in Riyadh, stopped sleeping properly. He worked late every night, answered emails at weekends and felt a constant knot in his stomach. \"I thought stress was just part of the job,\" he says. \"Everyone around me seemed to be coping, so I assumed I should cope too.\"\n\nIt was only after a panic attack in a client meeting that he saw a doctor, who diagnosed him with anxiety. Looking back, Rami believes he should have asked for help much earlier. \"I ought to have talked to my manager months before. I shouldn't have kept everything to myself.\"\n\nHis story is far from unusual. Surveys suggest that a large share of employees in the region experience serious stress at work, yet many never mention it. One major reason is stigma. In many workplaces, admitting to anxiety or depression is still seen as a sign of weakness, and employees worry that it could damage their careers.\n\nAttitudes are changing, though. Some large companies in the Gulf now offer free counseling, mental health days and training for managers. Experts say that small changes can make a big difference to wellbeing: clear working hours, managers who check in regularly, and a culture where taking a break is not seen as laziness.\n\nRami's company introduced a \"no emails after eight\" policy last year, partly because of his experience. He now speaks openly about what happened to him. \"If my manager had known, she could have helped me,\" he says. \"The worst thing you can do is to suffer in silence. Talking about it is the first step to dealing with it.\"",
+  "words": [
+    {
+      "word": "stress",
+      "forms": [
+        "stressed",
+        "stressful"
+      ],
+      "meaningAr": "ضغط نفسي؛ توتّر",
+      "example": "Exams cause a lot of stress for students."
+    },
+    {
+      "word": "anxiety",
+      "forms": [
+        "anxious"
+      ],
+      "meaningAr": "القلق",
+      "example": "She suffers from anxiety before flights."
+    },
+    {
+      "word": "wellbeing",
+      "forms": [],
+      "meaningAr": "الرفاهية؛ السلامة النفسية والجسدية",
+      "example": "Exercise is good for your mental wellbeing."
+    },
+    {
+      "word": "cope",
+      "forms": [
+        "copes",
+        "coped",
+        "coping"
+      ],
+      "meaningAr": "يتأقلم؛ يتعامل مع (صعوبة)",
+      "example": "How do you cope with pressure at work?"
+    },
+    {
+      "word": "stigma",
+      "forms": [],
+      "meaningAr": "وصمة؛ نظرة سلبية من المجتمع",
+      "example": "There is still a stigma around mental illness."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What made Rami finally see a doctor?",
+      "options": [
+        "His manager told him to",
+        "He had a panic attack in a client meeting",
+        "His wife insisted"
+      ],
+      "answer": "He had a panic attack in a client meeting"
+    },
+    {
+      "question": "What does Rami believe he should have done?",
+      "options": [
+        "Changed jobs",
+        "Asked for help and talked to his manager much earlier",
+        "Worked harder"
+      ],
+      "answer": "Asked for help and talked to his manager much earlier"
+    },
+    {
+      "question": "Why do many employees not mention stress, according to the text?",
+      "options": [
+        "They don't have stress",
+        "Because of stigma: it is seen as weakness",
+        "Because counseling is expensive"
+      ],
+      "answer": "Because of stigma: it is seen as weakness"
+    },
+    {
+      "question": "What policy did Rami's company introduce?",
+      "options": [
+        "Four-day weeks",
+        "No emails after eight",
+        "Free gym membership"
+      ],
+      "answer": "No emails after eight"
+    }
+  ],
+  "prompts": [
+    "What causes you the most stress in your work or studies? How do you cope?",
+    "Is there a stigma around anxiety and mental health in your community?",
+    "What could employers do to improve their staff's wellbeing? Looking back, is there a time you should have asked for help?"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "c1-borrowing-or-stealing",
+  "level": "C1",
+  "book": 2,
+  "order": 4,
+  "title": "Borrowing or Stealing?",
+  "titleAr": "اقتباس أم سرقة؟",
+  "text": "Culture has never developed in isolation. Arabic numerals reached Europe through Al-Andalus; Indian, Persian and Arab cuisines have influenced one another for centuries; and much of today's global music borrows rhythms from Africa. Cultural exchange, it seems, is how civilizations grow. Why, then, has the concept of cultural appropriation become so controversial?\n\nThe term generally refers to the adoption of elements from one culture by members of another, particularly when a dominant group takes from a marginalized one. Critics distinguish this from mutual exchange in several respects. Appropriation, they argue, often strips practices of their original meaning, as when sacred symbols are reduced to fashion accessories. It may also exploit communities commercially: designers profit from traditional patterns while the artisans who created them receive neither credit nor payment. Moreover, members of the originating culture are sometimes ridiculed for the very practices that become fashionable when adopted by others.\n\nNot everyone accepts this framework, however. Some argue that the concept is applied too broadly, discouraging legitimate curiosity and creativity. If every borrowing requires permission, who is entitled to grant it? Cultures are rarely uniform, and members may disagree profoundly about what constitutes respect.\n\nA more nuanced approach might focus on how borrowing occurs rather than whether it does. Relevant questions include whether the source is acknowledged, whether the originating community benefits, and whether the element carries particular religious or ceremonial significance. Collaboration with artists from the culture in question, for instance, tends to be received very differently from unattributed imitation. Similarly, a sincere homage that demonstrates understanding is distinct from a careless caricature.\n\nUltimately, cultural sensitivity need not mean cultural isolation. The aim should be exchange that is informed, respectful and fair, enriching both the borrower and the community that gave the inspiration.",
+  "words": [
+    {
+      "word": "appropriation",
+      "forms": [
+        "appropriate"
+      ],
+      "meaningAr": "الاستيلاء (الثقافي)؛ الاقتباس دون احترام",
+      "example": "The designer was accused of cultural appropriation."
+    },
+    {
+      "word": "homage",
+      "forms": [],
+      "meaningAr": "تحية تكريمية (عمل يكرّم شخصًا أو ثقافة)",
+      "example": "The film is a homage to classic Egyptian cinema."
+    },
+    {
+      "word": "exploit",
+      "forms": [
+        "exploits",
+        "exploited",
+        "exploiting",
+        "exploitation"
+      ],
+      "meaningAr": "يستغل",
+      "example": "The company exploited its workers."
+    },
+    {
+      "word": "sensitivity",
+      "forms": [
+        "sensitive"
+      ],
+      "meaningAr": "الحساسية؛ مراعاة المشاعر",
+      "example": "The topic must be handled with sensitivity."
+    },
+    {
+      "word": "borrow",
+      "forms": [
+        "borrows",
+        "borrowed",
+        "borrowing"
+      ],
+      "meaningAr": "يستعير؛ يقتبس",
+      "example": "English has borrowed many words from Arabic."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How does the text open its discussion?",
+      "options": [
+        "By condemning all borrowing",
+        "By showing that cultures have always borrowed from each other",
+        "By defining fashion"
+      ],
+      "answer": "By showing that cultures have always borrowed from each other"
+    },
+    {
+      "question": "According to critics, how can appropriation exploit communities?",
+      "options": [
+        "By teaching their languages",
+        "Designers profit from traditional patterns without credit or payment to artisans",
+        "By building museums"
+      ],
+      "answer": "Designers profit from traditional patterns without credit or payment to artisans"
+    },
+    {
+      "question": "What objection do some raise against the concept?",
+      "options": [
+        "It is too narrow",
+        "It is applied too broadly and may discourage curiosity and creativity",
+        "It is only about food"
+      ],
+      "answer": "It is applied too broadly and may discourage curiosity and creativity"
+    },
+    {
+      "question": "What does the nuanced approach focus on?",
+      "options": [
+        "Banning all borrowing",
+        "How borrowing occurs: acknowledgment, benefit and significance",
+        "Which culture is older"
+      ],
+      "answer": "How borrowing occurs: acknowledgment, benefit and significance"
+    }
+  ],
+  "prompts": [
+    "Can you think of an example of cultural borrowing that you appreciate?",
+    "Where is the line between homage and appropriation, in your view?",
+    "Have you seen companies exploit traditional designs or symbols? How can people borrow from other cultures with sensitivity?"
+  ]
+}

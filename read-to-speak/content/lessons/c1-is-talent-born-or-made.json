@@ -1,0 +1,95 @@
+{
+  "id": "c1-is-talent-born-or-made",
+  "level": "C1",
+  "book": 2,
+  "order": 9,
+  "title": "Is Talent Born or Made?",
+  "titleAr": "هل الموهبة فطرية أم مكتسبة؟",
+  "text": "When we watch a virtuoso violinist or a chess grandmaster, it is tempting to attribute their abilities to an innate gift. Yet research over recent decades has substantially complicated this view, suggesting that the relationship between natural ability and practice is more intricate than either side of the traditional debate assumed.\n\nThe most influential challenge to the notion of inborn talent came from the psychologist Anders Ericsson, whose studies of musicians indicated that the most accomplished performers had typically accumulated significantly more hours of \"deliberate practice,\" that is, focused, structured training aimed at improving specific weaknesses. His work was popularized, somewhat simplistically, as the \"ten-thousand-hour rule,\" implying that sufficient practice could make almost anyone an expert.\n\nSubsequent research, however, suggests this conclusion may have been overstated. A widely cited meta-analysis found that deliberate practice appeared to account for only a modest proportion of the variation in performance, with its contribution varying considerably across domains. It seems that other factors, including genetic predisposition, early exposure, working memory and personality, may also play substantial roles. Twin studies, for instance, tend to indicate that aptitude in areas such as music and sport is partly heritable.\n\nNevertheless, it would arguably be a mistake to conclude that talent is simply fixed. Genes may establish a range of potential, but environment and nurture largely determine where within that range an individual ends up. Even the most celebrated prodigy requires instruction, encouragement and years of dedicated effort. Mozart, often cited as the archetypal natural genius, was trained intensively by his father from early childhood.\n\nThe most defensible position, therefore, appears to be interactionist: natural ability and practice are not competing explanations but complementary ones. This perspective carries practical implications. Labeling children as \"gifted\" or \"not talented\" too early may discourage effort and limit development, whereas providing broad opportunities may allow abilities to emerge that might otherwise remain hidden.",
+  "words": [
+    {
+      "word": "innate",
+      "forms": [],
+      "meaningAr": "فطري؛ موروث",
+      "example": "She has an innate sense of rhythm."
+    },
+    {
+      "word": "aptitude",
+      "forms": [
+        "aptitudes"
+      ],
+      "meaningAr": "استعداد؛ قدرة طبيعية",
+      "example": "He showed an early aptitude for mathematics."
+    },
+    {
+      "word": "nurture",
+      "forms": [
+        "nurtures",
+        "nurtured",
+        "nurturing"
+      ],
+      "meaningAr": "التنشئة والرعاية؛ يرعى",
+      "example": "Parents should nurture their children's interests."
+    },
+    {
+      "word": "prodigy",
+      "forms": [
+        "prodigies"
+      ],
+      "meaningAr": "طفل معجزة؛ موهبة استثنائية مبكرة",
+      "example": "The young pianist was a musical prodigy."
+    },
+    {
+      "word": "predisposition",
+      "forms": [
+        "predispositions",
+        "predisposed"
+      ],
+      "meaningAr": "استعداد مسبق؛ قابلية (وراثية)",
+      "example": "He has a genetic predisposition to heart disease."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Anders Ericsson's studies indicate?",
+      "options": [
+        "Talent is purely genetic",
+        "Top performers had accumulated more hours of deliberate practice",
+        "Practice doesn't matter"
+      ],
+      "answer": "Top performers had accumulated more hours of deliberate practice"
+    },
+    {
+      "question": "What did a widely cited meta-analysis find?",
+      "options": [
+        "Practice explains everything",
+        "Deliberate practice accounted for only a modest proportion of variation",
+        "Twins have identical skills"
+      ],
+      "answer": "Deliberate practice accounted for only a modest proportion of variation"
+    },
+    {
+      "question": "What point does the text make about Mozart?",
+      "options": [
+        "He never practiced",
+        "He was trained intensively by his father from early childhood",
+        "He was not talented"
+      ],
+      "answer": "He was trained intensively by his father from early childhood"
+    },
+    {
+      "question": "What position does the writer consider most defensible?",
+      "options": [
+        "Talent is fixed at birth",
+        "An interactionist view: ability and practice complement each other",
+        "Practice alone creates experts"
+      ],
+      "answer": "An interactionist view: ability and practice complement each other"
+    }
+  ],
+  "prompts": [
+    "Do you believe talent is mostly innate or mostly the result of practice?",
+    "Do you have an aptitude for something? How was it nurtured?",
+    "Should schools identify child prodigies early, or could labels harm children? Can a genetic predisposition be overcome with practice?"
+  ]
+}

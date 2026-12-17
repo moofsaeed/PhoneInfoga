@@ -1,0 +1,94 @@
+{
+  "id": "b1-when-the-car-breaks-down",
+  "level": "B1",
+  "book": 1,
+  "order": 8,
+  "title": "When the Car Breaks Down",
+  "titleAr": "عندما تتعطّل السيارة",
+  "text": "Last Thursday, Hamza set off from Riyadh to visit his parents in Qassim. He was about an hour into the journey when a red warning light came on. A few minutes later, smoke started to come out from under the hood, and the car slowed down.\n\nHe pulled over at the side of the highway and turned off the engine. It was 45 degrees outside, and he had only half a bottle of water. He didn't know anything about cars, so he looked up the number of his car insurance company.\n\n\"Don't worry,\" said the woman on the phone. \"Your insurance includes help on the road. A truck will pick you up in forty minutes.\"\n\nThe truck took him and his car to a garage in the next town. The mechanic, an older man called Abu Fahd, opened the hood and looked at the engine. \"Your engine got too hot,\" he said. \"The water pipe is broken. Didn't you see the warning light last week?\"\n\nHamza had seen it, but he had ignored it. \"I thought it would go away,\" he said.\n\nThe mechanic repaired the pipe in two hours, and the repair cost 600 riyals. The insurance didn't cover the repair, but at least the truck was free.\n\n\"Next time,\" Abu Fahd said with a smile, \"when a warning light comes on, don't ignore it. Bring the car in early.\"",
+  "words": [
+    {
+      "word": "mechanic",
+      "forms": [
+        "mechanics"
+      ],
+      "meaningAr": "ميكانيكي",
+      "example": "The mechanic checked my brakes."
+    },
+    {
+      "word": "repair",
+      "forms": [
+        "repairs",
+        "repaired",
+        "repairing"
+      ],
+      "meaningAr": "يصلح؛ إصلاح",
+      "example": "How much will the repair cost?"
+    },
+    {
+      "word": "engine",
+      "forms": [
+        "engines"
+      ],
+      "meaningAr": "محرّك",
+      "example": "The engine makes a strange noise."
+    },
+    {
+      "word": "warning",
+      "forms": [
+        "warnings"
+      ],
+      "meaningAr": "تحذير؛ إنذار",
+      "example": "There was a warning on the box: \"Keep away from children.\""
+    },
+    {
+      "word": "insurance",
+      "forms": [],
+      "meaningAr": "تأمين",
+      "example": "My car insurance costs 1,800 riyals a year."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What happened about an hour into the journey?",
+      "options": [
+        "He got a flat tire",
+        "A red warning light came on",
+        "He ran out of petrol"
+      ],
+      "answer": "A red warning light came on"
+    },
+    {
+      "question": "Who did Hamza call first?",
+      "options": [
+        "His father",
+        "A mechanic",
+        "His car insurance company"
+      ],
+      "answer": "His car insurance company"
+    },
+    {
+      "question": "What was wrong with the car?",
+      "options": [
+        "It needed oil",
+        "The engine got too hot because a water pipe was broken",
+        "The battery was dead"
+      ],
+      "answer": "The engine got too hot because a water pipe was broken"
+    },
+    {
+      "question": "What did the insurance pay for?",
+      "options": [
+        "The repair",
+        "The truck that took the car to the garage",
+        "Nothing"
+      ],
+      "answer": "The truck that took the car to the garage"
+    }
+  ],
+  "prompts": [
+    "Has your car or a family car ever broken down? What happened?",
+    "Do you know a good mechanic? How much do repairs usually cost where you live?",
+    "Do you pay attention to a warning light or a warning message? Why is car insurance important?"
+  ]
+}

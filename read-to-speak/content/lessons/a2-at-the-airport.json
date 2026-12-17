@@ -1,0 +1,93 @@
+{
+  "id": "a2-at-the-airport",
+  "level": "A2",
+  "book": 2,
+  "order": 2,
+  "title": "At the Airport",
+  "titleAr": "في المطار",
+  "text": "It is ten o'clock at night, and Dubai Airport is busy. Mariam is standing in a long line at the check-in desk. She is flying to London to visit her brother.\n\nThe man at the desk is checking her passport and her ticket. \"Is this all your luggage?\" he asks. Mariam has one big suitcase and a small bag. He puts the suitcase on the belt and gives her a boarding pass. \"Your flight leaves from Gate B12 at eleven forty-five.\"\n\nNow Mariam is walking to the gate. She is looking at the big screens. Suddenly she sees a message next to her flight: \"Delayed. New time: 1:15.\"\n\n\"Oh no, a delay of an hour and a half!\" she thinks.\n\nAt the gate, many people are waiting. A mother is reading a story to her children. Two businessmen are working on their laptops. An old man is sleeping in his chair.\n\nMariam buys a coffee and calls her brother. \"There's a delay,\" she tells him. \"Don't come to the airport early!\" Then she opens her book and waits.",
+  "words": [
+    {
+      "word": "passport",
+      "forms": [
+        "passports"
+      ],
+      "meaningAr": "جواز السفر",
+      "example": "Don't forget your passport!"
+    },
+    {
+      "word": "luggage",
+      "forms": [],
+      "meaningAr": "الأمتعة؛ حقائب السفر",
+      "example": "My luggage is very heavy."
+    },
+    {
+      "word": "gate",
+      "forms": [
+        "gates"
+      ],
+      "meaningAr": "بوابة الصعود إلى الطائرة",
+      "example": "Our flight leaves from gate 7."
+    },
+    {
+      "word": "flight",
+      "forms": [
+        "flights"
+      ],
+      "meaningAr": "رحلة جوية",
+      "example": "The flight to Cairo takes two hours."
+    },
+    {
+      "word": "delay",
+      "forms": [
+        "delays",
+        "delayed"
+      ],
+      "meaningAr": "تأخير؛ يتأخّر",
+      "example": "There is a delay because of the weather."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why is Mariam flying to London?",
+      "options": [
+        "For work",
+        "To visit her brother",
+        "To study"
+      ],
+      "answer": "To visit her brother"
+    },
+    {
+      "question": "How much luggage does she have?",
+      "options": [
+        "Two big suitcases",
+        "One big suitcase and a small bag",
+        "Only a small bag"
+      ],
+      "answer": "One big suitcase and a small bag"
+    },
+    {
+      "question": "What is the new time of her flight?",
+      "options": [
+        "11:45",
+        "1:15",
+        "12:30"
+      ],
+      "answer": "1:15"
+    },
+    {
+      "question": "What is the old man at the gate doing?",
+      "options": [
+        "Reading a story",
+        "Working on a laptop",
+        "Sleeping in his chair"
+      ],
+      "answer": "Sleeping in his chair"
+    }
+  ],
+  "prompts": [
+    "Imagine you are at the airport now. What are you doing? What are the people around you doing?",
+    "Where do you keep your passport? How much luggage do you usually take?",
+    "Tell me about a flight with a long delay. What did you do while you waited at the gate?"
+  ]
+}

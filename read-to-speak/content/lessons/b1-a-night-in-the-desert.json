@@ -1,0 +1,96 @@
+{
+  "id": "b1-a-night-in-the-desert",
+  "level": "B1",
+  "book": 2,
+  "order": 7,
+  "title": "A Night in the Desert",
+  "titleAr": "ليلة في الصحراء",
+  "text": "Every winter, when the weather in Saudi Arabia finally cools down, thousands of families and friends go camping in the desert. Last January, Ayman and four friends decided to camp for a night near Riyadh. None of them had camped before, but they had watched plenty of videos.\n\nThey drove out on Thursday afternoon in two cars. By the time they reached the spot, the sun had already gone down, and it was getting cold. They had bought a big new tent, but nobody had read the instructions. It took them an hour and a lot of arguing to put it up.\n\nThen they made a campfire. Fahad had brought wood, and Ayman had packed chicken, bread and a big pot of tea. They sat around the campfire, ate, told stories and laughed until midnight. Above them, the sky was full of stars. Most of them had never seen so many stars, because the city lights usually hide them.\n\nIn the morning, they climbed a huge red dune behind the camp. From the top, they could see sand in every direction. Turki had brought a sandboard, and they took turns sliding down the dune. Everyone fell at least twice.\n\nOn the way home, Ayman realized they had forgotten one thing: the tent's metal pegs were still in the sand. \"It doesn't matter,\" said Fahad. \"We'll buy new ones. This was the best adventure of the year.\"",
+  "words": [
+    {
+      "word": "camp",
+      "forms": [
+        "camps",
+        "camped",
+        "camping"
+      ],
+      "meaningAr": "يخيّم؛ مخيّم",
+      "example": "We camp in the desert every winter."
+    },
+    {
+      "word": "tent",
+      "forms": [
+        "tents"
+      ],
+      "meaningAr": "خيمة",
+      "example": "Our tent was big enough for six people."
+    },
+    {
+      "word": "dune",
+      "forms": [
+        "dunes"
+      ],
+      "meaningAr": "كثيب رملي",
+      "example": "The children ran up the sand dune."
+    },
+    {
+      "word": "campfire",
+      "forms": [
+        "campfires"
+      ],
+      "meaningAr": "نار المخيّم",
+      "example": "We made tea on the campfire."
+    },
+    {
+      "word": "adventure",
+      "forms": [
+        "adventures"
+      ],
+      "meaningAr": "مغامرة",
+      "example": "The trip was a real adventure."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did it take an hour to put up the tent?",
+      "options": [
+        "The wind was strong",
+        "Nobody had read the instructions",
+        "The tent was broken"
+      ],
+      "answer": "Nobody had read the instructions"
+    },
+    {
+      "question": "Why could they see so many stars?",
+      "options": [
+        "It was a special night",
+        "There were no city lights",
+        "They had a telescope"
+      ],
+      "answer": "There were no city lights"
+    },
+    {
+      "question": "What did they do on the dune in the morning?",
+      "options": [
+        "They watched the sunrise",
+        "They slid down it on a sandboard",
+        "They had breakfast"
+      ],
+      "answer": "They slid down it on a sandboard"
+    },
+    {
+      "question": "What did they forget in the desert?",
+      "options": [
+        "The campfire wood",
+        "A sandboard",
+        "The tent's metal pegs"
+      ],
+      "answer": "The tent's metal pegs"
+    }
+  ],
+  "prompts": [
+    "Have you ever been camping? Where did you put up your tent?",
+    "What do you like to eat or drink around a campfire?",
+    "What is the biggest adventure you have had? Would you like to climb a high dune?"
+  ]
+}

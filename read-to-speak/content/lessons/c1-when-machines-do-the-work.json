@@ -1,0 +1,88 @@
+{
+  "id": "c1-when-machines-do-the-work",
+  "level": "C1",
+  "book": 2,
+  "order": 2,
+  "title": "When Machines Do the Work",
+  "titleAr": "عندما تقوم الآلات بالعمل",
+  "text": "For centuries, work has been more than a source of income. It has provided structure to our days, social connection and, for many, a sense of identity and purpose. What happens, then, when machines become capable of doing much of it?\n\nThe question is no longer hypothetical. Advances in artificial intelligence and robotics have extended automation from factory floors to offices, affecting accountants, translators, paralegals and customer service agents. Economists disagree sharply about the scale of the disruption. Optimists point out that previous technological revolutions eliminated certain occupations while creating others; few today lament the disappearance of switchboard operators. Pessimists counter that the speed and breadth of current change may outpace society's capacity to adapt, leaving many workers redundant and their skills obsolete.\n\nYet the economic question, important as it is, may obscure a deeper one. Research on unemployment consistently shows that losing work damages wellbeing far beyond the loss of income. People who are unemployed for long periods frequently report diminished self-esteem, isolation and a loss of dignity. If a significant proportion of human labor became unnecessary, societies would need to find other sources of meaning.\n\nSome thinkers greet this prospect with optimism. In 1930, the economist John Maynard Keynes predicted that technological progress would eventually allow people to work fifteen hours a week, devoting the rest of their time to leisure, culture and relationships. Liberated from repetitive tasks, humans might pursue creative, caring and community work that markets currently undervalue.\n\nRealizing such a vision, however, would require profound changes in how income, status and recognition are distributed. Without them, automation could deepen inequality, concentrating its benefits among those who own the machines.\n\nThe challenge of automation, ultimately, is not merely technical or economic, but philosophical: it compels us to ask what we value in work, and in ourselves.",
+  "words": [
+    {
+      "word": "purpose",
+      "forms": [
+        "purposes"
+      ],
+      "meaningAr": "غاية؛ هدف؛ معنى",
+      "example": "Volunteering gave her life a new purpose."
+    },
+    {
+      "word": "redundant",
+      "forms": [
+        "redundancy"
+      ],
+      "meaningAr": "فائض عن الحاجة؛ مسرَّح من العمل",
+      "example": "Two hundred workers were made redundant."
+    },
+    {
+      "word": "obsolete",
+      "forms": [],
+      "meaningAr": "عفا عليه الزمن؛ متقادم",
+      "example": "Fax machines are almost obsolete."
+    },
+    {
+      "word": "dignity",
+      "forms": [],
+      "meaningAr": "الكرامة",
+      "example": "Every person deserves to be treated with dignity."
+    },
+    {
+      "word": "leisure",
+      "forms": [],
+      "meaningAr": "وقت الفراغ؛ الترفيه",
+      "example": "He spends his leisure time painting."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which workers are now affected by automation, according to the text?",
+      "options": [
+        "Only factory workers",
+        "Accountants, translators, paralegals and customer service agents",
+        "Only farmers"
+      ],
+      "answer": "Accountants, translators, paralegals and customer service agents"
+    },
+    {
+      "question": "What do optimists point out?",
+      "options": [
+        "No jobs will be lost",
+        "Previous revolutions eliminated some occupations but created others",
+        "Machines will never replace people"
+      ],
+      "answer": "Previous revolutions eliminated some occupations but created others"
+    },
+    {
+      "question": "What does research show about long-term unemployment?",
+      "options": [
+        "It mainly affects income",
+        "It damages self-esteem and dignity far beyond income",
+        "It improves wellbeing"
+      ],
+      "answer": "It damages self-esteem and dignity far beyond income"
+    },
+    {
+      "question": "What did Keynes predict in 1930?",
+      "options": [
+        "The end of all work",
+        "People would eventually work fifteen hours a week",
+        "Machines would cause a war"
+      ],
+      "answer": "People would eventually work fifteen hours a week"
+    }
+  ],
+  "prompts": [
+    "Do you think your job, or a job you would like, could become obsolete?",
+    "What gives your life purpose apart from work?",
+    "If machines did most of the work, how would you spend your leisure? How can society protect people's dignity if they are made redundant?"
+  ]
+}

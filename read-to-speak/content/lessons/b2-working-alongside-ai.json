@@ -1,0 +1,90 @@
+{
+  "id": "b2-working-alongside-ai",
+  "level": "B2",
+  "book": 2,
+  "order": 2,
+  "title": "Working Alongside AI",
+  "titleAr": "العمل جنبًا إلى جنب مع الذكاء الاصطناعي",
+  "text": "Imagine it is 2035. When you arrive at the office, an AI assistant will already have sorted your emails, and it will be drafting replies while you have your coffee. During the day, you will be working alongside software that analyzes data, writes reports and answers customer questions. This is not science fiction; many of these tools are already being used today.\n\nFor some workers, the change will be welcome. A lawyer in Abu Dhabi told me that AI tools now summarize hundreds of pages of documents in seconds, saving her hours every week. A radiologist in Riyadh uses an algorithm that highlights possible problems in X-rays, which he then examines himself.\n\nHowever, experts warn against trusting these systems blindly. AI tools can produce answers that sound confident but are simply wrong, and their accuracy depends heavily on the data they were trained on. If that data contains bias, the results will too. This is why human oversight is essential, especially in areas like medicine, law and hiring, where mistakes can seriously affect people's lives.\n\nWhat will workers be doing in ten years? According to many economists, routine tasks will increasingly be handled by machines, while humans will be focusing on work that requires creativity, empathy and judgment: making difficult decisions, dealing with unusual situations and building relationships.\n\nThis means that millions of people will need to reskill. Governments in the Gulf are already investing in training programs, and some companies give employees paid time to learn new digital skills.\n\n\"AI won't replace you,\" says one technology trainer in Dubai. \"But a person who knows how to use AI might.\" The most valuable skill in the coming decade, he believes, will be knowing when to trust the machine and when to trust yourself.",
+  "words": [
+    {
+      "word": "algorithm",
+      "forms": [
+        "algorithms"
+      ],
+      "meaningAr": "خوارزمية",
+      "example": "The app uses an algorithm to suggest videos."
+    },
+    {
+      "word": "accuracy",
+      "forms": [
+        "accurate"
+      ],
+      "meaningAr": "الدقة",
+      "example": "The accuracy of the weather forecast has improved."
+    },
+    {
+      "word": "oversight",
+      "forms": [],
+      "meaningAr": "الإشراف والرقابة",
+      "example": "The project needs more government oversight."
+    },
+    {
+      "word": "reskill",
+      "forms": [
+        "reskilling"
+      ],
+      "meaningAr": "يكتسب مهارات جديدة لعمل مختلف",
+      "example": "Many factory workers need to reskill."
+    },
+    {
+      "word": "judgment",
+      "forms": [],
+      "meaningAr": "حُسن التقدير؛ حكم",
+      "example": "Use your judgment to decide what is best."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How does the radiologist in Riyadh use AI?",
+      "options": [
+        "AI makes all the decisions",
+        "An algorithm highlights possible problems, which he then examines himself",
+        "He doesn't use it"
+      ],
+      "answer": "An algorithm highlights possible problems, which he then examines himself"
+    },
+    {
+      "question": "Why is human oversight essential, according to the text?",
+      "options": [
+        "Machines are too slow",
+        "AI can be confidently wrong, and its data may contain bias",
+        "AI is too expensive"
+      ],
+      "answer": "AI can be confidently wrong, and its data may contain bias"
+    },
+    {
+      "question": "What kind of work will humans be focusing on?",
+      "options": [
+        "Routine data entry",
+        "Work requiring creativity, empathy and judgment",
+        "Repairing machines"
+      ],
+      "answer": "Work requiring creativity, empathy and judgment"
+    },
+    {
+      "question": "What does the trainer in Dubai say?",
+      "options": [
+        "AI will replace everyone",
+        "A person who knows how to use AI might replace you",
+        "AI will disappear soon"
+      ],
+      "answer": "A person who knows how to use AI might replace you"
+    }
+  ],
+  "prompts": [
+    "Do you use any AI tools in your work or studies? How accurate are they?",
+    "In which jobs do you think human judgment and oversight will always be necessary?",
+    "Would you be willing to reskill for a new kind of job? Do you trust the algorithms that recommend things to you?"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "b1-plus-caring-for-our-parents",
+  "level": "B1+",
+  "book": 1,
+  "order": 5,
+  "title": "Caring for Our Parents",
+  "titleAr": "رعاية والدينا",
+  "text": "In many Arab families, caring for elderly parents is not a choice. It is a duty that children accept without question. \"My parents raised me, fed me and sacrificed everything for my education,\" says Khalid, a forty-five-year-old engineer from Kuwait. \"Now it's my turn. I have to look after them.\"\n\nKhalid's father is eighty-two and needs help with almost everything. His mother is younger but has diabetes. Khalid, his wife and their three children all live with his parents. \"Someone has to be at home with my father all the time,\" he explains. \"We don't need to hire a nurse, because my wife and I share the work. But I must admit, it's tiring.\"\n\nFor Khalid's generation, this is normal. But things are changing. Younger couples often live in separate flats, and many work long hours. Some families now hire full-time carers, and a small number of care homes have opened in the region, something that was almost unthinkable twenty years ago.\n\nKhalid's eldest daughter, Lulwa, is twenty. She loves her grandparents, but she isn't sure her generation will do the same. \"I will have to work, and I might live in a different city,\" she says. \"I'll always visit my parents, but I don't know if I can make the same sacrifice my father is making.\"\n\nKhalid understands. \"Every generation finds its own way,\" he says. \"You don't have to do it exactly like us. But you must never forget your parents. That is the real duty.\"",
+  "words": [
+    {
+      "word": "elderly",
+      "forms": [],
+      "meaningAr": "كبار السن؛ مُسِنّ",
+      "example": "The bus has special seats for elderly people."
+    },
+    {
+      "word": "raise",
+      "forms": [
+        "raises",
+        "raised",
+        "raising"
+      ],
+      "meaningAr": "يربّي (طفلًا)",
+      "example": "My grandmother raised eight children."
+    },
+    {
+      "word": "sacrifice",
+      "forms": [
+        "sacrifices",
+        "sacrificed"
+      ],
+      "meaningAr": "تضحية؛ يضحّي",
+      "example": "Her parents made many sacrifices for her."
+    },
+    {
+      "word": "duty",
+      "forms": [
+        "duties"
+      ],
+      "meaningAr": "واجب",
+      "example": "It is our duty to help our neighbors."
+    },
+    {
+      "word": "generation",
+      "forms": [
+        "generations"
+      ],
+      "meaningAr": "جيل",
+      "example": "Three generations live in this house."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why does Khalid feel he has to look after his parents?",
+      "options": [
+        "The law says so",
+        "His parents raised him and sacrificed for him",
+        "He has no brothers or sisters"
+      ],
+      "answer": "His parents raised him and sacrificed for him"
+    },
+    {
+      "question": "Why don't they need to hire a nurse?",
+      "options": [
+        "His father doesn't need help",
+        "Khalid and his wife share the work",
+        "The government sends a nurse"
+      ],
+      "answer": "Khalid and his wife share the work"
+    },
+    {
+      "question": "What change does the text describe in the region?",
+      "options": [
+        "Families are getting bigger",
+        "Some families hire carers, and some care homes have opened",
+        "Elderly people are moving abroad"
+      ],
+      "answer": "Some families hire carers, and some care homes have opened"
+    },
+    {
+      "question": "What is Lulwa unsure about?",
+      "options": [
+        "Whether she loves her grandparents",
+        "Whether her generation will care for parents the same way",
+        "Whether she will study engineering"
+      ],
+      "answer": "Whether her generation will care for parents the same way"
+    }
+  ],
+  "prompts": [
+    "Who takes care of elderly people in your family?",
+    "What sacrifices did your parents make when they raised you?",
+    "Do you think your generation sees family duty differently from your parents' generation? How?"
+  ]
+}

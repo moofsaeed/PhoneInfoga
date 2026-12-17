@@ -1,0 +1,90 @@
+{
+  "id": "a2-weather-and-seasons",
+  "level": "A2",
+  "book": 2,
+  "order": 3,
+  "title": "Weather and Seasons",
+  "titleAr": "الطقس والفصول",
+  "text": "My name is Bader. I live in Jeddah, and last year I studied English for three months in Manchester, England. The weather in the two cities is very different!\n\nIn Jeddah, summer is the longest season. It is hot and humid from May to October. In August, the temperature is often 40 degrees, and the air feels wet. Winter is shorter and much cooler, and it is the best season for picnics.\n\nManchester is colder and wetter. I arrived in January. The temperature was only 3 degrees, and it was cloudy almost every day. I didn't see the sun for two weeks! It rained more often than in Jeddah, too. In Jeddah, rain is a big event. In Manchester, it is normal.\n\nEvery morning, my host mother checked the weather forecast on TV. \"The forecast says it's going to be sunny later,\" she said one day. It wasn't. It rained all afternoon.\n\nManchester is less humid than Jeddah, and summer there is cooler and greener. But for me, winter in Jeddah is nicer than any season in England.",
+  "words": [
+    {
+      "word": "humid",
+      "forms": [],
+      "meaningAr": "رطب (فيه رطوبة عالية)",
+      "example": "Jeddah is very humid in summer."
+    },
+    {
+      "word": "temperature",
+      "forms": [
+        "temperatures"
+      ],
+      "meaningAr": "درجة الحرارة",
+      "example": "The temperature today is 35 degrees."
+    },
+    {
+      "word": "cloudy",
+      "forms": [],
+      "meaningAr": "غائم",
+      "example": "It was cloudy all day, but it didn't rain."
+    },
+    {
+      "word": "season",
+      "forms": [
+        "seasons"
+      ],
+      "meaningAr": "فصل من فصول السنة",
+      "example": "Spring is my favorite season."
+    },
+    {
+      "word": "forecast",
+      "forms": [
+        "forecasts"
+      ],
+      "meaningAr": "توقّعات الطقس",
+      "example": "The forecast says it will rain tomorrow."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How long did Bader study in Manchester?",
+      "options": [
+        "One month",
+        "Three months",
+        "One year"
+      ],
+      "answer": "Three months"
+    },
+    {
+      "question": "What was the temperature when he arrived in Manchester?",
+      "options": [
+        "Minus 3 degrees",
+        "3 degrees",
+        "13 degrees"
+      ],
+      "answer": "3 degrees"
+    },
+    {
+      "question": "What does Bader say about rain in Jeddah?",
+      "options": [
+        "It rains every week",
+        "It is a big event",
+        "It is normal"
+      ],
+      "answer": "It is a big event"
+    },
+    {
+      "question": "Which season does Bader like best?",
+      "options": [
+        "Summer in Manchester",
+        "Winter in Jeddah",
+        "Spring in Manchester"
+      ],
+      "answer": "Winter in Jeddah"
+    }
+  ],
+  "prompts": [
+    "What is the weather like in your city today? What is the temperature?",
+    "Which season do you like most? Is it humid or dry where you live?",
+    "Do you check the weather forecast? Which is better for you, a cloudy day or a sunny day?"
+  ]
+}

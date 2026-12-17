@@ -1,0 +1,96 @@
+{
+  "id": "b1-life-on-social-media",
+  "level": "B1",
+  "book": 2,
+  "order": 6,
+  "title": "Life on Social Media",
+  "titleAr": "الحياة على وسائل التواصل",
+  "text": "How much time do you spend on your phone every day? For many young people in the Gulf, the answer is more than five hours, and most of that time is on social media.\n\nTwenty-two-year-old Abdulaziz from Riyadh knows this well. Last year, his screen time app showed that he was spending seven hours a day on his phone. \"I used to scroll before I got out of bed and scroll again until I fell asleep,\" he says. \"I wasn't sleeping enough, and I was too tired to study.\"\n\nLike many people, he also worried too much about his followers. He posted photos every day and checked again and again how many likes they got. \"If a post didn't get enough likes, I felt bad all day,\" he says. \"I think I was addicted.\"\n\nHe was also careless with his privacy. His account was public, and he often shared his location. One day, a stranger sent him a message that described his car and his gym. \"That scared me,\" he says. He changed his privacy settings that same evening.\n\nNow Abdulaziz has some rules. He doesn't take his phone to bed, and he has turned off most alerts. He posts less, and only for friends. His screen time is down to two hours a day.\n\n\"Social media isn't bad,\" he says. \"But when you can't stop scrolling, it controls you, not the other way around.\"",
+  "words": [
+    {
+      "word": "post",
+      "forms": [
+        "posts",
+        "posted",
+        "posting"
+      ],
+      "meaningAr": "ينشر على الإنترنت؛ منشور",
+      "example": "She posted a photo of her new car."
+    },
+    {
+      "word": "follower",
+      "forms": [
+        "followers"
+      ],
+      "meaningAr": "متابِع",
+      "example": "He has ten thousand followers on Instagram."
+    },
+    {
+      "word": "scroll",
+      "forms": [
+        "scrolls",
+        "scrolled",
+        "scrolling"
+      ],
+      "meaningAr": "يتصفّح بتمرير الشاشة",
+      "example": "I scrolled through the news on my phone."
+    },
+    {
+      "word": "privacy",
+      "forms": [],
+      "meaningAr": "الخصوصية",
+      "example": "Check your privacy settings."
+    },
+    {
+      "word": "addicted",
+      "forms": [
+        "addiction"
+      ],
+      "meaningAr": "مدمن",
+      "example": "Many teenagers are addicted to their phones."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many hours a day did Abdulaziz spend on his phone last year?",
+      "options": [
+        "Two",
+        "Five",
+        "Seven"
+      ],
+      "answer": "Seven"
+    },
+    {
+      "question": "How did he feel when a post didn't get enough likes?",
+      "options": [
+        "He didn't care",
+        "He felt bad all day",
+        "He deleted it"
+      ],
+      "answer": "He felt bad all day"
+    },
+    {
+      "question": "Why did he change his privacy settings?",
+      "options": [
+        "His friend told him to",
+        "A stranger sent a message describing his car and gym",
+        "His account was hacked"
+      ],
+      "answer": "A stranger sent a message describing his car and gym"
+    },
+    {
+      "question": "What is one of his new rules?",
+      "options": [
+        "He doesn't use social media at all",
+        "He doesn't take his phone to bed",
+        "He only posts on Fridays"
+      ],
+      "answer": "He doesn't take his phone to bed"
+    }
+  ],
+  "prompts": [
+    "How much time do you spend scrolling on social media every day?",
+    "What kind of things do you post? Do you care about the number of followers?",
+    "How do you protect your privacy online? Do you think people can become addicted to their phones?"
+  ]
+}

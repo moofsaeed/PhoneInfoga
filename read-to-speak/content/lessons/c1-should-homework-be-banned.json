@@ -1,0 +1,96 @@
+{
+  "id": "c1-should-homework-be-banned",
+  "level": "C1",
+  "book": 1,
+  "order": 1,
+  "title": "Should Homework Be Banned?",
+  "titleAr": "هل يجب منع الواجبات المنزلية؟",
+  "text": "Few school traditions provoke as much heated debate as homework. Parents complain about tearful evenings at the kitchen table; teachers insist it reinforces learning. Some schools have abolished it in primary years altogether. So who is right?\n\nThose who advocate banning homework for young children point to the research. A widely cited review by the American psychologist Harris Cooper found little evidence that homework improves academic achievement in primary school, although the link becomes stronger in secondary education. Moreover, critics contend that homework widens inequality: children whose parents are educated and available receive help, while others struggle alone. Add to this the hours lost from play, sleep and family time, and the case against homework seems compelling.\n\nNevertheless, the counterargument deserves serious attention. Homework, its defenders argue, is not merely about test scores. It develops independence, time management and the ability to work without supervision, skills that university and employment will later demand. Furthermore, regular practice remains essential in subjects such as mathematics and languages, where classroom time alone is rarely sufficient.\n\nWhat emerges, then, is not a simple choice between keeping or banning homework, but a question of design. The evidence suggests that short, purposeful tasks, such as reading for pleasure or brief practice, are far more valuable than hours of repetitive worksheets. In other words, the problem may lie not in homework itself, but in the kind of homework children are given.\n\nUltimately, a sensible policy would match the amount of homework to the child's age, ensure that it can be completed without parental help, and treat rest as part of learning rather than its enemy.",
+  "words": [
+    {
+      "word": "debate",
+      "forms": [
+        "debates",
+        "debated"
+      ],
+      "meaningAr": "جدل؛ نقاش؛ يناقش",
+      "example": "There is a lively debate about the new law."
+    },
+    {
+      "word": "advocate",
+      "forms": [
+        "advocates",
+        "advocated",
+        "advocating"
+      ],
+      "meaningAr": "يدعو إلى؛ يؤيّد؛ مُناصر",
+      "example": "She advocates free education for all."
+    },
+    {
+      "word": "counterargument",
+      "forms": [
+        "counterarguments"
+      ],
+      "meaningAr": "حجة مضادة",
+      "example": "A good essay considers the counterarguments."
+    },
+    {
+      "word": "evidence",
+      "forms": [],
+      "meaningAr": "دليل؛ أدلة",
+      "example": "There is no evidence that he was there."
+    },
+    {
+      "word": "contend",
+      "forms": [
+        "contends",
+        "contended"
+      ],
+      "meaningAr": "يؤكّد؛ يحتجّ بأن",
+      "example": "Critics contend that the plan is too expensive."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Harris Cooper's review find?",
+      "options": [
+        "Homework always improves results",
+        "Little evidence that homework improves achievement in primary school",
+        "Homework is harmful at all ages"
+      ],
+      "answer": "Little evidence that homework improves achievement in primary school"
+    },
+    {
+      "question": "Why do critics say homework widens inequality?",
+      "options": [
+        "Rich schools give more homework",
+        "Some children get help from educated parents while others struggle alone",
+        "Poor children do more homework"
+      ],
+      "answer": "Some children get help from educated parents while others struggle alone"
+    },
+    {
+      "question": "What is the main counterargument for homework?",
+      "options": [
+        "It improves sleep",
+        "It develops independence and time management",
+        "It replaces classroom teaching"
+      ],
+      "answer": "It develops independence and time management"
+    },
+    {
+      "question": "What does the writer conclude?",
+      "options": [
+        "Homework should be banned completely",
+        "The kind and amount of homework matter more than whether it exists",
+        "Homework should be doubled"
+      ],
+      "answer": "The kind and amount of homework matter more than whether it exists"
+    }
+  ],
+  "prompts": [
+    "Did you have a lot of homework as a child? Was it useful?",
+    "Would you advocate banning homework in primary schools? What evidence would convince you?",
+    "What is the strongest counterargument to your opinion? How would you contend with it in a debate?"
+  ]
+}

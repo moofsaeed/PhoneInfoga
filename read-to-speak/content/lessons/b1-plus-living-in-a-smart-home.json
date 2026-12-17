@@ -1,0 +1,100 @@
+{
+  "id": "b1-plus-living-in-a-smart-home",
+  "level": "B1+",
+  "book": 2,
+  "order": 2,
+  "title": "Living in a Smart Home",
+  "titleAr": "العيش في منزل ذكي",
+  "text": "Imagine coming home on a hot summer afternoon. Before you even reach the door, the air conditioning has already been turned on, the lights have been switched on and the door unlocks when it recognizes your face. This is already a reality for many families in the Gulf, and experts say that within ten years, most new homes will be built as smart homes.\n\nA smart home uses connected devices to automate everyday tasks. Lights, curtains, air conditioners and even coffee machines can be controlled from a phone, or by voice. Sensors detect when a room is empty and turn off the lights automatically. Others detect water leaks or smoke and send an alert to your phone immediately.\n\nSecurity is one of the main reasons people choose smart homes. Cameras let you see who is at the door from anywhere in the world, and you will be notified if a window is opened while you are away.\n\nEnergy saving is another benefit. In a region where air conditioning uses most of a home's electricity, automating the temperature can reduce bills by up to twenty percent.\n\nBut there are concerns. If the internet goes down, some devices stop working. And because every device is connected, hackers could take control of cameras or locks if the system isn't protected properly.\n\nExperts advise using strong passwords and updating devices regularly. \"In the future, more of our homes will be controlled by software,\" says one engineer in Dubai. \"That's convenient, but we need to make sure we stay in control, not the machines.\"",
+  "words": [
+    {
+      "word": "device",
+      "forms": [
+        "devices"
+      ],
+      "meaningAr": "جهاز",
+      "example": "Turn off all electronic devices during the flight."
+    },
+    {
+      "word": "automate",
+      "forms": [
+        "automates",
+        "automated",
+        "automating",
+        "automatic",
+        "automatically"
+      ],
+      "meaningAr": "يجعل الشيء يعمل آليًّا",
+      "example": "The factory has automated most of its work."
+    },
+    {
+      "word": "sensor",
+      "forms": [
+        "sensors"
+      ],
+      "meaningAr": "حسّاس؛ مستشعر",
+      "example": "The light has a motion sensor."
+    },
+    {
+      "word": "security",
+      "forms": [
+        "secure"
+      ],
+      "meaningAr": "الأمن؛ الحماية",
+      "example": "The building has 24-hour security."
+    },
+    {
+      "word": "control",
+      "forms": [
+        "controls",
+        "controlled",
+        "controlling"
+      ],
+      "meaningAr": "يتحكّم؛ تحكّم",
+      "example": "You can control the TV with your voice."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What do experts say about new homes within ten years?",
+      "options": [
+        "They will be smaller",
+        "Most will be built as smart homes",
+        "They will not need air conditioning"
+      ],
+      "answer": "Most will be built as smart homes"
+    },
+    {
+      "question": "What do sensors do in a smart home?",
+      "options": [
+        "They clean the rooms",
+        "They detect empty rooms, leaks or smoke",
+        "They cook food"
+      ],
+      "answer": "They detect empty rooms, leaks or smoke"
+    },
+    {
+      "question": "How much can automating the temperature reduce bills?",
+      "options": [
+        "By five percent",
+        "By up to twenty percent",
+        "By half"
+      ],
+      "answer": "By up to twenty percent"
+    },
+    {
+      "question": "What is one concern about smart homes?",
+      "options": [
+        "They are too noisy",
+        "Hackers could take control of cameras or locks",
+        "They are hard to clean"
+      ],
+      "answer": "Hackers could take control of cameras or locks"
+    }
+  ],
+  "prompts": [
+    "Do you have any smart devices at home? What do you use them for?",
+    "Which household task would you most like to automate?",
+    "Would you feel comfortable with cameras and smart locks? How important is security to you when you choose a home?"
+  ]
+}

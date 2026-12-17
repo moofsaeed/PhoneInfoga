@@ -1,0 +1,92 @@
+{
+  "id": "b2-plus-the-four-day-week",
+  "level": "B2+",
+  "book": 1,
+  "order": 6,
+  "title": "The Four-Day Week",
+  "titleAr": "أسبوع العمل من أربعة أيام",
+  "text": "What would happen if you worked four days a week instead of five, for the same salary? For most of the twentieth century, the question would have seemed absurd. Today, however, it is being tested by companies and governments around the world, including in the Arab region.\n\nIn 2022, the UAE moved its official weekend from Friday and Saturday to Saturday and Sunday, and Sharjah went further, introducing a four-day week for government employees. Meanwhile, in the UK, dozens of companies took part in a six-month pilot in which staff worked eighty percent of their hours for one hundred percent of their pay, on condition that they maintained their output.\n\nThe early results appear promising. According to the organizers of the UK trial, most participating companies decided to continue with the four-day week afterwards. Employees reported lower stress and better sleep, and several firms saw improvements in staff retention, since fewer people were leaving for other jobs. In Sharjah, officials reported higher productivity and job satisfaction, as well as fewer sick days.\n\nNot everyone is convinced, though. Skeptical economists point out that the companies in these trials chose to participate, so they may have been especially suited to the idea. It could be that the benefits would be smaller across the whole economy. In hospitals, schools and shops, which need staff every day, reducing hours might simply mean hiring more people, which could be expensive.\n\nThere is also a risk that the same workload is squeezed into fewer days. If employees end up working ten-hour days to finish everything, the benefits for wellbeing might disappear, and some workers may well feel more pressure, not less.\n\nIt is probably too early to know whether the four-day week will spread widely. Much will depend on whether companies are willing to rethink how work is done, not just when. As one manager in Sharjah put it, \"If we only remove a day and change nothing else, it won't work. But if it forces us to cut useless meetings, it might be the best thing that ever happened to us.\"",
+  "words": [
+    {
+      "word": "pilot",
+      "forms": [
+        "pilots"
+      ],
+      "meaningAr": "تجربة أولية؛ مشروع تجريبي",
+      "example": "The school ran a pilot of the new program."
+    },
+    {
+      "word": "output",
+      "forms": [],
+      "meaningAr": "الإنتاج؛ المُخرَجات",
+      "example": "The factory doubled its output this year."
+    },
+    {
+      "word": "retention",
+      "forms": [
+        "retain"
+      ],
+      "meaningAr": "الاحتفاظ (بالموظفين مثلًا)",
+      "example": "Good training improves staff retention."
+    },
+    {
+      "word": "workload",
+      "forms": [
+        "workloads"
+      ],
+      "meaningAr": "عبء العمل",
+      "example": "My workload has increased this month."
+    },
+    {
+      "word": "skeptical",
+      "forms": [
+        "skepticism"
+      ],
+      "meaningAr": "متشكّك",
+      "example": "I'm skeptical about his promises."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Sharjah introduce in 2022?",
+      "options": [
+        "A six-day week",
+        "A four-day week for government employees",
+        "Longer working hours"
+      ],
+      "answer": "A four-day week for government employees"
+    },
+    {
+      "question": "What was the condition of the UK pilot?",
+      "options": [
+        "Workers had to accept lower pay",
+        "Workers had to maintain their output",
+        "Only managers could take part"
+      ],
+      "answer": "Workers had to maintain their output"
+    },
+    {
+      "question": "Why are some economists skeptical?",
+      "options": [
+        "The trials were too long",
+        "Companies in the trials chose to participate and may be especially suited",
+        "Productivity fell everywhere"
+      ],
+      "answer": "Companies in the trials chose to participate and may be especially suited"
+    },
+    {
+      "question": "What risk does the text mention?",
+      "options": [
+        "People will be bored",
+        "The same workload may be squeezed into fewer days",
+        "Companies will close"
+      ],
+      "answer": "The same workload may be squeezed into fewer days"
+    }
+  ],
+  "prompts": [
+    "Would you prefer a four-day week with longer days, or a five-day week? Why?",
+    "Are you skeptical about the four-day week? What jobs would find it hardest?",
+    "What would happen to your workload and output if you had one day less? Should your country run a pilot?"
+  ]
+}

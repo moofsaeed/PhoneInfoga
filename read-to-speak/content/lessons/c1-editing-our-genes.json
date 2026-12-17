@@ -1,0 +1,94 @@
+{
+  "id": "c1-editing-our-genes",
+  "level": "C1",
+  "book": 1,
+  "order": 5,
+  "title": "Editing Our Genes",
+  "titleAr": "تعديل جيناتنا",
+  "text": "In 2018, a Chinese scientist announced that he had edited the genes of twin baby girls before birth, aiming to make them resistant to HIV. The global scientific community reacted with alarm, and he was later imprisoned. The episode exposed a question that science had been approaching for decades: just because we can alter human genes, does it follow that we should?\n\nThe technology at the center of this debate, CRISPR, allows scientists to edit DNA with unprecedented precision. Its potential therapeutic applications are, arguably, revolutionary. Researchers are developing treatments for inherited blood disorders such as sickle cell disease, which is relatively common in parts of the Gulf, and early clinical results appear highly promising. Few would object to using gene editing to cure a disease in a consenting adult.\n\nThe ethical controversy concerns changes to embryos. Such edits are heritable: they would be passed on to future generations, who cannot consent. Unintended effects, it seems, cannot yet be ruled out, and errors could persist for generations.\n\nMany ethicists also warn of a slippery slope. If editing embryos to prevent disease becomes acceptable, they argue, it may be difficult to draw the line at enhancement, such as selecting for height, intelligence or athletic ability. This could, in principle, create a society in which genetic advantages are available only to the wealthy, deepening existing inequalities.\n\nOthers suggest that these fears may be somewhat exaggerated. The genetics of complex traits like intelligence appear to involve thousands of genes, making \"designer babies\" scientifically unrealistic for the foreseeable future.\n\nOn balance, most scientific bodies currently support research into somatic therapies, while calling for caution, or a moratorium, on heritable editing. The challenge will be to ensure that regulation keeps pace with a technology evolving faster than our ethical consensus.",
+  "words": [
+    {
+      "word": "genetic",
+      "forms": [
+        "gene",
+        "genes",
+        "genetics"
+      ],
+      "meaningAr": "وراثي؛ جيني",
+      "example": "The disease has a genetic cause."
+    },
+    {
+      "word": "embryo",
+      "forms": [
+        "embryos"
+      ],
+      "meaningAr": "جنين (في مراحله الأولى)",
+      "example": "The embryo develops for nine months."
+    },
+    {
+      "word": "therapeutic",
+      "forms": [
+        "therapy"
+      ],
+      "meaningAr": "علاجي",
+      "example": "The drug has therapeutic benefits."
+    },
+    {
+      "word": "slippery slope",
+      "forms": [],
+      "meaningAr": "منحدر زلق (خطوة صغيرة تقود إلى نتائج خطيرة)",
+      "example": "Some say this law is a slippery slope."
+    },
+    {
+      "word": "enhancement",
+      "forms": [
+        "enhance"
+      ],
+      "meaningAr": "تحسين؛ تعزيز (للقدرات)",
+      "example": "Some athletes use drugs for performance enhancement."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What happened to the Chinese scientist who edited twin babies' genes?",
+      "options": [
+        "He won a prize",
+        "He was later imprisoned",
+        "He opened a clinic"
+      ],
+      "answer": "He was later imprisoned"
+    },
+    {
+      "question": "What therapeutic application is mentioned as promising?",
+      "options": [
+        "Making people taller",
+        "Treating inherited blood disorders such as sickle cell disease",
+        "Increasing intelligence"
+      ],
+      "answer": "Treating inherited blood disorders such as sickle cell disease"
+    },
+    {
+      "question": "Why is editing embryos especially controversial?",
+      "options": [
+        "It is too expensive",
+        "Changes are heritable and future generations cannot consent",
+        "It doesn't work"
+      ],
+      "answer": "Changes are heritable and future generations cannot consent"
+    },
+    {
+      "question": "What does the \"slippery slope\" argument warn about?",
+      "options": [
+        "Scientists losing jobs",
+        "Moving from preventing disease to enhancement for the wealthy",
+        "Too much regulation"
+      ],
+      "answer": "Moving from preventing disease to enhancement for the wealthy"
+    }
+  ],
+  "prompts": [
+    "Should gene editing be allowed to cure serious diseases? Where would you draw the line?",
+    "Do you think the slippery slope argument about enhancement is convincing?",
+    "Would you agree to genetic changes to an embryo if it prevented a serious illness? Should therapeutic research be funded by governments?"
+  ]
+}

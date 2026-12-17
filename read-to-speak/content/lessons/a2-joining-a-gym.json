@@ -1,0 +1,95 @@
+{
+  "id": "a2-joining-a-gym",
+  "level": "A2",
+  "book": 2,
+  "order": 5,
+  "title": "Joining a Gym",
+  "titleAr": "الاشتراك في نادٍ رياضي",
+  "text": "Last year, Abdullah was not very fit. He worked in an office all day and drove everywhere. When he played football with his son, he felt tired after five minutes.\n\nSo in January he joined a gym near his house. It was the biggest gym in the area, with a pool and a running track. On his first day, he met a coach called Sami. \"What do you want to do?\" Sami asked.\n\n\"I want to be fit,\" said Abdullah. \"And I want to run a race.\"\n\nSami made a plan for him: three days a week of running and exercise. The first weeks were the hardest. Abdullah's legs hurt, and he wanted to stop. But Sami said, \"The most important thing is not to give up.\"\n\nAfter a few months, Abdullah joined the gym's running team. There were twelve people in the team, and he was the oldest. Every Saturday, they ran together in the park.\n\nIn November, he ran his first race: five kilometers. He wasn't the fastest runner, but he finished. His son was at the finish line. \"Dad, that was the best day ever!\" he said.",
+  "words": [
+    {
+      "word": "gym",
+      "forms": [
+        "gyms"
+      ],
+      "meaningAr": "نادٍ رياضي؛ صالة رياضية",
+      "example": "I go to the gym three times a week."
+    },
+    {
+      "word": "team",
+      "forms": [
+        "teams"
+      ],
+      "meaningAr": "فريق",
+      "example": "Our team won the match."
+    },
+    {
+      "word": "race",
+      "forms": [
+        "races"
+      ],
+      "meaningAr": "سباق",
+      "example": "She ran a ten-kilometer race."
+    },
+    {
+      "word": "coach",
+      "forms": [
+        "coaches"
+      ],
+      "meaningAr": "مدرِّب",
+      "example": "The coach told us to run faster."
+    },
+    {
+      "word": "fit",
+      "forms": [
+        "fitter",
+        "fittest"
+      ],
+      "meaningAr": "لائق بدنيًا",
+      "example": "Swimming keeps me fit."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Abdullah feel tired when he played football?",
+      "options": [
+        "He was sick",
+        "He was not fit",
+        "He played for hours"
+      ],
+      "answer": "He was not fit"
+    },
+    {
+      "question": "What was special about the gym?",
+      "options": [
+        "It was the cheapest",
+        "It was the biggest in the area",
+        "It was the newest"
+      ],
+      "answer": "It was the biggest in the area"
+    },
+    {
+      "question": "What did the coach say was the most important thing?",
+      "options": [
+        "Running fast",
+        "Not giving up",
+        "Eating well"
+      ],
+      "answer": "Not giving up"
+    },
+    {
+      "question": "How long was Abdullah's first race?",
+      "options": [
+        "Two kilometers",
+        "Five kilometers",
+        "Ten kilometers"
+      ],
+      "answer": "Five kilometers"
+    }
+  ],
+  "prompts": [
+    "Are you fit? What do you do to stay fit?",
+    "Do you go to a gym or play in a team? Tell me about it.",
+    "Did you ever run a race or have a coach? What was the hardest part?"
+  ]
+}

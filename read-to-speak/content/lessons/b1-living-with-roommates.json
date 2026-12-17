@@ -1,0 +1,98 @@
+{
+  "id": "b1-living-with-roommates",
+  "level": "B1",
+  "book": 1,
+  "order": 4,
+  "title": "Living with Roommates",
+  "titleAr": "السكن مع زملاء",
+  "text": "Three young engineers, Tamer from Egypt, Rami from Lebanon and Sanjay from India, share a flat in Abu Dhabi. When they moved in, it was a disaster. Dirty dishes stayed in the sink for days, nobody took out the rubbish, and they argued about the electricity bill every month.\n\nSo one evening, they had a meeting and wrote some house rules.\n\nFirst, they made a list of chores and split them fairly. Each week, one person is responsible for the kitchen, one for the bathroom and one for the living room and the rubbish. They change every Sunday, so nobody has to clean the bathroom two weeks in a row.\n\nSecond, they split all the bills equally: rent, electricity, internet and water. Rami is responsible for paying them, and the others send him their part on the first of the month.\n\nThird, everyone has to keep the shared rooms tidy. You don't have to keep your own bedroom tidy, because that's your business, but you have to wash your dishes on the same day.\n\nFinally, they agreed to respect each other's lives. Sanjay works nights, so the others have to be quiet in the morning. Tamer prays at dawn, so nobody plays loud music late at night.\n\n\"We don't have to be best friends,\" says Rami, \"but we have to respect each other.\" Six months later, they are best friends anyway.",
+  "words": [
+    {
+      "word": "chore",
+      "forms": [
+        "chores"
+      ],
+      "meaningAr": "عمل منزلي روتيني (كالتنظيف والغسيل)",
+      "example": "I do my chores on Saturday morning."
+    },
+    {
+      "word": "responsible",
+      "forms": [
+        "responsibility"
+      ],
+      "meaningAr": "مسؤول",
+      "example": "Who is responsible for the kitchen this week?"
+    },
+    {
+      "word": "split",
+      "forms": [
+        "splits",
+        "splitting"
+      ],
+      "meaningAr": "يقسم؛ يتقاسم",
+      "example": "Let's split the bill."
+    },
+    {
+      "word": "tidy",
+      "forms": [
+        "tidier",
+        "tidiest"
+      ],
+      "meaningAr": "مرتّب؛ نظيف ومنظّم",
+      "example": "Please keep your room tidy."
+    },
+    {
+      "word": "respect",
+      "forms": [
+        "respects",
+        "respected",
+        "respecting"
+      ],
+      "meaningAr": "يحترم؛ احترام",
+      "example": "We respect each other's opinions."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What was the problem when they moved in?",
+      "options": [
+        "The flat was too small",
+        "Nobody cleaned, and they argued about bills",
+        "They didn't speak the same language"
+      ],
+      "answer": "Nobody cleaned, and they argued about bills"
+    },
+    {
+      "question": "How often do they change chores?",
+      "options": [
+        "Every day",
+        "Every Sunday",
+        "Every month"
+      ],
+      "answer": "Every Sunday"
+    },
+    {
+      "question": "What is Rami responsible for?",
+      "options": [
+        "Cleaning the bathroom",
+        "Paying the bills",
+        "Cooking dinner"
+      ],
+      "answer": "Paying the bills"
+    },
+    {
+      "question": "Why do the others have to be quiet in the morning?",
+      "options": [
+        "Tamer prays at dawn",
+        "Sanjay works nights",
+        "Rami studies early"
+      ],
+      "answer": "Sanjay works nights"
+    }
+  ],
+  "prompts": [
+    "Which household chores do you do, and which do you hate?",
+    "Have you ever lived with roommates or a big family? How did you split the work and the bills?",
+    "Are you a tidy person? What does it mean to respect the people you live with?"
+  ]
+}

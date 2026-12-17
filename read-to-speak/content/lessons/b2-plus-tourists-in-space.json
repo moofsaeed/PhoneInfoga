@@ -1,0 +1,92 @@
+{
+  "id": "b2-plus-tourists-in-space",
+  "level": "B2+",
+  "book": 2,
+  "order": 7,
+  "title": "Tourists in Space",
+  "titleAr": "سيّاح في الفضاء",
+  "text": "In 2001, an American businessman named Dennis Tito paid around twenty million dollars to spend a week aboard the International Space Station, becoming the world's first space tourist. At the time, it seemed a one-off adventure for the super-rich. Two decades later, private companies are competing to make space travel a regular business.\n\nSeveral firms now offer trips beyond the atmosphere. Some provide brief suborbital flights, lasting around ten minutes, in which passengers experience a few minutes of weightlessness and see the curve of the Earth. Others have sent private crews into orbit for several days. Tickets currently cost hundreds of thousands, or even millions, of dollars.\n\nThe Arab world has its own connection to space. Saudi prince Sultan bin Salman became the first Arab astronaut in 1985, and more recently, astronauts from the UAE and Saudi Arabia have spent time aboard the International Space Station. The UAE's Hope probe reached Mars orbit in 2021, a remarkable achievement for a young space program.\n\nSupporters of space tourism argue that, if prices fall, it could inspire a generation, much as early aviation did. They point out that commercial aviation was also once a luxury for the wealthy. If companies like these had not taken risks, they say, many of today's technologies would never have been developed. Every new venture funds research that may eventually benefit science and industry.\n\nCritics, however, view space tourism as frivolous at best. Each launch burns large amounts of fuel, and some scientists worry about the effect of rocket emissions on the upper atmosphere. If even a fraction of the money spent on these flights were invested in climate solutions or poverty reduction, they argue, the benefits would be far greater. There are also safety concerns: space travel remains extremely dangerous.\n\nWould you go if you could afford it? Many people say yes without hesitation. Others feel that, as long as serious problems remain on Earth, sending wealthy tourists into space sends the wrong message. Whether today's space tourists will be remembered as pioneers or as symbols of inequality may depend on what happens next.",
+  "words": [
+    {
+      "word": "orbit",
+      "forms": [
+        "orbits"
+      ],
+      "meaningAr": "مدار",
+      "example": "The satellite is now in orbit around the Earth."
+    },
+    {
+      "word": "astronaut",
+      "forms": [
+        "astronauts"
+      ],
+      "meaningAr": "رائد فضاء",
+      "example": "She dreamed of becoming an astronaut."
+    },
+    {
+      "word": "frivolous",
+      "forms": [],
+      "meaningAr": "تافه؛ غير جاد",
+      "example": "It seems frivolous to spend so much on a party."
+    },
+    {
+      "word": "pioneer",
+      "forms": [
+        "pioneers"
+      ],
+      "meaningAr": "رائد؛ سبّاق",
+      "example": "He was a pioneer of modern architecture."
+    },
+    {
+      "word": "venture",
+      "forms": [
+        "ventures"
+      ],
+      "meaningAr": "مشروع (فيه مخاطرة)",
+      "example": "Their new business venture was a success."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Who was the world's first space tourist?",
+      "options": [
+        "Sultan bin Salman",
+        "Dennis Tito",
+        "A UAE astronaut"
+      ],
+      "answer": "Dennis Tito"
+    },
+    {
+      "question": "What happens on a suborbital flight?",
+      "options": [
+        "Passengers spend a week in space",
+        "Passengers experience a few minutes of weightlessness",
+        "Passengers land on the Moon"
+      ],
+      "answer": "Passengers experience a few minutes of weightlessness"
+    },
+    {
+      "question": "What did the UAE's Hope probe achieve?",
+      "options": [
+        "It landed on the Moon",
+        "It reached Mars orbit in 2021",
+        "It carried tourists to space"
+      ],
+      "answer": "It reached Mars orbit in 2021"
+    },
+    {
+      "question": "What do critics argue?",
+      "options": [
+        "Space tourism is too slow",
+        "The money would do more good spent on climate solutions or poverty",
+        "Space tourism should be free"
+      ],
+      "answer": "The money would do more good spent on climate solutions or poverty"
+    }
+  ],
+  "prompts": [
+    "If you could afford it, would you travel into orbit? Why or why not?",
+    "Do you think space tourism is frivolous, or could it lead to important discoveries?",
+    "Who are the pioneers you admire most? Would you invest in a risky venture like space travel? Did you ever want to be an astronaut?"
+  ]
+}

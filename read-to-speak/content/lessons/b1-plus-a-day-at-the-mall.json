@@ -1,0 +1,92 @@
+{
+  "id": "b1-plus-a-day-at-the-mall",
+  "level": "B1+",
+  "book": 1,
+  "order": 6,
+  "title": "A Day at the Mall",
+  "titleAr": "يوم في المول",
+  "text": "In the Gulf, the mall is much more than a place where people buy things. It's a place where families spend their weekends, where teenagers meet their friends and where people walk in summer when it's too hot outside. Some malls have ice rinks, aquariums and even indoor ski slopes.\n\nLast Friday, Noura and her sister Reem spent the whole day at a big mall in Riyadh. They didn't plan to buy anything. They just wanted to browse. They started on the ground floor, where the luxury shops are. They looked at handbags that cost more than a month's salary and watches that only celebrities could afford. \"It's fun to look,\" said Reem, \"but I'd never pay that much for a brand name.\"\n\nOn the second floor, there was a big outlet that sells famous brands at lower prices. The clothes in the outlet were last season's styles, but the discounts were huge: up to seventy percent.\n\nThis was where things went wrong. Noura saw a pair of sports shoes that were half price. She didn't need them, since she already had three pairs at home, but she bought them on impulse. Then Reem bought a jacket that she didn't really like, just because it was cheap.\n\nOn the way home, they laughed about it. \"We came to browse and spent eight hundred riyals,\" said Noura. \"Malls are designed for impulse buying,\" said Reem. \"That's why there's always music, nice smells and sales signs everywhere. Next time, we'll leave our cards at home.\"",
+  "words": [
+    {
+      "word": "brand",
+      "forms": [
+        "brands"
+      ],
+      "meaningAr": "علامة تجارية؛ ماركة",
+      "example": "What brand of phone do you have?"
+    },
+    {
+      "word": "outlet",
+      "forms": [
+        "outlets"
+      ],
+      "meaningAr": "منفذ بيع بأسعار مخفّضة",
+      "example": "We bought cheap jeans at the outlet."
+    },
+    {
+      "word": "impulse",
+      "forms": [],
+      "meaningAr": "اندفاع؛ دافع مفاجئ (on impulse: دون تفكير مسبق)",
+      "example": "I bought this watch on impulse."
+    },
+    {
+      "word": "browse",
+      "forms": [
+        "browses",
+        "browsed",
+        "browsing"
+      ],
+      "meaningAr": "يتجوّل ويتفرّج في المحلات أو المواقع",
+      "example": "I like to browse in bookshops."
+    },
+    {
+      "word": "luxury",
+      "forms": [],
+      "meaningAr": "فخامة؛ سلعة فاخرة",
+      "example": "They stayed in a luxury hotel."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why do people walk in malls in the Gulf in summer?",
+      "options": [
+        "Malls are cheaper",
+        "It's too hot outside",
+        "They have to go to work"
+      ],
+      "answer": "It's too hot outside"
+    },
+    {
+      "question": "What did the sisters plan to do at the mall?",
+      "options": [
+        "Buy new clothes",
+        "Just browse",
+        "Meet friends"
+      ],
+      "answer": "Just browse"
+    },
+    {
+      "question": "What was special about the outlet?",
+      "options": [
+        "It sold only luxury goods",
+        "It sold famous brands at lower prices",
+        "It was new"
+      ],
+      "answer": "It sold famous brands at lower prices"
+    },
+    {
+      "question": "Why did Noura buy the sports shoes?",
+      "options": [
+        "She needed new shoes",
+        "She bought them on impulse because they were half price",
+        "Her sister asked her to"
+      ],
+      "answer": "She bought them on impulse because they were half price"
+    }
+  ],
+  "prompts": [
+    "How often do you go to the mall? Do you like to browse or go straight to what you need?",
+    "Do you care about brands? Would you ever buy luxury goods?",
+    "Have you ever bought something on impulse? Did you regret it?"
+  ]
+}

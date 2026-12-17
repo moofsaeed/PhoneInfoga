@@ -1,0 +1,97 @@
+{
+  "id": "c1-is-social-media-dividing-us",
+  "level": "C1",
+  "book": 1,
+  "order": 3,
+  "title": "Is Social Media Dividing Us?",
+  "titleAr": "هل تفرّقنا وسائل التواصل؟",
+  "text": "Rarely has a technology promised so much connection and been blamed for so much division. Social media was meant to bring the world together; instead, many observers argue, it has helped to polarize societies, pushing people into hostile camps that no longer share basic facts.\n\nThe most popular explanation centers on the echo chamber. Algorithms, designed to maximize engagement, show users content similar to what they have already liked. Over time, the argument goes, people encounter fewer opposing views, and their existing beliefs harden. Outrage, moreover, spreads faster than nuance: posts expressing anger tend to receive more shares, rewarding the most extreme voices.\n\nNot only does this distort public discourse, critics argue, but it also erodes trust in institutions such as the media, science and government. When every claim can be dismissed as propaganda from \"the other side,\" democratic debate becomes almost impossible.\n\nYet the evidence is more complicated than the popular narrative suggests. Several large studies have found that most users are exposed to a wider range of views online than offline, where friends and neighbors tend to think alike. Some researchers argue that polarization began rising before social media became widespread, and that cable television and political changes are equally to blame.\n\nHow, then, should societies respond? Some propose stricter regulation of platforms; others warn that this risks censorship, allowing governments or companies to decide which opinions are acceptable. A middle path might involve greater transparency about how algorithms work, and stronger digital literacy education.\n\nSeldom are complex social problems caused by a single factor. Social media may not have created our divisions, but it has certainly given them a louder voice.",
+  "words": [
+    {
+      "word": "polarize",
+      "forms": [
+        "polarizes",
+        "polarized",
+        "polarizing",
+        "polarization"
+      ],
+      "meaningAr": "يستقطب؛ يقسّم إلى معسكرين متضادين",
+      "example": "The issue has polarized the country."
+    },
+    {
+      "word": "echo chamber",
+      "forms": [
+        "echo chambers"
+      ],
+      "meaningAr": "غرفة الصدى (بيئة لا تسمع فيها إلا آراء تشبه رأيك)",
+      "example": "Online groups can become echo chambers."
+    },
+    {
+      "word": "discourse",
+      "forms": [],
+      "meaningAr": "الخطاب؛ النقاش العام",
+      "example": "The quality of political discourse has declined."
+    },
+    {
+      "word": "erode",
+      "forms": [
+        "erodes",
+        "eroded",
+        "eroding"
+      ],
+      "meaningAr": "يُضعف تدريجيًّا؛ يتآكل",
+      "example": "Scandals have eroded public trust."
+    },
+    {
+      "word": "censorship",
+      "forms": [
+        "censor"
+      ],
+      "meaningAr": "الرقابة على الإعلام والتعبير",
+      "example": "The film was banned due to censorship."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How do algorithms create echo chambers, according to the popular explanation?",
+      "options": [
+        "By deleting posts",
+        "By showing users content similar to what they already like",
+        "By blocking foreign websites"
+      ],
+      "answer": "By showing users content similar to what they already like"
+    },
+    {
+      "question": "What tends to spread faster online?",
+      "options": [
+        "Nuanced arguments",
+        "Posts expressing anger",
+        "Scientific articles"
+      ],
+      "answer": "Posts expressing anger"
+    },
+    {
+      "question": "What have several large studies found?",
+      "options": [
+        "Users see only one side online",
+        "Most users are exposed to a wider range of views online than offline",
+        "Polarization started with social media"
+      ],
+      "answer": "Most users are exposed to a wider range of views online than offline"
+    },
+    {
+      "question": "What risk does stricter regulation carry, according to some?",
+      "options": [
+        "It is too cheap",
+        "It risks censorship",
+        "It will make platforms more popular"
+      ],
+      "answer": "It risks censorship"
+    }
+  ],
+  "prompts": [
+    "Do you think social media has polarized people in your society?",
+    "Do you live in an echo chamber online? How could you find opposing views?",
+    "How has social media changed public discourse? Is censorship ever justified to stop false information from eroding trust?"
+  ]
+}

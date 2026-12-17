@@ -1,0 +1,90 @@
+{
+  "id": "b1-plus-good-neighbors",
+  "level": "B1+",
+  "book": 2,
+  "order": 7,
+  "title": "Good Neighbors",
+  "titleAr": "جيران جيدون",
+  "text": "When Sami and his family moved into a new apartment building in Jeddah, they were excited. The flat was bright and close to the children's school. But within a month, they had problems with their neighbors.\n\nThe family upstairs had three young boys who ran and jumped late into the evening. The noise came through the ceiling until eleven every night. Sami's baby daughter couldn't sleep, and he and his wife were getting angrier every day.\n\nParking was another problem. Every flat had one parking space, but a neighbor on the second floor often parked his second car in Sami's space. One morning, Sami was late for an important meeting because he couldn't get his car out.\n\nSami's first reaction was to complain to the building manager. But his father gave him different advice. \"Go and talk to them first,\" he said. \"Most people aren't bad. They just don't know they're causing a problem.\"\n\nSo Sami knocked on the door upstairs with a box of dates. He explained politely about the baby. The parents were embarrassed. They had a thick carpet put down in the boys' room and made a new rule: no running after eight o'clock.\n\nThe parking problem took longer to solve, so in the end the building manager got new signs painted with each flat's number.\n\n\"A dispute between neighbors can last for years,\" says Sami. \"But if everyone is a bit more considerate, most problems disappear. Now the boys upstairs come to our flat to play with our son, and we have tea with their parents every week.\"",
+  "words": [
+    {
+      "word": "noise",
+      "forms": [
+        "noisy"
+      ],
+      "meaningAr": "ضوضاء؛ إزعاج",
+      "example": "I can't sleep because of the noise from the street."
+    },
+    {
+      "word": "parking",
+      "forms": [],
+      "meaningAr": "موقف السيارات؛ ركن السيارة",
+      "example": "Parking in the city center is expensive."
+    },
+    {
+      "word": "rule",
+      "forms": [
+        "rules"
+      ],
+      "meaningAr": "قاعدة؛ قانون",
+      "example": "The school has strict rules about phones."
+    },
+    {
+      "word": "considerate",
+      "forms": [],
+      "meaningAr": "مراعٍ لمشاعر الآخرين",
+      "example": "It was very considerate of you to call."
+    },
+    {
+      "word": "dispute",
+      "forms": [
+        "disputes"
+      ],
+      "meaningAr": "نزاع؛ خلاف",
+      "example": "The two companies had a dispute about money."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What was the problem with the family upstairs?",
+      "options": [
+        "They played loud music",
+        "Their boys made noise late in the evening",
+        "They were rude"
+      ],
+      "answer": "Their boys made noise late in the evening"
+    },
+    {
+      "question": "Why was Sami late for a meeting?",
+      "options": [
+        "His car broke down",
+        "A neighbor's car was in his parking space",
+        "His baby was sick"
+      ],
+      "answer": "A neighbor's car was in his parking space"
+    },
+    {
+      "question": "What advice did Sami's father give him?",
+      "options": [
+        "Call the police",
+        "Talk to the neighbors first",
+        "Move to another building"
+      ],
+      "answer": "Talk to the neighbors first"
+    },
+    {
+      "question": "What did the upstairs family do?",
+      "options": [
+        "They moved out",
+        "They had a carpet put down and made a no-running rule",
+        "They paid Sami compensation"
+      ],
+      "answer": "They had a carpet put down and made a no-running rule"
+    }
+  ],
+  "prompts": [
+    "Do you have good neighbors? Tell me about them.",
+    "What kind of noise or parking problems happen in your area?",
+    "Have you ever had a dispute with someone? How can people be more considerate, and what rules should every building have?"
+  ]
+}

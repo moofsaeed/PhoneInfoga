@@ -1,0 +1,94 @@
+{
+  "id": "b1-plus-the-problem-with-leftovers",
+  "level": "B1+",
+  "book": 1,
+  "order": 9,
+  "title": "The Problem with Leftovers",
+  "titleAr": "مشكلة بقايا الطعام",
+  "text": "In many homes in the Gulf, generosity means cooking plenty of food. A family dinner for six often has enough for twelve. But what happens to the leftovers?\n\nAccording to the UN, a large share of the food bought in the region is thrown away. In some Gulf countries, each person wastes more than a hundred kilograms of food a year. A lot of this waste comes from homes, especially during Ramadan and celebrations, when families cook large meals and guests eat only a little.\n\nMaryam, a mother of four in Doha, decided to change things in her house. \"I used to cook a big pot of rice every day, and we discarded a lot of it,\" she says. \"I felt guilty, because I know there's real hunger in the world.\"\n\nShe started with a few simple changes. She plans meals for the week and makes a shopping list. She cooks a little less, and if there are leftovers, she puts them in the fridge for the next day's lunch. She checks the dates on food in the fridge and uses products before they expire.\n\nThere is also plenty of food that can't be eaten, like vegetable skins and old bread. Maryam now puts these scraps into a small compost bin in her garden. After a few months, the compost becomes rich soil for her plants.\n\n\"We still have guests and big meals,\" she says. \"But now very little goes in the rubbish. A few small changes in every home could feed millions of people who face hunger.\"",
+  "words": [
+    {
+      "word": "leftovers",
+      "forms": [],
+      "meaningAr": "بقايا الطعام",
+      "example": "We had last night's leftovers for lunch."
+    },
+    {
+      "word": "expire",
+      "forms": [
+        "expires",
+        "expired",
+        "expiring"
+      ],
+      "meaningAr": "تنتهي صلاحيته",
+      "example": "This milk expires on Friday."
+    },
+    {
+      "word": "compost",
+      "forms": [],
+      "meaningAr": "سماد عضوي من بقايا الطعام والنبات",
+      "example": "She uses compost in her vegetable garden."
+    },
+    {
+      "word": "discard",
+      "forms": [
+        "discards",
+        "discarded",
+        "discarding"
+      ],
+      "meaningAr": "يتخلّص من؛ يرمي",
+      "example": "Discard any food that smells bad."
+    },
+    {
+      "word": "hunger",
+      "forms": [
+        "hungry"
+      ],
+      "meaningAr": "الجوع",
+      "example": "Millions of people suffer from hunger."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "When do Gulf homes waste a lot of food, according to the text?",
+      "options": [
+        "During school holidays",
+        "During Ramadan and celebrations",
+        "In summer only"
+      ],
+      "answer": "During Ramadan and celebrations"
+    },
+    {
+      "question": "Why did Maryam feel guilty?",
+      "options": [
+        "Her food tasted bad",
+        "She knew there is real hunger in the world",
+        "She spent too much money"
+      ],
+      "answer": "She knew there is real hunger in the world"
+    },
+    {
+      "question": "What does she do with leftovers now?",
+      "options": [
+        "She gives them to neighbors",
+        "She keeps them for the next day's lunch",
+        "She throws them away"
+      ],
+      "answer": "She keeps them for the next day's lunch"
+    },
+    {
+      "question": "What does she do with vegetable skins and old bread?",
+      "options": [
+        "She feeds them to animals",
+        "She puts them in a compost bin",
+        "She discards them"
+      ],
+      "answer": "She puts them in a compost bin"
+    }
+  ],
+  "prompts": [
+    "What does your family do with leftovers?",
+    "Do you check when food will expire? How often do you discard food?",
+    "Would you start a compost bin at home? What could people in your country do to fight hunger and waste?"
+  ]
+}

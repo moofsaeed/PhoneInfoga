@@ -1,0 +1,90 @@
+{
+  "id": "a2-asking-for-directions",
+  "level": "A2",
+  "book": 1,
+  "order": 4,
+  "title": "Asking for Directions",
+  "titleAr": "السؤال عن الطريق",
+  "text": "Lina is a nurse from Jordan. Last week she started a new job in Riyadh. On her first Saturday, she wanted to visit the National Museum, but her phone battery was dead, so she couldn't use the map on her phone.\n\nShe stopped a man outside a café. \"Excuse me, where is the National Museum?\" she asked.\n\nThe man smiled. \"It's not far. Go straight along this street for two blocks. At the traffic lights, turn left. Walk one more block. You can see a big bookshop on the corner. The museum is opposite the bookshop, next to a small park.\"\n\n\"Thank you very much!\" said Lina.\n\nShe followed his directions. She walked straight, turned left and found the bookshop on the corner. And there it was, opposite the bookshop: the museum.\n\nNow Lina always carries a paper map of the city in her bag. \"Phones are great,\" she says, \"but paper never needs a battery!\"",
+  "words": [
+    {
+      "word": "corner",
+      "forms": [
+        "corners"
+      ],
+      "meaningAr": "زاوية؛ ناصية الشارع",
+      "example": "The bank is on the corner."
+    },
+    {
+      "word": "opposite",
+      "forms": [],
+      "meaningAr": "مقابل؛ في الجهة المقابلة",
+      "example": "The pharmacy is opposite the mosque."
+    },
+    {
+      "word": "straight",
+      "forms": [],
+      "meaningAr": "(امشِ) على طول؛ بشكل مستقيم",
+      "example": "Go straight and then turn right."
+    },
+    {
+      "word": "block",
+      "forms": [
+        "blocks"
+      ],
+      "meaningAr": "مربّع سكني بين شارعين",
+      "example": "My house is two blocks from here."
+    },
+    {
+      "word": "map",
+      "forms": [
+        "maps"
+      ],
+      "meaningAr": "خريطة",
+      "example": "I looked at the map to find the hotel."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why couldn't Lina use the map on her phone?",
+      "options": [
+        "She had no internet",
+        "Her phone battery was dead",
+        "She forgot her phone"
+      ],
+      "answer": "Her phone battery was dead"
+    },
+    {
+      "question": "How many blocks did she walk before the traffic lights?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "What is opposite the museum?",
+      "options": [
+        "A café",
+        "A small park",
+        "A bookshop"
+      ],
+      "answer": "A bookshop"
+    },
+    {
+      "question": "What does Lina carry in her bag now?",
+      "options": [
+        "A new phone",
+        "A paper map",
+        "A battery"
+      ],
+      "answer": "A paper map"
+    }
+  ],
+  "prompts": [
+    "Explain the way from your home to a shop near you. Use \"go straight\" and \"turn left\" or \"turn right\".",
+    "What is on the corner of your street? What is opposite your home?",
+    "Do you use a map on your phone or a paper map? How many blocks is your home from the nearest mosque?"
+  ]
+}

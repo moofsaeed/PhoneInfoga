@@ -1,0 +1,97 @@
+{
+  "id": "b2-plus-the-influencer-economy",
+  "level": "B2+",
+  "book": 2,
+  "order": 8,
+  "title": "The Influencer Economy",
+  "titleAr": "اقتصاد المؤثرين",
+  "text": "Ask a group of teenagers in the Gulf what they want to be when they grow up, and a surprising number will answer: \"an influencer.\" It is easy to see why. Some of the region's most popular content creators have millions of followers, earn more from a single sponsored post than many people earn in a year, and appear to live glamorous lives of travel, fashion and fine dining.\n\nThe influencer economy has grown into a major industry. Brands increasingly prefer to sponsor influencers rather than run traditional advertisements, because audiences tend to trust personalities they follow more than faceless companies. The UAE was among the first countries to require influencers to obtain a license, recognizing that this is now a profession with commercial responsibilities.\n\nHowever, the reality behind the screen is more complicated than it might appear. For every successful influencer, there are thousands who struggle to earn anything at all. Income is unpredictable and depends heavily on algorithms that can change overnight. Many describe constant pressure to post, and burnout is widespread.\n\nThere are broader concerns too. Critics argue that influencer culture promotes materialism and unrealistic standards. Feeds are carefully curated: the messy kitchen, the arguments and the bad days are edited out. Research has linked heavy use of image-focused platforms to lower self-esteem, particularly among young women. Some see the culture as deeply superficial, valuing appearance over substance.\n\nThat said, it would be unfair to dismiss all influencers in this way. Many use their platforms to educate, whether by teaching cooking, explaining science, reviewing books or raising money for charity. For some young people, a creator who looks like them or shares their background can be a positive source of aspiration and confidence.\n\nPerhaps the most balanced view is that influencers are neither heroes nor villains, but a reflection of what audiences choose to reward. If we want more meaningful content, we may need to ask ourselves which accounts we follow, and why.",
+  "words": [
+    {
+      "word": "influencer",
+      "forms": [
+        "influencers"
+      ],
+      "meaningAr": "مؤثّر (على وسائل التواصل)",
+      "example": "The influencer posted a video about her trip."
+    },
+    {
+      "word": "sponsor",
+      "forms": [
+        "sponsors",
+        "sponsored",
+        "sponsoring"
+      ],
+      "meaningAr": "يرعى؛ راعٍ (تجاريًّا)",
+      "example": "A bank sponsors the football team."
+    },
+    {
+      "word": "curate",
+      "forms": [
+        "curates",
+        "curated",
+        "curating"
+      ],
+      "meaningAr": "ينتقي وينظّم بعناية (محتوى أو معرضًا)",
+      "example": "She carefully curates her Instagram feed."
+    },
+    {
+      "word": "aspiration",
+      "forms": [
+        "aspirations",
+        "aspire"
+      ],
+      "meaningAr": "طموح؛ تطلّع",
+      "example": "His aspiration is to become a surgeon."
+    },
+    {
+      "word": "superficial",
+      "forms": [],
+      "meaningAr": "سطحي",
+      "example": "Their friendship seemed superficial."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why do brands increasingly prefer influencers to traditional ads?",
+      "options": [
+        "Influencers are cheaper",
+        "Audiences tend to trust personalities they follow more than companies",
+        "Traditional ads are banned"
+      ],
+      "answer": "Audiences tend to trust personalities they follow more than companies"
+    },
+    {
+      "question": "What does the text say about most influencers' income?",
+      "options": [
+        "It is always high",
+        "For every success, thousands struggle to earn anything",
+        "It is fixed by law"
+      ],
+      "answer": "For every success, thousands struggle to earn anything"
+    },
+    {
+      "question": "What does it mean that feeds are \"curated\"?",
+      "options": [
+        "They are random",
+        "They are carefully selected, with bad days edited out",
+        "They are written by brands"
+      ],
+      "answer": "They are carefully selected, with bad days edited out"
+    },
+    {
+      "question": "What is the \"most balanced view\" at the end?",
+      "options": [
+        "Influencers are harmful",
+        "Influencers reflect what audiences choose to reward",
+        "Influencers should be banned"
+      ],
+      "answer": "Influencers reflect what audiences choose to reward"
+    }
+  ],
+  "prompts": [
+    "Which influencers do you follow, and why?",
+    "Do you think influencer culture is superficial, or can it be a positive source of aspiration?",
+    "Would you trust a product because an influencer you like was sponsored to promote it? How carefully do you curate your own social media?"
+  ]
+}

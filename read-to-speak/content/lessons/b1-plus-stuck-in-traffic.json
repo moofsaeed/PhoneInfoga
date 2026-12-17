@@ -1,0 +1,97 @@
+{
+  "id": "b1-plus-stuck-in-traffic",
+  "level": "B1+",
+  "book": 1,
+  "order": 8,
+  "title": "Stuck in Traffic",
+  "titleAr": "عالقون في الزحام",
+  "text": "Every morning, Abdullah leaves his house in Riyadh at six thirty. His office is only twenty-five kilometers away, but his commute takes more than an hour. In the evening rush hour, it's even worse. \"I wish I lived closer to work,\" he says. \"I spend more than ten hours a week in my car.\"\n\nAbdullah is not alone. In many Gulf cities, traffic congestion has become one of the biggest daily problems. Populations have grown quickly, and most people drive their own cars. Public transport is improving, with new metro lines in Riyadh and Dubai, but for many people, the car is still the only option.\n\nThe time in traffic is frustrating, and it is also expensive. Experts estimate that congestion costs Gulf economies billions every year in lost working hours and fuel.\n\nSome people are finding solutions. Abdullah now carpools with two colleagues who live in his area. They take turns to drive, so each of them drives only two days a week. \"I wish we had started carpooling years ago,\" he says. \"We save money on fuel, and the commute feels shorter when you're talking.\"\n\nSome companies have also introduced flexible hours, so employees can start at seven or at ten and avoid the rush hour. Others let staff work from home one or two days a week.\n\nStill, Abdullah has a dream. \"I wish the metro went all the way to my neighborhood,\" he says. \"Then I could read a book on the way to work instead of staring at the car in front of me.\"",
+  "words": [
+    {
+      "word": "commute",
+      "forms": [
+        "commutes",
+        "commuted",
+        "commuting"
+      ],
+      "meaningAr": "التنقّل اليومي إلى العمل؛ يتنقّل",
+      "example": "My commute takes forty minutes."
+    },
+    {
+      "word": "rush hour",
+      "forms": [],
+      "meaningAr": "ساعة الذروة",
+      "example": "The roads are full during rush hour."
+    },
+    {
+      "word": "congestion",
+      "forms": [
+        "congested"
+      ],
+      "meaningAr": "ازدحام مروري",
+      "example": "Congestion is bad in the city center."
+    },
+    {
+      "word": "carpool",
+      "forms": [
+        "carpools",
+        "carpooled",
+        "carpooling"
+      ],
+      "meaningAr": "يتشارك السيارة مع آخرين في التنقّل",
+      "example": "We carpool to school with our neighbors."
+    },
+    {
+      "word": "frustrating",
+      "forms": [
+        "frustrated",
+        "frustration"
+      ],
+      "meaningAr": "محبط؛ مزعج",
+      "example": "Waiting in long queues is frustrating."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How long does Abdullah's commute take?",
+      "options": [
+        "Twenty-five minutes",
+        "More than an hour",
+        "Two hours"
+      ],
+      "answer": "More than an hour"
+    },
+    {
+      "question": "Why has traffic congestion grown in Gulf cities?",
+      "options": [
+        "Roads are too narrow",
+        "Populations have grown, and most people drive",
+        "Fuel is very cheap"
+      ],
+      "answer": "Populations have grown, and most people drive"
+    },
+    {
+      "question": "How does carpooling help Abdullah?",
+      "options": [
+        "He doesn't need a car anymore",
+        "He drives only two days a week and saves fuel",
+        "He gets to work earlier"
+      ],
+      "answer": "He drives only two days a week and saves fuel"
+    },
+    {
+      "question": "What does Abdullah wish?",
+      "options": [
+        "That he had a faster car",
+        "That the metro went to his neighborhood",
+        "That he could work from home every day"
+      ],
+      "answer": "That the metro went to his neighborhood"
+    }
+  ],
+  "prompts": [
+    "How long is your daily commute? How do you get to work or school?",
+    "What do you find most frustrating about traffic in your city? When is rush hour worst?",
+    "Would you carpool with colleagues? What do you wish your city did to reduce congestion?"
+  ]
+}

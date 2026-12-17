@@ -1,0 +1,100 @@
+{
+  "id": "b2-plus-when-neighborhoods-change",
+  "level": "B2+",
+  "book": 2,
+  "order": 1,
+  "title": "When Neighborhoods Change",
+  "titleAr": "عندما تتغيّر الأحياء",
+  "text": "Fifteen years ago, Mar Mikhael in Beirut was a quiet working-class neighborhood of car repair shops, small grocers and old stone houses with green shutters. Then the artists arrived, attracted by low rents and large, light-filled spaces. They were followed by cafés, galleries and bars, and soon the area had become one of the trendiest districts in the city. Property prices began to soar.\n\nThis process, known as gentrification, has transformed neighborhoods from London to Cairo. It typically begins when creative people move into a run-down but affordable area. Their presence makes the neighborhood more attractive, which in turn draws investors and wealthier residents. As a result, rents rise, and long-standing residents, many of whom have lived there for generations, can no longer afford to stay.\n\nThe effects are hotly debated. Supporters point out that gentrification brings investment, safer streets, renovated buildings and new businesses. Abandoned properties are restored, and local authorities often improve public services. Critics, however, argue that these benefits largely bypass the people who need them most. Elderly tenants and low-income families are displaced to the edges of the city, far from their jobs, schools and social networks. Consequently, the neighborhood may look better, but the community that gave it its character has disappeared.\n\nIn Mar Mikhael, many older residents describe a sense of loss. \"The building where I was born is now a boutique hotel,\" says one retired mechanic. \"I can't even afford a coffee in my own street.\"\n\nSome cities have tried to strike a balance. Measures include rent controls, requirements for developers to include affordable housing, and support for long-standing local businesses. Vienna, for instance, owns or subsidizes a large share of its housing, which has helped prevent mass displacement.\n\nUltimately, neighborhoods have always changed, and some change is inevitable. The real question is who benefits from that change, and whether those who built a neighborhood's character are allowed to remain part of its future.",
+  "words": [
+    {
+      "word": "gentrify",
+      "forms": [
+        "gentrifies",
+        "gentrified",
+        "gentrifying",
+        "gentrification"
+      ],
+      "meaningAr": "يحوّل حيًّا شعبيًّا إلى حي راقٍ (فيرتفع سعره ويهجره سكانه الأصليون)",
+      "example": "The old port area has been gentrified."
+    },
+    {
+      "word": "displace",
+      "forms": [
+        "displaces",
+        "displaced",
+        "displacing",
+        "displacement"
+      ],
+      "meaningAr": "يُهجّر؛ يُزيح من مكانه",
+      "example": "The war displaced millions of people."
+    },
+    {
+      "word": "soar",
+      "forms": [
+        "soars",
+        "soared",
+        "soaring"
+      ],
+      "meaningAr": "يرتفع بشدة وبسرعة",
+      "example": "Prices soared after the new metro opened."
+    },
+    {
+      "word": "character",
+      "forms": [],
+      "meaningAr": "طابع؛ شخصية (مكان أو شخص)",
+      "example": "The old town has a lot of character."
+    },
+    {
+      "word": "resident",
+      "forms": [
+        "residents"
+      ],
+      "meaningAr": "ساكن؛ مقيم",
+      "example": "Local residents complained about the noise."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What first attracted artists to Mar Mikhael?",
+      "options": [
+        "Expensive hotels",
+        "Low rents and large, light-filled spaces",
+        "Government grants"
+      ],
+      "answer": "Low rents and large, light-filled spaces"
+    },
+    {
+      "question": "How does gentrification typically begin?",
+      "options": [
+        "With new government offices",
+        "When creative people move into a run-down but affordable area",
+        "With a new airport"
+      ],
+      "answer": "When creative people move into a run-down but affordable area"
+    },
+    {
+      "question": "What do critics argue about gentrification?",
+      "options": [
+        "It brings no change",
+        "Its benefits bypass those who need them most, and residents are displaced",
+        "It makes streets less safe"
+      ],
+      "answer": "Its benefits bypass those who need them most, and residents are displaced"
+    },
+    {
+      "question": "How has Vienna tried to prevent mass displacement?",
+      "options": [
+        "By banning tourists",
+        "By owning or subsidizing a large share of its housing",
+        "By building only offices"
+      ],
+      "answer": "By owning or subsidizing a large share of its housing"
+    }
+  ],
+  "prompts": [
+    "Has any neighborhood you know become gentrified? How did it change?",
+    "Do you think it is fair when long-time residents are displaced by rising prices?",
+    "What gives a neighborhood its character? What should cities do when property prices soar?"
+  ]
+}

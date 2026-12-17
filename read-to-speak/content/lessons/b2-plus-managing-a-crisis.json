@@ -1,0 +1,92 @@
+{
+  "id": "b2-plus-managing-a-crisis",
+  "level": "B2+",
+  "book": 1,
+  "order": 10,
+  "title": "Managing a Crisis",
+  "titleAr": "إدارة الأزمات",
+  "text": "It was a Thursday evening when the first posts appeared. A customer at a popular restaurant chain in Kuwait had shared a video showing what appeared to be a cockroach in a plate of rice. By midnight, the video had been viewed more than a million times. By Friday morning, it was trending across the Gulf, and people were calling for a boycott.\n\nThe company's first reaction made things worse. A junior employee, who had been managing the social media account alone that night, deleted critical comments and posted a short message claiming the video was fake. Within hours, screenshots of the deleted comments were circulating, and the backlash intensified. Customers felt they were being lied to.\n\nBy the time senior management had gathered on Friday afternoon, the company had already lost a significant amount of public trust. Fortunately, the CEO had worked through a similar crisis earlier in his career, and he knew what needed to be done.\n\nFirst, the company appointed a single spokesperson, its head of operations, to speak on its behalf. She recorded a short video apologizing for the earlier response and explaining exactly what the company was doing: the branch had been closed, an independent inspection had been ordered, and the results would be published in full.\n\nThis transparent approach changed the conversation. Rather than defending itself, the company was seen to be taking the problem seriously. The inspection later found that the branch had indeed had a pest problem, which had been missed during earlier checks. The company published the report, replaced its cleaning contractor and introduced monthly independent inspections at every branch.\n\nThe lessons, experts say, are clear. Every organization needs a contingency plan before a crisis happens, including who will speak, who will approve messages and how quickly the company will respond. Silence or denial almost always makes things worse. Honesty, speed and visible action tend to restore trust.\n\nSix months later, sales had returned to their previous levels. \"The crisis wasn't the cockroach,\" the CEO said afterwards. \"It was the way we reacted to it in the first twelve hours.\"",
+  "words": [
+    {
+      "word": "crisis",
+      "forms": [
+        "crises"
+      ],
+      "meaningAr": "أزمة",
+      "example": "The country is facing an economic crisis."
+    },
+    {
+      "word": "transparent",
+      "forms": [
+        "transparency"
+      ],
+      "meaningAr": "شفّاف؛ واضح لا يخفي شيئًا",
+      "example": "The government promised to be transparent about the costs."
+    },
+    {
+      "word": "contingency",
+      "forms": [
+        "contingencies"
+      ],
+      "meaningAr": "خطة طوارئ؛ احتمال طارئ",
+      "example": "We have a contingency plan in case it rains."
+    },
+    {
+      "word": "spokesperson",
+      "forms": [
+        "spokespeople"
+      ],
+      "meaningAr": "متحدث رسمي",
+      "example": "A spokesperson for the airline apologized for the delay."
+    },
+    {
+      "word": "backlash",
+      "forms": [],
+      "meaningAr": "ردّ فعل غاضب وعنيف",
+      "example": "The new tax caused a public backlash."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the junior employee do that made things worse?",
+      "options": [
+        "Apologized too quickly",
+        "Deleted critical comments and claimed the video was fake",
+        "Closed the restaurant"
+      ],
+      "answer": "Deleted critical comments and claimed the video was fake"
+    },
+    {
+      "question": "Who did the company appoint to speak for it?",
+      "options": [
+        "The junior employee",
+        "Its head of operations",
+        "An external lawyer"
+      ],
+      "answer": "Its head of operations"
+    },
+    {
+      "question": "What did the inspection find?",
+      "options": [
+        "The video was fake",
+        "The branch had indeed had a pest problem",
+        "The customer had brought the insect"
+      ],
+      "answer": "The branch had indeed had a pest problem"
+    },
+    {
+      "question": "According to the CEO, what was the real crisis?",
+      "options": [
+        "The cockroach",
+        "The way they reacted in the first twelve hours",
+        "The loss of sales"
+      ],
+      "answer": "The way they reacted in the first twelve hours"
+    }
+  ],
+  "prompts": [
+    "Can you think of a company that handled a crisis well or badly? What happened?",
+    "Why is it important for organizations to be transparent? What usually causes a public backlash?",
+    "What should a contingency plan include? Would you like to work as a spokesperson? Why or why not?"
+  ]
+}

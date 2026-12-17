@@ -1,0 +1,95 @@
+{
+  "id": "b2-who-owns-your-data",
+  "level": "B2",
+  "book": 2,
+  "order": 7,
+  "title": "Who Owns Your Data?",
+  "titleAr": "من يملك بياناتك؟",
+  "text": "Every time you open an app, search online or walk past a shop with your phone in your pocket, data about you is being collected. Your location, your searches, the videos you watch and even how long you pause on a photo can all be recorded, analyzed and sold. But who does this information really belong to?\n\nWhen you visit a website, small files called cookies are stored on your device. Some are necessary to make the site work, but others track your activity across different websites so that you can be shown targeted advertising. In many countries, websites must now ask for your consent before using these tracking cookies. However, most people simply click \"accept all\" without reading anything.\n\nThe risks are real. Companies that store huge amounts of personal data are attractive targets for hackers. In a data breach, millions of passwords, phone numbers and even passport details can be stolen and sold online. Information that seems harmless can also be combined to identify people. Researchers have shown that \"anonymous\" data, with names removed, can often be linked back to individuals using just a few details such as birth date and postcode.\n\nGovernments are responding. The European Union introduced strict data protection rules in 2018, and several Gulf countries, including the UAE and Saudi Arabia, have since passed their own data protection laws. Under these laws, companies must explain what data is collected, and personal information must be protected properly.\n\nThere are steps individuals can take too. Use messaging apps that encrypt your conversations. Turn off location sharing for apps that don't need it. And next time a website asks about cookies, take five seconds to click \"reject.\" Your data may not be yours forever, but it should at least be your choice.",
+  "words": [
+    {
+      "word": "cookie",
+      "forms": [
+        "cookies"
+      ],
+      "meaningAr": "ملف تعريف الارتباط (على المواقع)",
+      "example": "This website uses cookies to remember your settings."
+    },
+    {
+      "word": "consent",
+      "forms": [],
+      "meaningAr": "موافقة",
+      "example": "They used my photo without my consent."
+    },
+    {
+      "word": "breach",
+      "forms": [
+        "breaches"
+      ],
+      "meaningAr": "خرق؛ اختراق (أمني)",
+      "example": "The bank reported a security breach."
+    },
+    {
+      "word": "encrypt",
+      "forms": [
+        "encrypts",
+        "encrypted",
+        "encrypting",
+        "encryption"
+      ],
+      "meaningAr": "يشفّر",
+      "example": "The app encrypts all your messages."
+    },
+    {
+      "word": "anonymous",
+      "forms": [
+        "anonymously"
+      ],
+      "meaningAr": "مجهول الهوية",
+      "example": "The donor wants to remain anonymous."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What are tracking cookies used for?",
+      "options": [
+        "Making the website faster",
+        "Tracking your activity so you can be shown targeted advertising",
+        "Protecting your password"
+      ],
+      "answer": "Tracking your activity so you can be shown targeted advertising"
+    },
+    {
+      "question": "What do most people do when a website asks about cookies?",
+      "options": [
+        "Read the policy carefully",
+        "Click \"accept all\" without reading",
+        "Leave the website"
+      ],
+      "answer": "Click \"accept all\" without reading"
+    },
+    {
+      "question": "What have researchers shown about \"anonymous\" data?",
+      "options": [
+        "It is completely safe",
+        "It can often be linked back to individuals",
+        "It is never sold"
+      ],
+      "answer": "It can often be linked back to individuals"
+    },
+    {
+      "question": "What step does the text recommend for individuals?",
+      "options": [
+        "Stop using the internet",
+        "Use apps that encrypt conversations and turn off location sharing",
+        "Change phones every year"
+      ],
+      "answer": "Use apps that encrypt conversations and turn off location sharing"
+    }
+  ],
+  "prompts": [
+    "Do you usually accept or reject cookies on websites? Why?",
+    "Have you ever been affected by a data breach? What did you do?",
+    "Do apps ask for your consent clearly enough? Would you pay for an app that encrypts everything and keeps you anonymous?"
+  ]
+}

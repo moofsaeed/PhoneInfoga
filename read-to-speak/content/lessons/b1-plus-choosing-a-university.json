@@ -1,0 +1,92 @@
+{
+  "id": "b1-plus-choosing-a-university",
+  "level": "B1+",
+  "book": 2,
+  "order": 9,
+  "title": "Choosing a University",
+  "titleAr": "اختيار الجامعة",
+  "text": "Every spring, thousands of high school students across the Arab world face one of the biggest decisions of their lives: which university to attend and what to study. For Yara, a student in Beirut, the decision took months.\n\nHer first question was her major. Her parents wanted her to study medicine, but she loved architecture. \"The more I thought about it, the more I realized I couldn't spend my life doing something I didn't love,\" she says. In the end, her parents agreed.\n\nThe next question was money. The tuition at the top private university was more than twelve thousand dollars a year, far too much for her family. \"The more prestigious the university, the higher the tuition,\" she says. So she applied for every scholarship she could find.\n\nShe also visited three campuses. One was modern, with excellent studios for architecture students, but it was an hour and a half from her home. Another was close, but the facilities were old. \"The longer the journey, the less time you have to study,\" her father reminded her.\n\nAdmission was competitive. She needed high grades, a portfolio of her drawings and an interview. She applied to four universities and was accepted by three.\n\nFinally, she received good news: a sixty percent scholarship from the university with the modern campus. She decided to rent a small room near the university with two other students.\n\n\"My advice is to start early,\" Yara says. \"The earlier you research admission rules and scholarships, the more choices you will have.\"",
+  "words": [
+    {
+      "word": "major",
+      "forms": [
+        "majors"
+      ],
+      "meaningAr": "التخصّص الجامعي الرئيسي",
+      "example": "My major is computer science."
+    },
+    {
+      "word": "tuition",
+      "forms": [],
+      "meaningAr": "الرسوم الدراسية",
+      "example": "The tuition at this university is very high."
+    },
+    {
+      "word": "campus",
+      "forms": [
+        "campuses"
+      ],
+      "meaningAr": "الحرم الجامعي",
+      "example": "The library is in the center of the campus."
+    },
+    {
+      "word": "scholarship",
+      "forms": [
+        "scholarships"
+      ],
+      "meaningAr": "منحة دراسية",
+      "example": "She got a full scholarship to study in London."
+    },
+    {
+      "word": "admission",
+      "forms": [
+        "admissions"
+      ],
+      "meaningAr": "القبول (في جامعة أو مكان)",
+      "example": "Admission to this college is very competitive."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Yara's parents want her to study at first?",
+      "options": [
+        "Architecture",
+        "Medicine",
+        "Engineering"
+      ],
+      "answer": "Medicine"
+    },
+    {
+      "question": "Why couldn't she go to the top private university without help?",
+      "options": [
+        "Her grades were too low",
+        "The tuition was too expensive for her family",
+        "It didn't offer architecture"
+      ],
+      "answer": "The tuition was too expensive for her family"
+    },
+    {
+      "question": "What was the problem with the modern campus?",
+      "options": [
+        "The studios were old",
+        "It was far from her home",
+        "It was too expensive to visit"
+      ],
+      "answer": "It was far from her home"
+    },
+    {
+      "question": "What did she need for admission?",
+      "options": [
+        "Only good grades",
+        "High grades, a portfolio and an interview",
+        "A letter from her school"
+      ],
+      "answer": "High grades, a portfolio and an interview"
+    }
+  ],
+  "prompts": [
+    "What was your major, or what would you like to study?",
+    "What matters more to you when choosing a university: the campus, the tuition or its reputation?",
+    "Is it easy to get a scholarship in your country? What does admission to a good university require?"
+  ]
+}

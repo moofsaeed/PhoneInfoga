@@ -1,0 +1,95 @@
+{
+  "id": "c1-who-should-save-the-planet",
+  "level": "C1",
+  "book": 2,
+  "order": 6,
+  "title": "Who Should Save the Planet?",
+  "titleAr": "من يجب أن ينقذ الكوكب؟",
+  "text": "Few concepts have shaped the climate conversation as powerfully as the \"carbon footprint.\" Calculators invite individuals to measure the emissions produced by their diet, travel and consumption, and to reduce them accordingly. Yet it is worth noting that the term was popularized in the early 2000s partly through an advertising campaign by an oil company, BP. Critics argue that this framing shifted attention from corporations and governments onto individual consumers.\n\nSo where does responsibility lie? Those who emphasize individual action point out that household consumption ultimately drives demand for energy and goods. Choices about flying, eating meat or buying a large car do have measurable effects, and collective changes in behavior can influence markets and social norms. Furthermore, individuals who change their own habits are often more likely to support broader policies.\n\nOthers insist that the scale of the problem demands systemic solutions. A substantial share of global emissions can be traced to a relatively small number of fossil fuel producers. No amount of recycling, they argue, can substitute for legislation that transforms energy systems, transport and industry. Paying to offset a flight, critics add, may ease consumers' consciences without significantly reducing emissions.\n\nThe question also has an international dimension. Developed nations, which industrialized first, are responsible for the majority of historical emissions, whereas many developing countries, which contributed least, face the most severe consequences. This raises difficult questions about how the burden of action and the cost of adaptation should be shared.\n\nArguably, framing the issue as a choice between individual and systemic action is itself misleading. Governments respond to public pressure, companies respond to consumers, and individuals respond to the options available to them.\n\nResponsibility, in other words, is shared, though not equally. Those with the greatest power and resources bear the greatest obligation. Effective climate action will require collective effort at every level, from households to international agreements.",
+  "words": [
+    {
+      "word": "footprint",
+      "forms": [
+        "footprints"
+      ],
+      "meaningAr": "البصمة (الكربونية أو البيئية)",
+      "example": "Flying increases your carbon footprint."
+    },
+    {
+      "word": "offset",
+      "forms": [
+        "offsets",
+        "offsetting"
+      ],
+      "meaningAr": "يعوّض (أثرًا سلبيًّا)؛ تعويض",
+      "example": "The company plants trees to offset its emissions."
+    },
+    {
+      "word": "legislation",
+      "forms": [
+        "legislate"
+      ],
+      "meaningAr": "التشريعات؛ القوانين",
+      "example": "New legislation protects workers' rights."
+    },
+    {
+      "word": "collective",
+      "forms": [
+        "collectively"
+      ],
+      "meaningAr": "جماعي",
+      "example": "It was a collective decision by the whole team."
+    },
+    {
+      "word": "burden",
+      "forms": [
+        "burdens"
+      ],
+      "meaningAr": "عبء",
+      "example": "The cost of care is a heavy burden on families."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Who helped popularize the term \"carbon footprint,\" according to the text?",
+      "options": [
+        "A university",
+        "An advertising campaign by the oil company BP",
+        "The United Nations"
+      ],
+      "answer": "An advertising campaign by the oil company BP"
+    },
+    {
+      "question": "What argument supports individual action?",
+      "options": [
+        "Individuals cause all emissions",
+        "Household consumption drives demand, and changes can influence markets and norms",
+        "Governments do nothing"
+      ],
+      "answer": "Household consumption drives demand, and changes can influence markets and norms"
+    },
+    {
+      "question": "What do critics say about paying to offset a flight?",
+      "options": [
+        "It solves the problem",
+        "It may ease consciences without significantly reducing emissions",
+        "It is too expensive"
+      ],
+      "answer": "It may ease consciences without significantly reducing emissions"
+    },
+    {
+      "question": "What is the writer's conclusion?",
+      "options": [
+        "Only governments are responsible",
+        "Responsibility is shared but not equal; the powerful bear the greatest obligation",
+        "Only individuals are responsible"
+      ],
+      "answer": "Responsibility is shared but not equal; the powerful bear the greatest obligation"
+    }
+  ],
+  "prompts": [
+    "What do you do, if anything, to reduce your carbon footprint?",
+    "Do you think paying to offset emissions is meaningful?",
+    "Should the main burden fall on governments, companies or individuals? What legislation or collective action would make the biggest difference?"
+  ]
+}

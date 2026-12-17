@@ -1,0 +1,95 @@
+{
+  "id": "b1-planning-my-career",
+  "level": "B1",
+  "book": 2,
+  "order": 10,
+  "title": "Planning My Career",
+  "titleAr": "التخطيط لمستقبلي المهني",
+  "text": "Saeed is twenty-six and works as a customer service officer for a telecom company in Dubai. The job is stable, and the salary is good enough to support his family. But he doesn't want to answer phone calls for the rest of his life. He has a bigger ambition: he wants to become a project manager.\n\nLast month, he sat down with a career coach to make a plan.\n\n\"What's your goal for the next five years?\" the coach asked.\n\n\"I'm going to become a team leader first,\" Saeed said. \"There's a team leader position in my department, and I'm going to apply for it in the spring.\"\n\n\"Good. What skills will you need?\"\n\n\"Leadership, planning and better English. I've already signed up for an online project management course. I'm going to start it next week.\"\n\nThe coach asked about money. \"A promotion to team leader will probably raise your salary by fifteen percent,\" she said. \"But think beyond that. What will make you happy in your career in ten years?\"\n\nSaeed thought for a moment. \"I think I'll be happiest if I'm leading projects that help people, maybe in healthcare technology.\"\n\n\"Then that's your long-term goal,\" said the coach. \"Write it down, and look at it every month.\"\n\nSaeed has put a note on his fridge: \"Team leader by next year. Project manager in five.\" His wife is proud of him. \"He's always had ambition,\" she says. \"Now he has a plan too.\"",
+  "words": [
+    {
+      "word": "career",
+      "forms": [
+        "careers"
+      ],
+      "meaningAr": "مسيرة مهنية",
+      "example": "She wants a career in medicine."
+    },
+    {
+      "word": "goal",
+      "forms": [
+        "goals"
+      ],
+      "meaningAr": "هدف",
+      "example": "My goal is to run a marathon."
+    },
+    {
+      "word": "ambition",
+      "forms": [
+        "ambitions",
+        "ambitious"
+      ],
+      "meaningAr": "طموح",
+      "example": "His ambition is to open his own restaurant."
+    },
+    {
+      "word": "promotion",
+      "forms": [
+        "promotions"
+      ],
+      "meaningAr": "ترقية في العمل",
+      "example": "She got a promotion after two years."
+    },
+    {
+      "word": "salary",
+      "forms": [
+        "salaries"
+      ],
+      "meaningAr": "راتب",
+      "example": "The salary for this job is 9,000 riyals."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does Saeed do now?",
+      "options": [
+        "He is a team leader",
+        "He is a customer service officer",
+        "He is a project manager"
+      ],
+      "answer": "He is a customer service officer"
+    },
+    {
+      "question": "What is he going to do in the spring?",
+      "options": [
+        "Start an online course",
+        "Apply for a team leader position",
+        "Change companies"
+      ],
+      "answer": "Apply for a team leader position"
+    },
+    {
+      "question": "How much might a promotion raise his salary?",
+      "options": [
+        "Five percent",
+        "Fifteen percent",
+        "Fifty percent"
+      ],
+      "answer": "Fifteen percent"
+    },
+    {
+      "question": "What is Saeed's long-term goal?",
+      "options": [
+        "To earn the highest salary in his company",
+        "To lead projects in healthcare technology",
+        "To become a career coach"
+      ],
+      "answer": "To lead projects in healthcare technology"
+    }
+  ],
+  "prompts": [
+    "What is your goal for the next five years? What are you going to do to reach it?",
+    "What is more important to you in a career: a high salary or interesting work? Why?",
+    "Do you have a big ambition? What would a promotion change in your life?"
+  ]
+}

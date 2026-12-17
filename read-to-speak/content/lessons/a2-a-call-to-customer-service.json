@@ -1,0 +1,100 @@
+{
+  "id": "a2-a-call-to-customer-service",
+  "level": "A2",
+  "book": 2,
+  "order": 7,
+  "title": "A Call to Customer Service",
+  "titleAr": "اتصال بخدمة العملاء",
+  "text": "Last Tuesday, Hessa's new washing machine stopped working. The clothes were still wet at the end. The machine was only two months old.\n\nShe called the customer service number. A voice said, \"All our agents are busy. Please wait.\" She waited for fifteen minutes and listened to the same music again and again.\n\nFinally, a man answered. \"Good morning. My name is Adel. How can I help you?\"\n\n\"Hello. My washing machine is broken,\" said Hessa. \"Could you send someone to look at it, please?\"\n\n\"Of course. Could you give me the serial number, please? It's on the back of the machine.\"\n\nHessa read the number. Adel checked his computer. \"Your machine is still under guarantee,\" he said. \"A technician can come on Thursday. If he can't solve the problem, we will replace the machine for free.\"\n\nOn Thursday, the technician came. He worked for an hour, but he couldn't solve the problem. Two days later, a new machine arrived. Hessa was happy. \"It was a long wait,\" she said, \"but it was good service.\"",
+  "words": [
+    {
+      "word": "call",
+      "forms": [
+        "calls",
+        "called",
+        "calling"
+      ],
+      "meaningAr": "يتصل؛ مكالمة",
+      "example": "I called the bank this morning."
+    },
+    {
+      "word": "wait",
+      "forms": [
+        "waits",
+        "waited",
+        "waiting"
+      ],
+      "meaningAr": "ينتظر",
+      "example": "Please wait a moment."
+    },
+    {
+      "word": "solve",
+      "forms": [
+        "solves",
+        "solved",
+        "solving"
+      ],
+      "meaningAr": "يحلّ (مشكلة)",
+      "example": "The technician solved the problem quickly."
+    },
+    {
+      "word": "broken",
+      "forms": [],
+      "meaningAr": "مكسور؛ معطّل",
+      "example": "My phone screen is broken."
+    },
+    {
+      "word": "replace",
+      "forms": [
+        "replaces",
+        "replaced",
+        "replacing"
+      ],
+      "meaningAr": "يستبدل",
+      "example": "They replaced my old fridge with a new one."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How old was Hessa's washing machine?",
+      "options": [
+        "Two weeks",
+        "Two months",
+        "Two years"
+      ],
+      "answer": "Two months"
+    },
+    {
+      "question": "How long did she wait before someone answered?",
+      "options": [
+        "Five minutes",
+        "Fifteen minutes",
+        "One hour"
+      ],
+      "answer": "Fifteen minutes"
+    },
+    {
+      "question": "Where is the serial number?",
+      "options": [
+        "On the receipt",
+        "On the back of the machine",
+        "In the box"
+      ],
+      "answer": "On the back of the machine"
+    },
+    {
+      "question": "What happened in the end?",
+      "options": [
+        "The technician solved the problem",
+        "The company replaced the machine",
+        "Hessa bought a new machine herself"
+      ],
+      "answer": "The company replaced the machine"
+    }
+  ],
+  "prompts": [
+    "Tell me about something at home that was broken. What did you do?",
+    "When did you last call customer service? How long did you wait?",
+    "Do you prefer to solve a problem yourself or to ask the shop to replace the thing?"
+  ]
+}

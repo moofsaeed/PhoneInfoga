@@ -1,0 +1,96 @@
+{
+  "id": "a2-money-in-my-pocket",
+  "level": "A2",
+  "book": 2,
+  "order": 6,
+  "title": "Money in My Pocket",
+  "titleAr": "المال في جيبي",
+  "text": "Sultan is nineteen, and he has his first part-time job in a coffee shop. Every month, he gets 3,000 riyals. Last month, he looked at his bank app and had a shock: there were only 40 riyals left!\n\n\"How much money do I spend every day?\" he asked himself. He decided to write down every price.\n\nOn the first day, he spent 25 riyals on lunch and 18 riyals on coffee. That was strange, because he works in a coffee shop! He also spent 60 riyals on a new phone case. On the second day, he took a taxi to the mall and spent 150 riyals on shoes.\n\nAfter one week, he looked at his list. \"How many coffees did I buy? Nine! How much did I spend on taxis? 200 riyals!\"\n\nNow Sultan has a new plan. On payday, he moves 1,000 riyals to a second account at his bank. He wants to save money for a car. He also takes some cash in his wallet every week. When the cash is finished, he stops spending.\n\n\"It's hard,\" he says, \"but now I know where my money goes.\"",
+  "words": [
+    {
+      "word": "cash",
+      "forms": [],
+      "meaningAr": "نقود؛ مال نقدي",
+      "example": "I always carry some cash."
+    },
+    {
+      "word": "bank",
+      "forms": [
+        "banks"
+      ],
+      "meaningAr": "بنك؛ مصرف",
+      "example": "I opened an account at a bank near my office."
+    },
+    {
+      "word": "save",
+      "forms": [
+        "saves",
+        "saved",
+        "saving"
+      ],
+      "meaningAr": "يدّخر؛ يوفّر (المال)",
+      "example": "I want to save money for a new car."
+    },
+    {
+      "word": "spend",
+      "forms": [
+        "spends",
+        "spent",
+        "spending"
+      ],
+      "meaningAr": "يصرف؛ ينفق",
+      "example": "How much do you spend on food every week?"
+    },
+    {
+      "word": "price",
+      "forms": [
+        "prices"
+      ],
+      "meaningAr": "سعر",
+      "example": "The price of this phone is very high."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where does Sultan work?",
+      "options": [
+        "In a bank",
+        "In a coffee shop",
+        "In a mall"
+      ],
+      "answer": "In a coffee shop"
+    },
+    {
+      "question": "How much money was left in his account last month?",
+      "options": [
+        "400 riyals",
+        "40 riyals",
+        "1,000 riyals"
+      ],
+      "answer": "40 riyals"
+    },
+    {
+      "question": "How many coffees did he buy in one week?",
+      "options": [
+        "Five",
+        "Nine",
+        "Twelve"
+      ],
+      "answer": "Nine"
+    },
+    {
+      "question": "What does Sultan want to save money for?",
+      "options": [
+        "A phone",
+        "New shoes",
+        "A car"
+      ],
+      "answer": "A car"
+    }
+  ],
+  "prompts": [
+    "How much money do you spend on food every week?",
+    "Do you pay with cash or with a card? Which is better for you?",
+    "What are you saving for now? Do you check prices at different shops before you buy something?"
+  ]
+}

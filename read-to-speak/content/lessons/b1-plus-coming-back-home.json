@@ -1,0 +1,98 @@
+{
+  "id": "b1-plus-coming-back-home",
+  "level": "B1+",
+  "book": 2,
+  "order": 1,
+  "title": "Coming Back Home",
+  "titleAr": "العودة إلى الوطن",
+  "text": "Lina left Jordan when she was nineteen to study medicine in Germany. She had planned to come back after six years, but life had other ideas. She got a job in a hospital in Hamburg, made friends, and before she knew it, fourteen years had passed.\n\nLast year, she finally moved back to Amman. She had been dreaming about it for years. While she was living abroad, she often felt nostalgic for the smell of her mother's cooking, the call to prayer at sunset and long evenings with her cousins.\n\nBut the transition was much harder than she had expected. The city had changed: new roads, new buildings, new cafés everywhere. Her old friends had married and had children, and their lives were busy. \"I had imagined that everything would be the same,\" she says. \"I felt like a stranger in my own country.\"\n\nEven small things were difficult. In Germany, she had got used to punctual buses and quiet streets. In Amman, she was always late and always stressed in the traffic.\n\nSlowly, however, things improved. She joined a hiking group, where she met other people who had come back from abroad. She made an effort to reconnect with her cousins and started visiting her grandmother every Friday.\n\nLiving abroad had also given her a new perspective. \"I see my country more clearly now, the good and the bad,\" she says. \"I appreciate the warmth of the people much more than before.\" After a year, she says she finally feels she belongs. \"Home isn't a place you return to. It's something you rebuild.\"",
+  "words": [
+    {
+      "word": "nostalgic",
+      "forms": [
+        "nostalgia"
+      ],
+      "meaningAr": "يحنّ إلى الماضي؛ حنين",
+      "example": "Old songs make me feel nostalgic."
+    },
+    {
+      "word": "transition",
+      "forms": [
+        "transitions"
+      ],
+      "meaningAr": "انتقال؛ مرحلة تحوّل",
+      "example": "The transition from school to university can be hard."
+    },
+    {
+      "word": "reconnect",
+      "forms": [
+        "reconnects",
+        "reconnected",
+        "reconnecting"
+      ],
+      "meaningAr": "يعيد التواصل",
+      "example": "I reconnected with an old friend on social media."
+    },
+    {
+      "word": "perspective",
+      "forms": [
+        "perspectives"
+      ],
+      "meaningAr": "منظور؛ وجهة نظر",
+      "example": "Travel gives you a new perspective on life."
+    },
+    {
+      "word": "belong",
+      "forms": [
+        "belongs",
+        "belonged",
+        "belonging"
+      ],
+      "meaningAr": "ينتمي",
+      "example": "I feel that I belong in this city."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Lina stay in Germany longer than planned?",
+      "options": [
+        "She married a German",
+        "She got a job, made friends and time passed",
+        "She couldn't find a job in Jordan"
+      ],
+      "answer": "She got a job, made friends and time passed"
+    },
+    {
+      "question": "What did she feel nostalgic for while she was abroad?",
+      "options": [
+        "German food",
+        "Her mother's cooking and evenings with her cousins",
+        "Her university"
+      ],
+      "answer": "Her mother's cooking and evenings with her cousins"
+    },
+    {
+      "question": "Why did she feel like a stranger at first?",
+      "options": [
+        "She had forgotten Arabic",
+        "The city and her friends' lives had changed",
+        "People were unfriendly"
+      ],
+      "answer": "The city and her friends' lives had changed"
+    },
+    {
+      "question": "How did living abroad change her perspective?",
+      "options": [
+        "She now prefers Germany",
+        "She sees her country more clearly and appreciates its people more",
+        "She wants to leave again"
+      ],
+      "answer": "She sees her country more clearly and appreciates its people more"
+    }
+  ],
+  "prompts": [
+    "Have you ever lived away from home? Did you feel nostalgic?",
+    "What was the hardest transition in your life?",
+    "Is there someone you would like to reconnect with? Where do you feel you really belong?"
+  ]
+}

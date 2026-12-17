@@ -1,0 +1,98 @@
+{
+  "id": "b1-plus-apps-that-watch-your-money",
+  "level": "B1+",
+  "book": 2,
+  "order": 6,
+  "title": "Apps That Watch Your Money",
+  "titleAr": "تطبيقات تراقب أموالك",
+  "text": "At the end of every month, Huda used to look at her bank account and wonder where her salary had gone. \"I never bought anything expensive,\" she says. \"But somehow, the money always disappeared.\"\n\nThen a friend recommended a budgeting app. Connecting it to her bank account took two minutes. After that, the app began to track every payment automatically and put each one into a category: food, transport, shopping and so on.\n\nSeeing the numbers was a shock. Ordering food through delivery apps was costing her nearly two thousand dirhams a month. Buying coffee on the way to work added another four hundred. But the biggest surprise was her subscriptions. She was paying for three video streaming services, two music apps, a gym she hadn't visited since March and a cloud storage plan she didn't remember choosing. Together, these monthly payments came to more than six hundred dirhams.\n\n\"Cancelling the subscriptions was the easiest decision I've ever made,\" she says. She kept one streaming service and cancelled the rest.\n\nThe app also sends her a notification when she gets close to her monthly limit for a category. \"When I see a notification that says I've spent eighty percent of my food budget, I cook at home instead of ordering,\" she says.\n\nSix months later, Huda is saving about two thousand five hundred dirhams a month. Financial experts say that tracking your spending is the first step to controlling it. \"Making a budget isn't about stopping all fun,\" Huda says. \"It's about knowing where your money goes and choosing what really matters to you.\"",
+  "words": [
+    {
+      "word": "track",
+      "forms": [
+        "tracks",
+        "tracked",
+        "tracking"
+      ],
+      "meaningAr": "يتتبّع؛ يرصد",
+      "example": "This watch tracks your steps and heart rate."
+    },
+    {
+      "word": "subscription",
+      "forms": [
+        "subscriptions",
+        "subscribe"
+      ],
+      "meaningAr": "اشتراك",
+      "example": "I have a monthly subscription to a music app."
+    },
+    {
+      "word": "notification",
+      "forms": [
+        "notifications",
+        "notify"
+      ],
+      "meaningAr": "إشعار؛ تنبيه",
+      "example": "I turned off notifications on my phone."
+    },
+    {
+      "word": "monthly",
+      "forms": [],
+      "meaningAr": "شهري",
+      "example": "Our monthly rent is 4,000 dirhams."
+    },
+    {
+      "word": "cancel",
+      "forms": [
+        "cancels",
+        "cancelled",
+        "cancelling"
+      ],
+      "meaningAr": "يلغي",
+      "example": "They cancelled the meeting because of the rain."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What was Huda's problem before she used the app?",
+      "options": [
+        "She had too many debts",
+        "She didn't know where her salary went",
+        "She spent too much on clothes"
+      ],
+      "answer": "She didn't know where her salary went"
+    },
+    {
+      "question": "How much was food delivery costing her each month?",
+      "options": [
+        "Four hundred dirhams",
+        "Six hundred dirhams",
+        "Nearly two thousand dirhams"
+      ],
+      "answer": "Nearly two thousand dirhams"
+    },
+    {
+      "question": "What surprised her most?",
+      "options": [
+        "Her rent",
+        "How many subscriptions she was paying for",
+        "Her coffee spending"
+      ],
+      "answer": "How many subscriptions she was paying for"
+    },
+    {
+      "question": "What does the app do when she gets close to her limit?",
+      "options": [
+        "It blocks her card",
+        "It sends her a notification",
+        "It calls her bank"
+      ],
+      "answer": "It sends her a notification"
+    }
+  ],
+  "prompts": [
+    "Do you track your spending? How?",
+    "How many subscriptions do you pay for? Are there any you should cancel?",
+    "What are your biggest monthly expenses? Do notifications from apps help you or distract you?"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "b2-the-value-of-failure",
+  "level": "B2",
+  "book": 2,
+  "order": 6,
+  "title": "The Value of Failure",
+  "titleAr": "قيمة الفشل",
+  "text": "What most successful people have in common is not a lack of failure, but a lot of it. Before launching a successful company, many entrepreneurs have watched earlier businesses collapse. Before winning prizes, many writers have received dozens of rejection letters. What separates them from others is how they respond to setbacks.\n\nIn many Arab societies, failure carries a heavy social cost. A failed exam, a closed business or a rejected job application can bring shame not only to the individual but to the whole family. As a result, many young people avoid risks altogether, choosing safe careers over the ones they really want.\n\nPsychologists argue that this fear can be unlearned. The American psychologist Carol Dweck describes two types of mindset. People with a \"fixed mindset\" believe their abilities are fixed: either you are clever, or you are not. People with a \"growth mindset\" believe that abilities can be developed through effort. What research suggests is that people with a growth mindset are more likely to persevere when things become difficult, because they see failure as information rather than as a final judgment.\n\nResilience, the ability to recover from difficulties, can also be built. It helps to have supportive people around you, to break big goals into small steps, and to treat criticism as useful feedback rather than a personal attack.\n\nLeila, a software developer in Tunis, failed her university entrance exam twice. \"What hurt most wasn't the exam,\" she says. \"It was the way people looked at me.\" She taught herself programming online instead, and today she runs a team of twelve. \"What I learned is that failure is an event, not a person. It only becomes permanent if you stop trying.\"",
+  "words": [
+    {
+      "word": "setback",
+      "forms": [
+        "setbacks"
+      ],
+      "meaningAr": "انتكاسة؛ عقبة مؤقتة",
+      "example": "The injury was a setback for his career."
+    },
+    {
+      "word": "resilience",
+      "forms": [
+        "resilient"
+      ],
+      "meaningAr": "المرونة النفسية؛ القدرة على التعافي من الصعوبات",
+      "example": "Children often show great resilience."
+    },
+    {
+      "word": "persevere",
+      "forms": [
+        "perseveres",
+        "persevered",
+        "persevering",
+        "perseverance"
+      ],
+      "meaningAr": "يثابر",
+      "example": "If you persevere, you will succeed."
+    },
+    {
+      "word": "mindset",
+      "forms": [],
+      "meaningAr": "طريقة التفكير؛ عقلية",
+      "example": "You need a positive mindset to start a business."
+    },
+    {
+      "word": "criticism",
+      "forms": [
+        "criticize",
+        "critical"
+      ],
+      "meaningAr": "النقد",
+      "example": "She doesn't take criticism well."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What do successful people have in common, according to the text?",
+      "options": [
+        "They never fail",
+        "They have often failed a lot",
+        "They come from rich families"
+      ],
+      "answer": "They have often failed a lot"
+    },
+    {
+      "question": "Why do many young Arabs avoid risks, according to the text?",
+      "options": [
+        "They are lazy",
+        "Failure can bring shame to them and their families",
+        "Risks are illegal"
+      ],
+      "answer": "Failure can bring shame to them and their families"
+    },
+    {
+      "question": "What do people with a growth mindset believe?",
+      "options": [
+        "Abilities are fixed",
+        "Abilities can be developed through effort",
+        "Failure is a final judgment"
+      ],
+      "answer": "Abilities can be developed through effort"
+    },
+    {
+      "question": "What did Leila do after failing her university entrance exam twice?",
+      "options": [
+        "She gave up studying",
+        "She taught herself programming online",
+        "She moved abroad"
+      ],
+      "answer": "She taught herself programming online"
+    }
+  ],
+  "prompts": [
+    "Tell me about a setback in your life. How did you deal with it?",
+    "Do you have a fixed or a growth mindset about learning English? How do you persevere when it is difficult?",
+    "How do you usually react to criticism? What helps people build resilience?"
+  ]
+}

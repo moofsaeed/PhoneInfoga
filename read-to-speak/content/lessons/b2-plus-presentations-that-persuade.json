@@ -1,0 +1,101 @@
+{
+  "id": "b2-plus-presentations-that-persuade",
+  "level": "B2+",
+  "book": 1,
+  "order": 8,
+  "title": "Presentations That Persuade",
+  "titleAr": "عروض تقديمية مقنعة",
+  "text": "Have you ever sat through a presentation with forty slides full of tiny text, while the speaker read every word aloud? Most of us have. Why, then, do so many presentations still look like this? And what makes the difference between a talk people forget and one that changes their minds?\n\nThe answer begins with the audience. Before preparing a single slide, effective speakers ask themselves what the audience already knows, what they care about, and what they should do differently after the talk. A presentation is not a document; it is a conversation in which only one person happens to be speaking.\n\nStories are among the most powerful tools for persuasion. Research in psychology suggests that people remember stories far better than statistics. A single well-chosen anecdote can bring a dry topic to life. A manager arguing for better safety equipment might show accident figures, but describing one worker's injury, and its effect on his family, is likely to make the case far more compelling.\n\nRhetorical questions are another useful technique. Asking \"What would happen if we did nothing?\" invites the audience to think, rather than simply listen. Emphasis matters too. Speakers can highlight key points with structures such as \"What really matters here is…\" or \"The one thing I want you to remember is…\" and by pausing before important ideas.\n\nSlides should support the speaker, not replace them. Many experts recommend one idea per slide, large images and very little text. If the audience is reading, it isn't listening.\n\nFinally, there is no substitute for practice. Even the most confident speakers rehearse their talks several times, ideally in front of a colleague who will give honest feedback. Rehearsing out loud reveals awkward transitions and helps you speak without reading.\n\nWhat, in the end, is the secret of a persuasive presentation? It is not perfect slides or a powerful voice. It is the ability to engage people's minds and emotions, so that they leave the room not only understanding your message, but wanting to act on it.",
+  "words": [
+    {
+      "word": "persuade",
+      "forms": [
+        "persuades",
+        "persuaded",
+        "persuading",
+        "persuasion",
+        "persuasive"
+      ],
+      "meaningAr": "يُقنع",
+      "example": "She persuaded me to join the gym."
+    },
+    {
+      "word": "compelling",
+      "forms": [],
+      "meaningAr": "مقنع جدًّا؛ يشدّ الانتباه",
+      "example": "He made a compelling argument for change."
+    },
+    {
+      "word": "anecdote",
+      "forms": [
+        "anecdotes"
+      ],
+      "meaningAr": "حكاية قصيرة طريفة أو معبّرة",
+      "example": "He started his speech with a funny anecdote."
+    },
+    {
+      "word": "rehearse",
+      "forms": [
+        "rehearses",
+        "rehearsed",
+        "rehearsing"
+      ],
+      "meaningAr": "يتمرّن على (عرض أو خطاب)",
+      "example": "The actors rehearsed the play for weeks."
+    },
+    {
+      "word": "engage",
+      "forms": [
+        "engages",
+        "engaged",
+        "engaging",
+        "engagement"
+      ],
+      "meaningAr": "يجذب انتباه (شخص) ويشركه",
+      "example": "A good teacher knows how to engage students."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What should effective speakers think about before preparing slides?",
+      "options": [
+        "The color of the slides",
+        "What the audience knows, cares about and should do",
+        "How long the talk should be"
+      ],
+      "answer": "What the audience knows, cares about and should do"
+    },
+    {
+      "question": "Why are stories powerful, according to the text?",
+      "options": [
+        "They are shorter than statistics",
+        "People remember stories far better than statistics",
+        "Audiences prefer jokes"
+      ],
+      "answer": "People remember stories far better than statistics"
+    },
+    {
+      "question": "What do many experts recommend for slides?",
+      "options": [
+        "As much text as possible",
+        "One idea per slide, large images and very little text",
+        "No slides at all"
+      ],
+      "answer": "One idea per slide, large images and very little text"
+    },
+    {
+      "question": "Why should speakers rehearse out loud?",
+      "options": [
+        "To memorize every word",
+        "It reveals awkward transitions and helps them speak without reading",
+        "To make the talk longer"
+      ],
+      "answer": "It reveals awkward transitions and helps them speak without reading"
+    }
+  ],
+  "prompts": [
+    "Tell me about the best or worst presentation you have ever seen. What made it so?",
+    "Do you rehearse before you speak in public? How do you prepare?",
+    "How do you persuade people who disagree with you? Share an anecdote that would make a compelling start to a talk and engage your audience."
+  ]
+}

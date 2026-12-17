@@ -1,0 +1,96 @@
+{
+  "id": "b2-fake-news-spreads-fast",
+  "level": "B2",
+  "book": 1,
+  "order": 6,
+  "title": "Fake News Spreads Fast",
+  "titleAr": "الأخبار الكاذبة تنتشر بسرعة",
+  "text": "Last year, a voice message spread across WhatsApp groups in several Gulf countries. A man claimed that a famous brand of bottled water had been contaminated and that three children had died. Within hours, supermarkets reported that customers were refusing to buy the brand. The next day, the health ministry announced that the story was completely false. There had been no contamination and no deaths.\n\nThis is how rumors spread in the digital age. A researcher at a university in Qatar told me that false stories often travel faster than true ones because they are more surprising and emotional. She explained that people share them not because they are bad, but because they want to protect their friends and family.\n\nMany people never check where a story came from. In one survey, a majority of respondents admitted that they had shared a news story without reading beyond the headline. When asked why, most said that they had trusted the person who sent it.\n\nExperts say that it takes only a few seconds to verify a story. They advise asking simple questions: What is the source? Is it a credible news organization or an anonymous account? Is the same story reported anywhere else? Does the message try to make you angry or afraid? Content that is designed to mislead often uses capital letters, exclamation marks and urgent requests to \"share before it is deleted.\"\n\nThe bottled water company estimated that it had lost millions in sales. The man who recorded the message later said that he had only been repeating what a friend told him. That is exactly the problem: every forward makes a rumor look a little more true.",
+  "words": [
+    {
+      "word": "rumor",
+      "forms": [
+        "rumors"
+      ],
+      "meaningAr": "إشاعة",
+      "example": "There is a rumor that the company will close."
+    },
+    {
+      "word": "verify",
+      "forms": [
+        "verifies",
+        "verified",
+        "verifying"
+      ],
+      "meaningAr": "يتحقّق من صحة شيء",
+      "example": "Always verify information before you share it."
+    },
+    {
+      "word": "source",
+      "forms": [
+        "sources"
+      ],
+      "meaningAr": "مصدر",
+      "example": "The journalist refused to name her source."
+    },
+    {
+      "word": "mislead",
+      "forms": [
+        "misleads",
+        "misled",
+        "misleading"
+      ],
+      "meaningAr": "يضلّل",
+      "example": "The advertisement was misleading."
+    },
+    {
+      "word": "credible",
+      "forms": [],
+      "meaningAr": "موثوق؛ جدير بالتصديق",
+      "example": "We need credible evidence, not stories."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the voice message claim?",
+      "options": [
+        "A supermarket was closing",
+        "A brand of bottled water had been contaminated",
+        "The ministry had banned water"
+      ],
+      "answer": "A brand of bottled water had been contaminated"
+    },
+    {
+      "question": "According to the researcher, why do people share false stories?",
+      "options": [
+        "To make money",
+        "Because they want to protect their friends and family",
+        "Because they are bored"
+      ],
+      "answer": "Because they want to protect their friends and family"
+    },
+    {
+      "question": "Why did most survey respondents share stories without reading them?",
+      "options": [
+        "They didn't have time",
+        "They trusted the person who sent them",
+        "They thought it was a joke"
+      ],
+      "answer": "They trusted the person who sent them"
+    },
+    {
+      "question": "What did the man who recorded the message say later?",
+      "options": [
+        "He wanted to harm the company",
+        "He had only repeated what a friend told him",
+        "He was paid to do it"
+      ],
+      "answer": "He had only repeated what a friend told him"
+    }
+  ],
+  "prompts": [
+    "Have you ever received a rumor that turned out to be false? What happened?",
+    "What sources of news do you think are most credible?",
+    "How do you verify a story before you share it? Why do some people try to mislead others online?"
+  ]
+}

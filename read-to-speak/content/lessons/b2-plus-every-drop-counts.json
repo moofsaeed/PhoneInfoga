@@ -1,0 +1,96 @@
+{
+  "id": "b2-plus-every-drop-counts",
+  "level": "B2+",
+  "book": 2,
+  "order": 10,
+  "title": "Every Drop Counts",
+  "titleAr": "كل قطرة مهمة",
+  "text": "The Arabian Peninsula is one of the driest regions on Earth. Rainfall is minimal, rivers are absent, and natural freshwater is scarce. Yet Gulf cities are home to millions of people, green parks and luxury hotels with swimming pools. This apparent contradiction is made possible by one technology: desalination.\n\nThe Gulf states operate some of the largest desalination plants in the world, which remove salt from seawater to produce drinking water. In some countries, desalinated water accounts for nearly all of the domestic supply. However, desalination is energy-intensive and costly. Furthermore, the process produces brine, highly concentrated salt water, which is often discharged back into the sea, where it may harm marine life.\n\nGroundwater presents another concern. For decades, underground aquifers have been used extensively for agriculture. Some of these aquifers contain \"fossil water\" that accumulated over thousands of years and is not replenished by modern rainfall. Once depleted, it cannot be replaced within any human timescale. Saudi Arabia, recognizing this, phased out large-scale domestic wheat production in the 2010s, choosing instead to import grain.\n\nConsumption is a significant part of the problem. Average per capita water use in several Gulf countries is among the highest in the world, considerably above the global average. Historically, heavily subsidized prices have provided little incentive for households to conserve water.\n\nGovernments have consequently introduced a range of measures. These include tiered pricing, under which higher consumption is charged at higher rates; mandatory water-saving devices in new buildings; and the reuse of treated wastewater for irrigation and landscaping. Public awareness campaigns encourage residents to take shorter showers, repair leaks promptly and water gardens in the evening, when less water evaporates.\n\nTechnological innovation also offers promise. Solar-powered desalination plants are being developed to reduce energy consumption, and smart meters enable households to monitor their usage in real time.\n\nUltimately, water security in the Gulf will depend not only on producing more water but on valuing it appropriately. In a region where every liter has a considerable cost, the principle is simple: every drop counts.",
+  "words": [
+    {
+      "word": "desalination",
+      "forms": [
+        "desalinate"
+      ],
+      "meaningAr": "تحلية المياه",
+      "example": "The city gets its water from a desalination plant."
+    },
+    {
+      "word": "scarce",
+      "forms": [
+        "scarcity"
+      ],
+      "meaningAr": "نادر؛ شحيح",
+      "example": "Water is scarce in the desert."
+    },
+    {
+      "word": "aquifer",
+      "forms": [
+        "aquifers"
+      ],
+      "meaningAr": "طبقة مياه جوفية",
+      "example": "Farmers pump water from an underground aquifer."
+    },
+    {
+      "word": "conserve",
+      "forms": [
+        "conserves",
+        "conserved",
+        "conserving"
+      ],
+      "meaningAr": "يحافظ على؛ يقتصد في الاستهلاك",
+      "example": "Please conserve water during the summer."
+    },
+    {
+      "word": "consumption",
+      "forms": [
+        "consume"
+      ],
+      "meaningAr": "الاستهلاك",
+      "example": "Our electricity consumption is very high in summer."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What makes life possible in Gulf cities despite scarce freshwater?",
+      "options": [
+        "Rivers from the mountains",
+        "Desalination",
+        "Heavy rainfall in winter"
+      ],
+      "answer": "Desalination"
+    },
+    {
+      "question": "What is a problem with brine from desalination?",
+      "options": [
+        "It is used for drinking",
+        "It may harm marine life when discharged into the sea",
+        "It increases rainfall"
+      ],
+      "answer": "It may harm marine life when discharged into the sea"
+    },
+    {
+      "question": "Why did Saudi Arabia phase out large-scale wheat production?",
+      "options": [
+        "Wheat prices were too low",
+        "To protect fossil water in aquifers that cannot be replaced",
+        "Farmers preferred dates"
+      ],
+      "answer": "To protect fossil water in aquifers that cannot be replaced"
+    },
+    {
+      "question": "What is tiered pricing?",
+      "options": [
+        "Everyone pays the same price",
+        "Higher consumption is charged at higher rates",
+        "Water is free for families"
+      ],
+      "answer": "Higher consumption is charged at higher rates"
+    }
+  ],
+  "prompts": [
+    "Is water scarce where you live? Where does your drinking water come from?",
+    "What do you do to conserve water at home?",
+    "Should water be more expensive to reduce consumption? What do you think about desalination and using water from underground aquifers?"
+  ]
+}

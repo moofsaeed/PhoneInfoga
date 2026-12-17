@@ -1,0 +1,96 @@
+{
+  "id": "b1-giving-time-to-others",
+  "level": "B1",
+  "book": 1,
+  "order": 10,
+  "title": "Giving Time to Others",
+  "titleAr": "وقت تمنحه للآخرين",
+  "text": "Every Saturday morning, while most people in Muscat are still sleeping, Salim is already at work. He isn't paid for it. Salim volunteers at a food bank, a charity that collects food from supermarkets, restaurants and families, and gives it to people who need it.\n\nSalim is a bank manager, and he started volunteering three years ago. \"I wanted to do something for my community,\" he says. \"I enjoy working with numbers, but I wanted to help people directly too.\"\n\nHis job at the food bank is to sort the food that people donate. He checks the dates, puts rice, oil and tins into boxes, and helps to load the boxes into vans. Each Saturday, the volunteers prepare around four hundred boxes for families in the area.\n\nAt first, Salim's friends didn't understand. \"Why spend your only day off carrying heavy boxes?\" they asked. So one Saturday, he invited two of them to come along. Now they come every week, too.\n\nThe charity also needs money, so Salim has organized a fun run every winter. Last year, more than two thousand people took part, and they managed to raise 40,000 riyals.\n\n\"Volunteering is hard work,\" Salim says, \"but it's the most rewarding part of my week. When you see a family's face as they receive a box, you forget you're tired. I've learned to value what I have, and I've met amazing people from every part of the community.\"",
+  "words": [
+    {
+      "word": "volunteer",
+      "forms": [
+        "volunteers",
+        "volunteered",
+        "volunteering"
+      ],
+      "meaningAr": "يتطوّع؛ متطوّع",
+      "example": "I volunteer at the hospital on Fridays."
+    },
+    {
+      "word": "charity",
+      "forms": [
+        "charities"
+      ],
+      "meaningAr": "جمعية خيرية",
+      "example": "This charity helps children in poor areas."
+    },
+    {
+      "word": "donate",
+      "forms": [
+        "donates",
+        "donated",
+        "donating"
+      ],
+      "meaningAr": "يتبرّع",
+      "example": "We donated our old clothes."
+    },
+    {
+      "word": "community",
+      "forms": [
+        "communities"
+      ],
+      "meaningAr": "المجتمع المحلي؛ أهل المنطقة",
+      "example": "Our community built a new park."
+    },
+    {
+      "word": "rewarding",
+      "forms": [],
+      "meaningAr": "مُجزٍ؛ يمنح شعورًا بالرضا",
+      "example": "Teaching is a rewarding job."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the food bank do?",
+      "options": [
+        "It sells cheap food",
+        "It collects food and gives it to people who need it",
+        "It cooks meals for restaurants"
+      ],
+      "answer": "It collects food and gives it to people who need it"
+    },
+    {
+      "question": "What is Salim's job at the food bank?",
+      "options": [
+        "Driving the vans",
+        "Sorting the food people donate",
+        "Collecting money"
+      ],
+      "answer": "Sorting the food people donate"
+    },
+    {
+      "question": "What did Salim do when his friends didn't understand?",
+      "options": [
+        "He stopped telling them",
+        "He invited two of them to come along",
+        "He gave them a long speech"
+      ],
+      "answer": "He invited two of them to come along"
+    },
+    {
+      "question": "How much money did the fun run raise last year?",
+      "options": [
+        "4,000 riyals",
+        "40,000 riyals",
+        "400,000 riyals"
+      ],
+      "answer": "40,000 riyals"
+    }
+  ],
+  "prompts": [
+    "Have you ever volunteered? What did you do?",
+    "Which charity would you like to support? Would you prefer to donate money or time?",
+    "What could people do to help their community? What is the most rewarding thing you have done?"
+  ]
+}

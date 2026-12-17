@@ -1,0 +1,96 @@
+{
+  "id": "b2-hidden-cost-of-working-from-home",
+  "level": "B2",
+  "book": 1,
+  "order": 1,
+  "title": "The Hidden Cost of Working From Home",
+  "titleAr": "الثمن الخفيّ للعمل من المنزل",
+  "text": "When companies first sent their employees home, many people celebrated. No more crowded trains, no more expensive lunches, and, above all, more flexibility to organize the day around their own lives. Several years later, the picture is more complicated.\n\nResearchers have found that remote workers often put in longer hours than their office-based colleagues. Without a commute to mark the start and end of the day, the boundaries between work and private life quietly disappear. A quick email after dinner turns into an hour of work, and the laptop on the kitchen table becomes a constant reminder of unfinished tasks. Over time, this can lead to burnout, a state of physical and emotional exhaustion that is surprisingly hard to recover from.\n\nIsolation is another hidden cost. Office life is full of small, unplanned conversations: a chat by the coffee machine, a joke before a meeting. These moments seem unimportant, yet they build trust and help new employees learn how things really work. Many remote workers say they feel isolated, even when they spend all day on video calls.\n\nNone of this means that working from home is a mistake. Many people report that their productivity has actually improved, especially for tasks that require deep concentration. The key, experts suggest, is to design the day deliberately: set clear working hours, create a separate space for work, and schedule regular time with colleagues, both online and in person.",
+  "words": [
+    {
+      "word": "flexibility",
+      "forms": [
+        "flexible"
+      ],
+      "meaningAr": "المرونة",
+      "example": "This job gives me the flexibility to start work at ten."
+    },
+    {
+      "word": "boundary",
+      "forms": [
+        "boundaries"
+      ],
+      "meaningAr": "حدّ فاصل (بين شيئين)",
+      "example": "It is important to set boundaries between work and family time."
+    },
+    {
+      "word": "burnout",
+      "forms": [
+        "burned out",
+        "burnt out"
+      ],
+      "meaningAr": "الاحتراق الوظيفي؛ إنهاك شديد بسبب ضغط العمل",
+      "example": "After months of overtime, she was close to burnout."
+    },
+    {
+      "word": "isolation",
+      "forms": [
+        "isolated",
+        "isolate"
+      ],
+      "meaningAr": "العزلة",
+      "example": "Living alone in a new country can lead to isolation."
+    },
+    {
+      "word": "productivity",
+      "forms": [
+        "productive"
+      ],
+      "meaningAr": "الإنتاجية",
+      "example": "Short breaks can improve your productivity."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the text, why do remote workers often work longer hours?",
+      "options": [
+        "Their managers ask them to",
+        "There is no commute to mark the start and end of the day",
+        "They are paid by the hour"
+      ],
+      "answer": "There is no commute to mark the start and end of the day"
+    },
+    {
+      "question": "How does the passage describe burnout?",
+      "options": [
+        "A short holiday from work",
+        "Physical and emotional exhaustion",
+        "A problem with your laptop"
+      ],
+      "answer": "Physical and emotional exhaustion"
+    },
+    {
+      "question": "Why are small office conversations important?",
+      "options": [
+        "They build trust and help new employees learn",
+        "They make meetings shorter",
+        "They replace video calls"
+      ],
+      "answer": "They build trust and help new employees learn"
+    },
+    {
+      "question": "What do experts recommend?",
+      "options": [
+        "Returning to the office full-time",
+        "Designing the working day deliberately",
+        "Working only at night"
+      ],
+      "answer": "Designing the working day deliberately"
+    }
+  ],
+  "prompts": [
+    "Would you prefer to work from home or in an office? Talk about flexibility and isolation.",
+    "How do you set boundaries between your work or studies and your private life?",
+    "What helps your productivity most, and what has ever pushed you toward burnout?"
+  ]
+}

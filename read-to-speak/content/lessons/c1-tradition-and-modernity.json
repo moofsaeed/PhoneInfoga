@@ -1,0 +1,103 @@
+{
+  "id": "c1-tradition-and-modernity",
+  "level": "C1",
+  "book": 1,
+  "order": 6,
+  "title": "Tradition and Modernity",
+  "titleAr": "التقاليد والحداثة",
+  "text": "Within a single generation, the Gulf has undergone one of the most rapid transformations in modern history. Grandparents who remember pearl diving and life without electricity now have grandchildren who code apps and study abroad. Much as this progress is celebrated, it raises an enduring question: can societies modernize without losing their identity?\n\nFor many, the answer lies in selective adaptation. Traditional customs such as the majlis, where men and increasingly women gather to discuss community affairs, continue to thrive, even as their settings shift from tents to modern halls and, more recently, to group chats. Hospitality, family loyalty and respect for elders remain deeply valued. In this view, tradition and modernity need not conflict; they can coexist, each enriching the other.\n\nOthers are less optimistic. They observe that English increasingly dominates business and higher education, sometimes at the expense of Arabic. Traditional crafts, dialects and oral poetry, once passed down through generations, are disappearing as young people pursue other interests. Globalized consumer culture, critics argue, risks diluting local values until they become mere decoration, displayed at national festivals but absent from daily life.\n\nHowever much one may regret certain losses, it would be misleading to portray tradition as fixed. Customs have always evolved; ancestral practices were themselves shaped by trade, migration and contact with other cultures. Insisting that a culture remain unchanged may, paradoxically, make it less likely to survive.\n\nSeveral Gulf governments now invest heavily in heritage preservation, from restoring historic districts to teaching traditional skills in schools. Whether such efforts can preserve living culture, rather than museum displays, remains to be seen.\n\nPerhaps the healthiest approach is neither nostalgic resistance nor uncritical embrace, but conscious choice: deciding, as a society, which traditions to protect, which to reform and which to let go.",
+  "words": [
+    {
+      "word": "modernize",
+      "forms": [
+        "modernizes",
+        "modernized",
+        "modernizing",
+        "modernization"
+      ],
+      "meaningAr": "يحدّث؛ يواكب العصر",
+      "example": "The government plans to modernize the railways."
+    },
+    {
+      "word": "custom",
+      "forms": [
+        "customs"
+      ],
+      "meaningAr": "عادة؛ تقليد اجتماعي",
+      "example": "It is a local custom to serve coffee to guests."
+    },
+    {
+      "word": "coexist",
+      "forms": [
+        "coexists",
+        "coexisted",
+        "coexisting",
+        "coexistence"
+      ],
+      "meaningAr": "يتعايش",
+      "example": "Different religions coexist peacefully here."
+    },
+    {
+      "word": "ancestral",
+      "forms": [
+        "ancestor",
+        "ancestors"
+      ],
+      "meaningAr": "متوارث عن الأجداد",
+      "example": "They returned to their ancestral village."
+    },
+    {
+      "word": "dilute",
+      "forms": [
+        "dilutes",
+        "diluted",
+        "diluting"
+      ],
+      "meaningAr": "يُضعف؛ يخفّف (التركيز أو القوة)",
+      "example": "Too many rules dilute the main message."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What example of a continuing tradition does the text give?",
+      "options": [
+        "Pearl diving",
+        "The majlis",
+        "Oral poetry"
+      ],
+      "answer": "The majlis"
+    },
+    {
+      "question": "What concern do less optimistic observers raise?",
+      "options": [
+        "Arabic is spreading too fast",
+        "English increasingly dominates, and traditional crafts and dialects are disappearing",
+        "Young people refuse technology"
+      ],
+      "answer": "English increasingly dominates, and traditional crafts and dialects are disappearing"
+    },
+    {
+      "question": "What point does the writer make about tradition?",
+      "options": [
+        "It never changes",
+        "Customs have always evolved through trade, migration and contact",
+        "It should be kept in museums"
+      ],
+      "answer": "Customs have always evolved through trade, migration and contact"
+    },
+    {
+      "question": "What approach does the writer consider healthiest?",
+      "options": [
+        "Rejecting all change",
+        "Conscious choice about which traditions to protect, reform or let go",
+        "Accepting all global culture"
+      ],
+      "answer": "Conscious choice about which traditions to protect, reform or let go"
+    }
+  ],
+  "prompts": [
+    "Which traditions in your culture are most important to you?",
+    "Can tradition and modernity coexist in your society? Give an example.",
+    "Are any ancestral customs disappearing where you live? Does globalization dilute local culture, or enrich it? How should a country modernize?"
+  ]
+}

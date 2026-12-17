@@ -1,0 +1,95 @@
+{
+  "id": "b2-plus-networking-without-feeling-fake",
+  "level": "B2+",
+  "book": 1,
+  "order": 7,
+  "title": "Networking Without Feeling Fake",
+  "titleAr": "التواصل المهني دون تصنّع",
+  "text": "For many people, the word \"networking\" conjures up uncomfortable images: crowded conference rooms, forced smiles and people handing out business cards to anyone who stands still. Walking into such events, introverts in particular often feel like they are pretending to be someone else. Yet networking, done well, is simply building genuine professional relationships.\n\nIts importance is hard to overstate. Studies consistently find that a large share of jobs are filled through personal connections, many never being advertised publicly. In the Gulf, where personal relationships play a central role in business, a referral from a trusted contact can open doors that a perfect CV cannot.\n\nSo how can you network without feeling fake? First, change your goal. Instead of trying to collect as many contacts as possible, aim for a few meaningful conversations. Asking thoughtful questions and listening carefully, you will be remembered far more than if you deliver a polished speech about yourself.\n\nSecond, think about what you can offer, not only what you can get. Sharing a useful article, introducing two people who could help each other, or simply congratulating someone on a promotion are all ways of building goodwill. Relationships built on giving tend to last much longer.\n\nThird, don't underestimate the value of a mentor. Having been through similar challenges, an experienced professional can offer advice, warn you about mistakes, and sometimes recommend you for opportunities. Many successful people say that a mentor changed the direction of their career.\n\nFinally, remember to follow up. Most connections made at events are forgotten within days. A short message the next morning, mentioning something specific you discussed, turns a brief conversation into the start of a relationship.\n\nBeing approachable matters more than being impressive. Smiling, standing near the coffee rather than in a corner, and starting conversations with a simple question like \"What brought you here today?\" can make networking feel less like a performance and more like what it really is: getting to know people.",
+  "words": [
+    {
+      "word": "referral",
+      "forms": [
+        "referrals",
+        "refer"
+      ],
+      "meaningAr": "توصية؛ إحالة (من شخص يعرفك)",
+      "example": "I got the job through a referral from a friend."
+    },
+    {
+      "word": "mentor",
+      "forms": [
+        "mentors"
+      ],
+      "meaningAr": "مرشد؛ موجّه مهني",
+      "example": "My mentor helped me choose my career."
+    },
+    {
+      "word": "genuine",
+      "forms": [
+        "genuinely"
+      ],
+      "meaningAr": "حقيقي؛ صادق",
+      "example": "He showed genuine interest in my work."
+    },
+    {
+      "word": "approachable",
+      "forms": [],
+      "meaningAr": "ودود؛ يسهل التحدث إليه",
+      "example": "Our manager is very approachable."
+    },
+    {
+      "word": "follow up",
+      "forms": [
+        "follows up",
+        "followed up",
+        "following up"
+      ],
+      "meaningAr": "يتابع (بعد لقاء أو طلب)",
+      "example": "I'll follow up with an email tomorrow."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why can a referral be valuable in the Gulf?",
+      "options": [
+        "It replaces a degree",
+        "Personal relationships play a central role in business",
+        "It is required by law"
+      ],
+      "answer": "Personal relationships play a central role in business"
+    },
+    {
+      "question": "What goal does the text recommend for networking events?",
+      "options": [
+        "Collect as many contacts as possible",
+        "Aim for a few meaningful conversations",
+        "Give a polished speech"
+      ],
+      "answer": "Aim for a few meaningful conversations"
+    },
+    {
+      "question": "How can a mentor help, according to the text?",
+      "options": [
+        "By paying for your training",
+        "By offering advice, warning about mistakes and recommending you",
+        "By doing your work"
+      ],
+      "answer": "By offering advice, warning about mistakes and recommending you"
+    },
+    {
+      "question": "Why should you follow up the next morning?",
+      "options": [
+        "To ask for a job",
+        "Most connections made at events are forgotten within days",
+        "To send your CV"
+      ],
+      "answer": "Most connections made at events are forgotten within days"
+    }
+  ],
+  "prompts": [
+    "Do you enjoy networking events, or do they make you uncomfortable? Why?",
+    "Have you ever had a mentor, or got an opportunity through a referral?",
+    "How do you show genuine interest in people? What makes someone approachable, and how do you follow up after meeting someone new?"
+  ]
+}

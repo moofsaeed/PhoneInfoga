@@ -1,0 +1,96 @@
+{
+  "id": "a2-getting-ready-for-eid",
+  "level": "A2",
+  "book": 2,
+  "order": 10,
+  "title": "Getting Ready for Eid",
+  "titleAr": "الاستعداد للعيد",
+  "text": "Eid al-Fitr came last week, and our house was busy for days.\n\nThree days before Eid, my mother and my aunts started to prepare the food. They made maamoul, sweet cookies with dates inside. It is a tradition in our family: every year, all the women meet in my grandmother's kitchen and make hundreds of them. This year, I helped them for the first time.\n\nTwo days before Eid, my father took us shopping for new clothes. That is another family tradition. I chose a green dress.\n\nOn the night before Eid, we wrapped gifts for the children. Each child gets a small gift and some money, called \"eidiya\".\n\nOn the morning of Eid, we went to the prayer early. After that, we visited my grandparents. All the family was there. We ate a big breakfast, and everything was delicious.\n\nIn the afternoon, we visited our neighbors and gave them a plate of maamoul. \"Your mother's maamoul is the most delicious in the street,\" said our neighbor. I smiled. This year, some of them were mine!",
+  "words": [
+    {
+      "word": "tradition",
+      "forms": [
+        "traditions"
+      ],
+      "meaningAr": "عادة متوارثة؛ تقليد",
+      "example": "Drinking Arabic coffee with guests is an old tradition."
+    },
+    {
+      "word": "gift",
+      "forms": [
+        "gifts"
+      ],
+      "meaningAr": "هدية",
+      "example": "I bought a gift for my mother."
+    },
+    {
+      "word": "visit",
+      "forms": [
+        "visits",
+        "visited",
+        "visiting"
+      ],
+      "meaningAr": "يزور؛ زيارة",
+      "example": "We visit my uncle every Eid."
+    },
+    {
+      "word": "prepare",
+      "forms": [
+        "prepares",
+        "prepared",
+        "preparing"
+      ],
+      "meaningAr": "يُعِدّ؛ يحضّر",
+      "example": "My father prepares breakfast on Fridays."
+    },
+    {
+      "word": "delicious",
+      "forms": [],
+      "meaningAr": "لذيذ",
+      "example": "This cake is delicious!"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "When did the women start to prepare the food?",
+      "options": [
+        "One day before Eid",
+        "Three days before Eid",
+        "On the morning of Eid"
+      ],
+      "answer": "Three days before Eid"
+    },
+    {
+      "question": "What is maamoul?",
+      "options": [
+        "A kind of bread",
+        "Sweet cookies with dates inside",
+        "A special Eid dress"
+      ],
+      "answer": "Sweet cookies with dates inside"
+    },
+    {
+      "question": "What is \"eidiya\"?",
+      "options": [
+        "A family breakfast",
+        "A small gift of money for children",
+        "A plate of cookies"
+      ],
+      "answer": "A small gift of money for children"
+    },
+    {
+      "question": "What did the family give their neighbors?",
+      "options": [
+        "New clothes",
+        "Money",
+        "A plate of maamoul"
+      ],
+      "answer": "A plate of maamoul"
+    }
+  ],
+  "prompts": [
+    "How does your family prepare for Eid?",
+    "Tell me about a tradition in your family. Who started it?",
+    "What gift did you give or get last Eid? Who did you visit, and what delicious food did you eat?"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "a2-feeling-sick",
+  "level": "A2",
+  "book": 1,
+  "order": 8,
+  "title": "Feeling Sick",
+  "titleAr": "أشعر بالمرض",
+  "text": "On Monday morning, Noura woke up with a headache and a sore throat. By the afternoon, she had a fever and a bad cough. She felt terrible.\n\nShe didn't want to see a doctor for a cold, so she went to the pharmacy near her apartment. The pharmacist listened to her and asked some questions.\n\n\"You have a cold,\" he said. \"You should take this medicine three times a day, after food. You should drink a lot of water and warm drinks, like tea with honey. And you should rest at home for two or three days.\"\n\n\"Can I go to work tomorrow?\" Noura asked.\n\n\"No, you shouldn't go to work with a fever,\" said the pharmacist. \"You need rest, and your colleagues don't want your cold!\"\n\nNoura went home, took her medicine and went to bed early. She rested for two days and drank lots of tea. On Thursday, the fever was gone, and the cough was much better. She went back to work feeling well again.",
+  "words": [
+    {
+      "word": "fever",
+      "forms": [
+        "fevers"
+      ],
+      "meaningAr": "حُمّى؛ ارتفاع درجة حرارة الجسم",
+      "example": "My son has a fever, so he is at home today."
+    },
+    {
+      "word": "cough",
+      "forms": [
+        "coughs",
+        "coughed",
+        "coughing"
+      ],
+      "meaningAr": "سُعال؛ يسعل",
+      "example": "This cough keeps me awake at night."
+    },
+    {
+      "word": "medicine",
+      "forms": [
+        "medicines"
+      ],
+      "meaningAr": "دواء",
+      "example": "Take this medicine after dinner."
+    },
+    {
+      "word": "rest",
+      "forms": [
+        "rests",
+        "rested",
+        "resting"
+      ],
+      "meaningAr": "يرتاح؛ راحة",
+      "example": "You should rest for a few days."
+    },
+    {
+      "word": "pharmacy",
+      "forms": [
+        "pharmacies"
+      ],
+      "meaningAr": "صيدلية",
+      "example": "Is there a pharmacy near here?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Noura go to the pharmacy, not to a doctor?",
+      "options": [
+        "The doctor was closed",
+        "She only had a cold",
+        "The pharmacy was cheaper"
+      ],
+      "answer": "She only had a cold"
+    },
+    {
+      "question": "How often should she take the medicine?",
+      "options": [
+        "Once a day",
+        "Twice a day",
+        "Three times a day"
+      ],
+      "answer": "Three times a day"
+    },
+    {
+      "question": "What did the pharmacist say about going to work?",
+      "options": [
+        "She can go to work",
+        "She shouldn't go to work with a fever",
+        "She should work at night"
+      ],
+      "answer": "She shouldn't go to work with a fever"
+    },
+    {
+      "question": "When was the fever gone?",
+      "options": [
+        "On Tuesday",
+        "On Wednesday",
+        "On Thursday"
+      ],
+      "answer": "On Thursday"
+    }
+  ],
+  "prompts": [
+    "What should you do when you have a fever or a cough?",
+    "When did you last go to a pharmacy? What medicine did you buy?",
+    "How do you rest when you are sick? What do you eat and drink?"
+  ]
+}

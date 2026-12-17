@@ -1,0 +1,96 @@
+{
+  "id": "b2-raising-children-in-a-digital-world",
+  "level": "B2",
+  "book": 2,
+  "order": 3,
+  "title": "Raising Children in a Digital World",
+  "titleAr": "تربية الأطفال في عالم رقمي",
+  "text": "\"I wish I had never given my son a tablet,\" says Asma, a mother of three in Kuwait. Her eldest, Yousef, received his first tablet at the age of four. By seven, he was spending up to six hours a day on it and had tantrums whenever it was taken away. \"If only someone had warned me how hard it would be to take it back.\"\n\nAsma's experience is common. Many parents in the Gulf give children gadgets at a young age, partly to keep them busy, partly because everyone else does. Doctors, however, recommend no screen time at all for children under two, apart from video calls with family, and no more than one hour a day for children aged two to five.\n\nThe concerns are not only about time. Young children who spend long hours on screens may have delayed speech, poorer sleep and less physical activity. Older children face risks such as inappropriate content, online bullying and contact with strangers.\n\nAt the same time, technology is part of modern upbringing, and banning it completely is unrealistic. Experts suggest that parents supervise children's screen use closely, especially online games and social media, and set clear limits that the whole family follows. Screens should stay out of bedrooms at night, and meals should be screen-free.\n\nMany parents also wish that they themselves used phones less. Children copy what they see, and a parent who scrolls through dinner sends a powerful message.\n\nAsma now has a family rule: one hour of screens on school days, and none after seven. \"Yousef complained for weeks,\" she says. \"But now he reads, plays outside and talks to us more. He's more mature, too. I only wish we'd started sooner.\"",
+  "words": [
+    {
+      "word": "supervise",
+      "forms": [
+        "supervises",
+        "supervised",
+        "supervising",
+        "supervision"
+      ],
+      "meaningAr": "يشرف على؛ يراقب",
+      "example": "Teachers supervise the children during break."
+    },
+    {
+      "word": "limit",
+      "forms": [
+        "limits",
+        "limited"
+      ],
+      "meaningAr": "حدّ؛ يحدّ من",
+      "example": "There is a limit of two bags per passenger."
+    },
+    {
+      "word": "gadget",
+      "forms": [
+        "gadgets"
+      ],
+      "meaningAr": "جهاز إلكتروني صغير",
+      "example": "My brother loves the latest gadgets."
+    },
+    {
+      "word": "upbringing",
+      "forms": [],
+      "meaningAr": "التنشئة؛ التربية",
+      "example": "She had a strict upbringing."
+    },
+    {
+      "word": "mature",
+      "forms": [
+        "maturity"
+      ],
+      "meaningAr": "ناضج",
+      "example": "He is very mature for his age."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does Asma wish?",
+      "options": [
+        "That she had bought a better tablet",
+        "That she had never given her son a tablet",
+        "That she had more children"
+      ],
+      "answer": "That she had never given her son a tablet"
+    },
+    {
+      "question": "What do doctors recommend for children under two?",
+      "options": [
+        "One hour a day",
+        "No screen time, apart from video calls with family",
+        "Only educational apps"
+      ],
+      "answer": "No screen time, apart from video calls with family"
+    },
+    {
+      "question": "What do experts say about banning technology completely?",
+      "options": [
+        "It is the best solution",
+        "It is unrealistic",
+        "It is required by law"
+      ],
+      "answer": "It is unrealistic"
+    },
+    {
+      "question": "What is Asma's family rule now?",
+      "options": [
+        "No screens at all",
+        "One hour on school days and none after seven",
+        "Screens only at weekends"
+      ],
+      "answer": "One hour on school days and none after seven"
+    }
+  ],
+  "prompts": [
+    "At what age should children get their own gadgets, in your opinion?",
+    "How do parents in your community supervise children's screen time? What limits make sense?",
+    "What part of your own upbringing would you repeat with your children? What do you wish your parents had done differently?"
+  ]
+}

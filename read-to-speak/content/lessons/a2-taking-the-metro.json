@@ -1,0 +1,92 @@
+{
+  "id": "a2-taking-the-metro",
+  "level": "A2",
+  "book": 2,
+  "order": 9,
+  "title": "Taking the Metro",
+  "titleAr": "ركوب المترو",
+  "text": "Last month, Ibrahim visited Dubai for the first time. On his second day, he took the metro to the Dubai Mall. His friend Waleed asked him about it.\n\n\"How did you buy a ticket?\" asked Waleed.\n\n\"I bought a ticket from a machine at the station. It was easy.\"\n\n\"Which station did you start from?\"\n\n\"I started from the station near my hotel. I went down to the platform and waited for three minutes.\"\n\n\"Was the train crowded?\"\n\n\"Yes, very! It was eight in the morning, and everyone was going to work. I stood next to the door with my bag. One kind passenger gave her seat to an old man.\"\n\n\"Did you get lost?\"\n\n\"Almost! I got off at the wrong station. Then I crossed to the other platform and took the train back. The second time, I listened carefully to the names of the stations.\"\n\n\"Did you like it?\"\n\n\"I loved it. It's fast, clean and cheap. Next time, I'm going to travel after nine, when it isn't so crowded and the passengers can sit down!\"",
+  "words": [
+    {
+      "word": "ticket",
+      "forms": [
+        "tickets"
+      ],
+      "meaningAr": "تذكرة",
+      "example": "I bought a ticket for the train."
+    },
+    {
+      "word": "station",
+      "forms": [
+        "stations"
+      ],
+      "meaningAr": "محطة",
+      "example": "The station is five minutes from my house."
+    },
+    {
+      "word": "crowded",
+      "forms": [],
+      "meaningAr": "مزدحم",
+      "example": "The mall is very crowded on weekends."
+    },
+    {
+      "word": "platform",
+      "forms": [
+        "platforms"
+      ],
+      "meaningAr": "رصيف المحطة",
+      "example": "The train to the airport leaves from platform 2."
+    },
+    {
+      "word": "passenger",
+      "forms": [
+        "passengers"
+      ],
+      "meaningAr": "راكب",
+      "example": "The bus had forty passengers."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where did Ibrahim go by metro?",
+      "options": [
+        "To the airport",
+        "To the Dubai Mall",
+        "To his hotel"
+      ],
+      "answer": "To the Dubai Mall"
+    },
+    {
+      "question": "Where did he buy his ticket?",
+      "options": [
+        "On the train",
+        "From a machine at the station",
+        "At his hotel"
+      ],
+      "answer": "From a machine at the station"
+    },
+    {
+      "question": "Why was the train crowded?",
+      "options": [
+        "There was a football match",
+        "Everyone was going to work",
+        "Only one train was working"
+      ],
+      "answer": "Everyone was going to work"
+    },
+    {
+      "question": "What mistake did Ibrahim make?",
+      "options": [
+        "He bought the wrong ticket",
+        "He got off at the wrong station",
+        "He lost his bag"
+      ],
+      "answer": "He got off at the wrong station"
+    }
+  ],
+  "prompts": [
+    "Did you ever take a metro or a train? Was it crowded?",
+    "How do you buy a ticket for the bus or the train in your city?",
+    "Tell me about a time you waited on a platform or at a station. What did the other passengers do?"
+  ]
+}

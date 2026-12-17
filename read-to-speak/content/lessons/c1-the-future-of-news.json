@@ -1,0 +1,93 @@
+{
+  "id": "c1-the-future-of-news",
+  "level": "C1",
+  "book": 2,
+  "order": 8,
+  "title": "The Future of News",
+  "titleAr": "مستقبل الأخبار",
+  "text": "Twenty years ago, most people received their news from a newspaper, a television bulletin or the radio. Today, many encounter it through social media feeds, messaging apps and short videos, often without visiting a news organization at all. This transformation has brought unprecedented access to information, but it has also placed professional journalism under severe financial strain.\n\nThe traditional business model relied on advertising and subscriptions. As advertising migrated to online platforms, which capture the majority of digital advertising revenue, many newspapers closed or cut staff dramatically. In response, numerous publications have introduced a paywall, requiring readers to pay for access. Some have succeeded; major international titles now have millions of digital subscribers. Smaller and local outlets, however, have struggled, leaving some regions with little or no local reporting.\n\nFinancial pressure has also affected content. Publications dependent on advertising revenue may be tempted to prioritize clickbait, sensational headlines designed to maximize clicks, over careful reporting. Public trust in the media has declined in many countries, partly because audiences increasingly perceive outlets as partisan rather than impartial.\n\nWhat might the future hold? Several developments seem likely. Subscription and membership models will probably continue to expand, though they risk creating a divide between those who can afford quality journalism and those who cannot. Artificial intelligence may automate routine reporting, such as financial results, potentially freeing journalists for investigative work, but also raising concerns about accuracy and misinformation. Some foresee greater public or philanthropic funding for journalism, treated as a public good.\n\nWhatever form it takes, independent journalism will likely remain essential. Without professional reporters willing to investigate powerful institutions, scrutiny of governments and corporations would diminish considerably. The question is not whether societies need journalism, but whether they are prepared to pay for it.",
+  "words": [
+    {
+      "word": "journalism",
+      "forms": [
+        "journalist",
+        "journalists"
+      ],
+      "meaningAr": "الصحافة",
+      "example": "She studied journalism at university."
+    },
+    {
+      "word": "paywall",
+      "forms": [
+        "paywalls"
+      ],
+      "meaningAr": "جدار دفع (محتوى يتطلب اشتراكًا)",
+      "example": "The article is behind a paywall."
+    },
+    {
+      "word": "clickbait",
+      "forms": [],
+      "meaningAr": "عناوين مضلّلة لجذب النقرات",
+      "example": "I never click on clickbait headlines."
+    },
+    {
+      "word": "impartial",
+      "forms": [
+        "impartiality"
+      ],
+      "meaningAr": "محايد؛ غير منحاز",
+      "example": "A judge must be impartial."
+    },
+    {
+      "word": "scrutiny",
+      "forms": [
+        "scrutinize"
+      ],
+      "meaningAr": "التدقيق؛ الفحص الدقيق",
+      "example": "The minister's decisions are under public scrutiny."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did many newspapers close or cut staff?",
+      "options": [
+        "People stopped reading",
+        "Advertising migrated to online platforms",
+        "Paper became too expensive"
+      ],
+      "answer": "Advertising migrated to online platforms"
+    },
+    {
+      "question": "What problem have smaller and local outlets faced?",
+      "options": [
+        "Too many subscribers",
+        "They have struggled, leaving some regions with little local reporting",
+        "They were banned"
+      ],
+      "answer": "They have struggled, leaving some regions with little local reporting"
+    },
+    {
+      "question": "Why has public trust in the media declined, partly?",
+      "options": [
+        "News became too expensive",
+        "Audiences perceive outlets as partisan rather than impartial",
+        "There is too much local news"
+      ],
+      "answer": "Audiences perceive outlets as partisan rather than impartial"
+    },
+    {
+      "question": "What concern does AI raise for journalism?",
+      "options": [
+        "It is too slow",
+        "Concerns about accuracy and misinformation",
+        "It will make news free"
+      ],
+      "answer": "Concerns about accuracy and misinformation"
+    }
+  ],
+  "prompts": [
+    "Where do you usually get your news? Do you trust it?",
+    "Would you pay to read news behind a paywall? Why or why not?",
+    "How can you recognize clickbait? Is it possible for journalism to be completely impartial, and who should keep powerful institutions under scrutiny?"
+  ]
+}

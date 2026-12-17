@@ -1,0 +1,98 @@
+{
+  "id": "a2-my-new-smartphone",
+  "level": "A2",
+  "book": 1,
+  "order": 10,
+  "title": "My New Smartphone",
+  "titleAr": "هاتفي الذكي الجديد",
+  "text": "Ahmed is sixty-five years old. Last month, his grandchildren gave him a new smartphone for his birthday. At first, he couldn't do anything with it. The screen was very big, and there were no buttons!\n\nHis granddaughter, Jana, taught him every weekend. First, she showed him how to charge the phone every night. Then she helped him choose a strong password. \"Don't tell anyone your password, Grandpa,\" she said.\n\nNow Ahmed can do a lot of things. He can send a message to his family group every morning. He can make video calls to his son in Canada and see his face on the screen. He can download apps, too. Last week, he downloaded an app with Quran recitations and another app for the weather.\n\nThere are still some things he can't do. He can't remember where the camera is, and he sometimes sends a message to the wrong person. But he is learning fast.\n\n\"I can't believe I lived without it,\" he says. \"But please don't call me at night. I charge it in the kitchen!\"",
+  "words": [
+    {
+      "word": "charge",
+      "forms": [
+        "charges",
+        "charged",
+        "charging"
+      ],
+      "meaningAr": "يشحن (البطارية)",
+      "example": "I charge my phone every night."
+    },
+    {
+      "word": "download",
+      "forms": [
+        "downloads",
+        "downloaded",
+        "downloading"
+      ],
+      "meaningAr": "يُنزّل؛ يحمّل (تطبيقًا أو ملفًا)",
+      "example": "You can download the app for free."
+    },
+    {
+      "word": "screen",
+      "forms": [
+        "screens"
+      ],
+      "meaningAr": "شاشة",
+      "example": "The screen on this phone is very clear."
+    },
+    {
+      "word": "message",
+      "forms": [
+        "messages"
+      ],
+      "meaningAr": "رسالة",
+      "example": "I sent you a message this morning."
+    },
+    {
+      "word": "password",
+      "forms": [
+        "passwords"
+      ],
+      "meaningAr": "كلمة المرور",
+      "example": "Choose a strong password."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Who gave Ahmed the smartphone?",
+      "options": [
+        "His son",
+        "His grandchildren",
+        "His wife"
+      ],
+      "answer": "His grandchildren"
+    },
+    {
+      "question": "What did Jana tell him about his password?",
+      "options": [
+        "Write it on paper",
+        "Don't tell anyone",
+        "Change it every day"
+      ],
+      "answer": "Don't tell anyone"
+    },
+    {
+      "question": "Which apps did Ahmed download last week?",
+      "options": [
+        "A game and a camera app",
+        "A Quran app and a weather app",
+        "A shopping app"
+      ],
+      "answer": "A Quran app and a weather app"
+    },
+    {
+      "question": "Why shouldn't people call him at night?",
+      "options": [
+        "He sleeps early",
+        "His phone is charging in the kitchen",
+        "His phone is broken"
+      ],
+      "answer": "His phone is charging in the kitchen"
+    }
+  ],
+  "prompts": [
+    "What can you do with your phone, and what can't you do?",
+    "How often do you charge your phone? Which apps did you download recently?",
+    "Who do you send a message to every day? How do you choose a good password?"
+  ]
+}

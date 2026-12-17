@@ -1,0 +1,95 @@
+{
+  "id": "b2-plus-know-your-rights-as-a-consumer",
+  "level": "B2+",
+  "book": 1,
+  "order": 9,
+  "title": "Know Your Rights as a Consumer",
+  "titleAr": "اعرف حقوقك كمستهلك",
+  "text": "When Fatima's new washing machine stopped working after three weeks, the shop told her that repairs were not covered because she had not registered the warranty online. She was about to pay for the repair herself when a friend suggested she contact the consumer protection department. Within a week, the machine had been replaced free of charge.\n\nFatima's story illustrates a common problem: many consumers are unaware of the rights they are entitled to. Across the Gulf, consumer protection laws have been strengthened considerably in recent years. In Saudi Arabia, the UAE and other states, consumers are entitled to receive products that match their description, to be given clear prices including all fees, and to be offered a repair, replacement or refund when goods are defective.\n\nUnder many of these laws, sellers are held liable for defects that existed at the time of sale, regardless of what is written on store receipts. A notice stating \"No refunds or exchanges\" may not, in fact, be legally enforceable if the product turns out to be faulty. Similarly, a clause in a contract that removes a consumer's basic rights may be considered invalid.\n\nOnline shopping has created new challenges. Consumers should be informed of the seller's identity, the total cost and the delivery time before payment is made. Some sellers exploit a loophole by registering their businesses abroad, which can make complaints more difficult. Shoppers are therefore advised to buy from well-known, locally registered platforms where possible.\n\nIf a problem arises, experts recommend the following steps. First, keep all receipts, emails and photographs. Second, contact the seller in writing and state clearly what you want. If the seller refuses, a formal claim can be submitted to the consumer protection authority, often through an app or website, and in many cases the matter is resolved without going to court.\n\nAs one official in Riyadh put it, \"A law only protects people who know it exists. An informed consumer is the best protection against unfair business practices.\"",
+  "words": [
+    {
+      "word": "entitle",
+      "forms": [
+        "entitles",
+        "entitled"
+      ],
+      "meaningAr": "يمنح الحق في",
+      "example": "This ticket entitles you to a free drink."
+    },
+    {
+      "word": "liable",
+      "forms": [
+        "liability"
+      ],
+      "meaningAr": "مسؤول قانونيًّا",
+      "example": "The company is liable for any damage."
+    },
+    {
+      "word": "clause",
+      "forms": [
+        "clauses"
+      ],
+      "meaningAr": "بند (في عقد)",
+      "example": "Read every clause before you sign the contract."
+    },
+    {
+      "word": "loophole",
+      "forms": [
+        "loopholes"
+      ],
+      "meaningAr": "ثغرة (قانونية)",
+      "example": "They used a loophole to avoid paying taxes."
+    },
+    {
+      "word": "claim",
+      "forms": [
+        "claims"
+      ],
+      "meaningAr": "مطالبة رسمية؛ شكوى رسمية",
+      "example": "She made an insurance claim after the accident."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the shop tell Fatima at first?",
+      "options": [
+        "The machine would be replaced",
+        "Repairs were not covered because she had not registered the warranty",
+        "She had broken it herself"
+      ],
+      "answer": "Repairs were not covered because she had not registered the warranty"
+    },
+    {
+      "question": "What are consumers entitled to when goods are defective?",
+      "options": [
+        "Only a repair",
+        "A repair, replacement or refund",
+        "Nothing, if the receipt says \"no refunds\""
+      ],
+      "answer": "A repair, replacement or refund"
+    },
+    {
+      "question": "What loophole do some online sellers use?",
+      "options": [
+        "Very low prices",
+        "Registering their businesses abroad",
+        "Selling without photos"
+      ],
+      "answer": "Registering their businesses abroad"
+    },
+    {
+      "question": "What is the first step experts recommend if a problem arises?",
+      "options": [
+        "Go to court",
+        "Keep all receipts, emails and photographs",
+        "Post a review online"
+      ],
+      "answer": "Keep all receipts, emails and photographs"
+    }
+  ],
+  "prompts": [
+    "Have you ever had a problem with a product or service? What did you do?",
+    "Did you know what you are entitled to as a consumer before reading this? Who is liable when a product is faulty?",
+    "Do you read every clause before you sign a contract? Have you ever made a claim or found a loophole in a rule?"
+  ]
+}

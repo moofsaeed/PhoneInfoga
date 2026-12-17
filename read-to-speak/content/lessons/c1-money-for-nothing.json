@@ -1,0 +1,93 @@
+{
+  "id": "c1-money-for-nothing",
+  "level": "C1",
+  "book": 1,
+  "order": 4,
+  "title": "Money for Nothing?",
+  "titleAr": "مال دون مقابل؟",
+  "text": "Imagine receiving a fixed sum from the government every month, regardless of whether you work, how much you earn or what you do with it. This is the essence of universal basic income (UBI), an idea that has moved from the fringes of economic debate into serious policy discussion.\n\nSupporters argue that UBI would simplify complex welfare systems, which often require applicants to prove their poverty through humiliating bureaucratic processes. Because payments are unconditional, no one would be excluded through administrative errors. Advocates also suggest that UBI would provide a safety net in an economy increasingly shaped by automation, where many jobs may disappear.\n\nCritics raise two principal objections. The first is cost. Were every adult to receive even a modest income, the expense would be enormous, requiring substantial tax increases or cuts to other services. The second concerns incentive: if people received money without working, would they stop working altogether?\n\nExperiments offer partial answers. In Finland, a two-year trial gave unemployed participants a monthly payment with no conditions. Employment effects were small, but participants reported significantly lower stress and greater trust in institutions. Similar trials in Kenya, India and the United States found that recipients generally spent money on food, education and small businesses, rather than wasting it, and that most continued to work.\n\nNevertheless, no country has yet implemented UBI at a national scale. Had governments the resources to do so, they would still face questions about fairness: should a millionaire receive the same payment as a struggling single mother? Some propose a targeted alternative, redistributing resources only to those below a certain income.\n\nPerhaps UBI's greatest contribution, so far, has been to force a fundamental question: what do we owe one another in an economy that no longer guarantees work?",
+  "words": [
+    {
+      "word": "welfare",
+      "forms": [],
+      "meaningAr": "الرعاية الاجتماعية؛ الإعانات الحكومية",
+      "example": "The welfare system supports families in need."
+    },
+    {
+      "word": "incentive",
+      "forms": [
+        "incentives"
+      ],
+      "meaningAr": "حافز",
+      "example": "Lower taxes give companies an incentive to invest."
+    },
+    {
+      "word": "redistribute",
+      "forms": [
+        "redistributes",
+        "redistributed",
+        "redistributing",
+        "redistribution"
+      ],
+      "meaningAr": "يعيد توزيع (الثروة أو الموارد)",
+      "example": "Taxes are used to redistribute wealth."
+    },
+    {
+      "word": "unconditional",
+      "forms": [],
+      "meaningAr": "غير مشروط",
+      "example": "Her parents' love was unconditional."
+    },
+    {
+      "word": "safety net",
+      "forms": [
+        "safety nets"
+      ],
+      "meaningAr": "شبكة أمان (حماية اجتماعية)",
+      "example": "Unemployment benefits act as a safety net."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why would UBI simplify welfare, according to supporters?",
+      "options": [
+        "It is cheaper to print money",
+        "Payments are unconditional, so no one has to prove poverty",
+        "Only workers would receive it"
+      ],
+      "answer": "Payments are unconditional, so no one has to prove poverty"
+    },
+    {
+      "question": "What are the two principal objections?",
+      "options": [
+        "Inflation and crime",
+        "Cost and the incentive to work",
+        "Privacy and fraud"
+      ],
+      "answer": "Cost and the incentive to work"
+    },
+    {
+      "question": "What did the Finnish trial find?",
+      "options": [
+        "Many participants stopped working",
+        "Small employment effects but lower stress and greater trust",
+        "Participants spent money unwisely"
+      ],
+      "answer": "Small employment effects but lower stress and greater trust"
+    },
+    {
+      "question": "What alternative do some propose?",
+      "options": [
+        "Paying everyone more",
+        "A targeted payment only for those below a certain income",
+        "Abolishing welfare"
+      ],
+      "answer": "A targeted payment only for those below a certain income"
+    }
+  ],
+  "prompts": [
+    "Would you support a universal basic income in your country? Why or why not?",
+    "Should welfare payments be unconditional, or should they come with requirements?",
+    "Would UBI reduce people's incentive to work? Is it fair to redistribute wealth to create a safety net for everyone?"
+  ]
+}

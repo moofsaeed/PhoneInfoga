@@ -1,0 +1,95 @@
+{
+  "id": "b1-plus-buying-a-used-car",
+  "level": "B1+",
+  "book": 1,
+  "order": 2,
+  "title": "Buying a Used Car",
+  "titleAr": "شراء سيارة مستعملة",
+  "text": "When Tariq decided to buy his first car, he knew he couldn't afford a new one. So he started looking at used cars online, and soon found a white SUV that looked perfect. It was only five years old and much cheaper than similar cars.\n\n\"There must be something wrong with it,\" said his older brother, Majed, who had been buying and selling cars for years. \"A car this cheap can't be in good condition. Let's go and inspect it together.\"\n\nThe dealer was friendly and kept saying the car was very reliable. But Majed looked carefully. The mileage on the dashboard said sixty thousand kilometers, but the seats and the steering wheel were badly worn. \"This car might have more kilometers than it shows,\" he whispered. \"Someone may have changed the mileage.\"\n\nMajed also noticed that the paint on one door was slightly different from the rest of the car. \"It must have been in an accident,\" he said. When they asked the dealer for the car's history report, he suddenly became less friendly and said he couldn't find it.\n\nThey walked away. A week later, Tariq found another car from a bigger dealer. It was more expensive, but it came with a full history report and a two-year warranty. A mechanic inspected it and said it was in excellent condition.\n\n\"Paying a little more for a reliable car with a warranty can save you a lot of money later,\" says Majed. \"A cheap car might turn out to be the most expensive one.\"",
+  "words": [
+    {
+      "word": "mileage",
+      "forms": [],
+      "meaningAr": "عدد الكيلومترات التي قطعتها السيارة",
+      "example": "The car has very low mileage."
+    },
+    {
+      "word": "dealer",
+      "forms": [
+        "dealers"
+      ],
+      "meaningAr": "تاجر (سيارات مثلًا)",
+      "example": "We bought the car from a dealer in Jeddah."
+    },
+    {
+      "word": "warranty",
+      "forms": [
+        "warranties"
+      ],
+      "meaningAr": "ضمان",
+      "example": "The laptop has a one-year warranty."
+    },
+    {
+      "word": "inspect",
+      "forms": [
+        "inspects",
+        "inspected",
+        "inspecting",
+        "inspection"
+      ],
+      "meaningAr": "يفحص بدقة",
+      "example": "The mechanic inspected the engine."
+    },
+    {
+      "word": "reliable",
+      "forms": [
+        "reliability"
+      ],
+      "meaningAr": "يُعتمد عليه؛ موثوق",
+      "example": "I need a reliable car for my long commute."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why was Majed suspicious of the first car?",
+      "options": [
+        "It was too old",
+        "It was much cheaper than similar cars",
+        "The dealer was rude"
+      ],
+      "answer": "It was much cheaper than similar cars"
+    },
+    {
+      "question": "What made Majed think the mileage was wrong?",
+      "options": [
+        "The engine was noisy",
+        "The seats and steering wheel were badly worn",
+        "The dashboard was broken"
+      ],
+      "answer": "The seats and steering wheel were badly worn"
+    },
+    {
+      "question": "What did the different paint on one door suggest?",
+      "options": [
+        "The car was new",
+        "The car had been in an accident",
+        "The dealer had repainted it for sale"
+      ],
+      "answer": "The car had been in an accident"
+    },
+    {
+      "question": "What came with the second car?",
+      "options": [
+        "A free service",
+        "A history report and a two-year warranty",
+        "A lower price"
+      ],
+      "answer": "A history report and a two-year warranty"
+    }
+  ],
+  "prompts": [
+    "Have you ever bought a used car or another used item? What did you inspect before buying it?",
+    "Do you trust car dealers? How can you tell if a seller is reliable?",
+    "Is a warranty important to you when you buy something expensive? Why? How much mileage is too much for a used car?"
+  ]
+}

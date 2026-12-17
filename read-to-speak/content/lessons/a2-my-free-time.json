@@ -1,0 +1,100 @@
+{
+  "id": "a2-my-free-time",
+  "level": "A2",
+  "book": 2,
+  "order": 8,
+  "title": "My Free Time",
+  "titleAr": "وقت فراغي",
+  "text": "Everyone in the Al-Mansour family has a different hobby.\n\nFatima, the mother, loves painting. Every Saturday morning, she sits on the balcony and paints flowers, the sea or old houses. Last year, she painted a picture of the family home, and now it is in the living room.\n\nHer husband, Hamad, enjoys working in the garden. He grows tomatoes, mint and lemons. In the evening, after work, he likes watering the plants and sitting under the lemon tree with a cup of tea.\n\nTheir son, Ziyad, is fourteen. He collects coins from different countries. He has more than three hundred coins in a big blue box. His favorite coin is from Japan, a gift from his uncle.\n\nTheir daughter, Dana, is eleven, and she doesn't like sitting at home. Her hobby is horse riding. She rides every Friday at a club outside the city.\n\nOn Friday evenings, they all meet in the garden for dinner. They talk about their week, and everybody enjoys the vegetables that Hamad grew himself.",
+  "words": [
+    {
+      "word": "hobby",
+      "forms": [
+        "hobbies"
+      ],
+      "meaningAr": "هواية",
+      "example": "My hobby is reading."
+    },
+    {
+      "word": "paint",
+      "forms": [
+        "paints",
+        "painted",
+        "painting"
+      ],
+      "meaningAr": "يرسم بالألوان؛ يدهن",
+      "example": "She paints pictures of the desert."
+    },
+    {
+      "word": "collect",
+      "forms": [
+        "collects",
+        "collected",
+        "collecting"
+      ],
+      "meaningAr": "يجمع (أشياء كهواية)",
+      "example": "My brother collects old stamps."
+    },
+    {
+      "word": "garden",
+      "forms": [
+        "gardens"
+      ],
+      "meaningAr": "حديقة منزلية",
+      "example": "We have a small garden behind the house."
+    },
+    {
+      "word": "enjoy",
+      "forms": [
+        "enjoys",
+        "enjoyed",
+        "enjoying"
+      ],
+      "meaningAr": "يستمتع بـ",
+      "example": "I enjoy cooking for my friends."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where is Fatima's painting of the family home now?",
+      "options": [
+        "On the balcony",
+        "In the living room",
+        "In Ziyad's room"
+      ],
+      "answer": "In the living room"
+    },
+    {
+      "question": "What does Hamad grow in the garden?",
+      "options": [
+        "Roses and dates",
+        "Tomatoes, mint and lemons",
+        "Oranges and apples"
+      ],
+      "answer": "Tomatoes, mint and lemons"
+    },
+    {
+      "question": "Where is Ziyad's favorite coin from?",
+      "options": [
+        "China",
+        "Japan",
+        "Egypt"
+      ],
+      "answer": "Japan"
+    },
+    {
+      "question": "What is Dana's hobby?",
+      "options": [
+        "Painting",
+        "Collecting coins",
+        "Horse riding"
+      ],
+      "answer": "Horse riding"
+    }
+  ],
+  "prompts": [
+    "What is your hobby? How much time do you spend on it?",
+    "Do you collect anything, or did you collect something when you were a child?",
+    "Do you enjoy working in a garden, painting or cooking? Why?"
+  ]
+}

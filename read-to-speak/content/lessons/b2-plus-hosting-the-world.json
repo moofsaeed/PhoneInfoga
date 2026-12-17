@@ -1,0 +1,98 @@
+{
+  "id": "b2-plus-hosting-the-world",
+  "level": "B2+",
+  "book": 2,
+  "order": 3,
+  "title": "Hosting the World",
+  "titleAr": "استضافة العالم",
+  "text": "When Qatar was awarded the 2022 FIFA World Cup, many observers doubted that a small desert country could host one of the world's largest sporting events. Twelve years and an estimated two hundred billion dollars later, more than a million visitors arrived in Doha, and the tournament was widely praised for its atmosphere, short travel distances between stadiums and dramatic final. Looking back, was it worth it?\n\nSupporters argue that the benefits went far beyond football. Qatar built a new metro system, expanded its airport and upgraded roads and hotels, infrastructure that might otherwise have taken decades to complete. The tournament boosted the country's international profile and may have attracted investment and tourists who would never have considered visiting before. For many Arab fans, it was also a moment of pride: the first World Cup held in the Arab world.\n\nCritics, however, raise difficult questions. The working conditions of migrant laborers who built the stadiums attracted strong international criticism, and Qatar introduced labor reforms in response. Economists also point out that hosting major events rarely pays for itself directly. Several previous hosts were left with expensive venues that were hardly used after the event; some stadiums in Brazil and South Africa must have cost more to maintain than they ever earned.\n\nQatar appears to have learned from these examples. One stadium was built from shipping containers and designed to be dismantled after the tournament, and several others were designed to have their seating capacity reduced, with surplus seats intended for sports facilities elsewhere.\n\nThe true legacy of a tournament may take years to assess. Saudi Arabia, which will host the World Cup in 2034, will be watching closely. Its plans include new stadiums and major transport projects.\n\nUltimately, the success of hosting the world depends less on the weeks of the event than on what remains afterwards. Spectators go home, but residents live with the venues, the debts and the opportunities for decades. As one Qatari economist put it, \"The final whistle is only the beginning of the story.\"",
+  "words": [
+    {
+      "word": "host",
+      "forms": [
+        "hosts",
+        "hosted",
+        "hosting"
+      ],
+      "meaningAr": "يستضيف؛ مضيف",
+      "example": "Japan hosted the Olympic Games in 2021."
+    },
+    {
+      "word": "legacy",
+      "forms": [
+        "legacies"
+      ],
+      "meaningAr": "إرث؛ أثر يبقى بعد شيء",
+      "example": "The president's legacy includes new schools and hospitals."
+    },
+    {
+      "word": "spectator",
+      "forms": [
+        "spectators"
+      ],
+      "meaningAr": "متفرّج (في حدث رياضي)",
+      "example": "Fifty thousand spectators watched the match."
+    },
+    {
+      "word": "venue",
+      "forms": [
+        "venues"
+      ],
+      "meaningAr": "مكان إقامة حدث",
+      "example": "The venue for the concert has changed."
+    },
+    {
+      "word": "boost",
+      "forms": [
+        "boosts",
+        "boosted",
+        "boosting"
+      ],
+      "meaningAr": "يعزّز؛ يرفع",
+      "example": "The new airport will boost tourism."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How was the tournament widely praised, according to the text?",
+      "options": [
+        "For its low cost",
+        "For its atmosphere, short travel distances and dramatic final",
+        "For its cold weather"
+      ],
+      "answer": "For its atmosphere, short travel distances and dramatic final"
+    },
+    {
+      "question": "What did Qatar build or upgrade for the World Cup?",
+      "options": [
+        "Only stadiums",
+        "A metro, its airport, roads and hotels",
+        "A new capital city"
+      ],
+      "answer": "A metro, its airport, roads and hotels"
+    },
+    {
+      "question": "What happened to some venues in Brazil and South Africa?",
+      "options": [
+        "They were sold for profit",
+        "They were hardly used and must have cost more to maintain than they earned",
+        "They were moved to Qatar"
+      ],
+      "answer": "They were hardly used and must have cost more to maintain than they earned"
+    },
+    {
+      "question": "What was unusual about one of Qatar's stadiums?",
+      "options": [
+        "It had no roof",
+        "It was built from shipping containers and designed to be dismantled",
+        "It was underground"
+      ],
+      "answer": "It was built from shipping containers and designed to be dismantled"
+    }
+  ],
+  "prompts": [
+    "Would you like your country to host a major sporting event? Why or why not?",
+    "Have you ever been a spectator at a big event? What was the venue like?",
+    "What legacy should an event leave behind? Can a tournament boost a country's economy in the long term?"
+  ]
+}

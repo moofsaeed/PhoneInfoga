@@ -1,0 +1,91 @@
+{
+  "id": "b2-plus-the-art-of-negotiation",
+  "level": "B2+",
+  "book": 1,
+  "order": 1,
+  "title": "The Art of Negotiation",
+  "titleAr": "فن التفاوض",
+  "text": "In the old souqs of Marrakech or Istanbul, bargaining is almost a performance. The seller names a price, the buyer laughs, and after twenty minutes and two glasses of tea, both walk away satisfied. Negotiation in business follows many of the same principles, although the stakes are usually far higher.\n\nExperienced negotiators often say that the most important work happens before anyone sits down at the table. You need to know what you want, what you are willing to give up, and what you will do if no agreement is reached. The stronger your alternatives, the more leverage you have. A supplier who knows you have three other offers will behave very differently from one who knows you are desperate.\n\nLanguage matters too. Skilled negotiators rarely make blunt demands. Instead of saying \"Your price is too high,\" they might say, \"I was wondering if there was any flexibility on the price,\" or \"Would you be open to discussing the delivery terms?\" Such softening language keeps the conversation friendly and gives the other side room to move without losing face, which is particularly important in Arab and Asian business cultures.\n\nEvery negotiation involves compromise. The key is to make concessions strategically: never give something away without getting something in return. \"We might be able to reduce the price slightly, provided you could commit to a two-year contract\" is far more effective than simply lowering the price.\n\nSometimes, talks reach a deadlock, with neither side willing to move. Rather than pushing harder, it often helps to take a break, or to look for creative options that neither side had considered, such as different payment schedules or shared marketing costs.\n\nUltimately, the best negotiations end in mutual benefit. If one side leaves feeling cheated, the relationship is unlikely to last. As an old trader in Aleppo once told me, \"A good deal is one where both of us want to do business again tomorrow.\"",
+  "words": [
+    {
+      "word": "leverage",
+      "forms": [],
+      "meaningAr": "ورقة ضغط؛ نفوذ تفاوضي",
+      "example": "Having other job offers gives you leverage."
+    },
+    {
+      "word": "compromise",
+      "forms": [
+        "compromises",
+        "compromised"
+      ],
+      "meaningAr": "حل وسط؛ تنازل متبادل",
+      "example": "After hours of talks, they reached a compromise."
+    },
+    {
+      "word": "concession",
+      "forms": [
+        "concessions"
+      ],
+      "meaningAr": "تنازل (في تفاوض)",
+      "example": "Neither side was willing to make concessions."
+    },
+    {
+      "word": "deadlock",
+      "forms": [],
+      "meaningAr": "طريق مسدود في المفاوضات",
+      "example": "The talks ended in deadlock."
+    },
+    {
+      "word": "mutual",
+      "forms": [
+        "mutually"
+      ],
+      "meaningAr": "متبادل",
+      "example": "The agreement is to our mutual benefit."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What gives a negotiator more leverage, according to the text?",
+      "options": [
+        "Being friendly",
+        "Having strong alternatives",
+        "Speaking first"
+      ],
+      "answer": "Having strong alternatives"
+    },
+    {
+      "question": "Why do skilled negotiators use softening language?",
+      "options": [
+        "To sound more intelligent",
+        "To keep things friendly and let the other side move without losing face",
+        "Because blunt demands are illegal"
+      ],
+      "answer": "To keep things friendly and let the other side move without losing face"
+    },
+    {
+      "question": "What is the rule about making concessions?",
+      "options": [
+        "Make as many as possible",
+        "Never give something away without getting something in return",
+        "Only make them at the end"
+      ],
+      "answer": "Never give something away without getting something in return"
+    },
+    {
+      "question": "What does the text suggest when talks reach a deadlock?",
+      "options": [
+        "Push harder",
+        "Take a break or look for creative options",
+        "End the negotiation immediately"
+      ],
+      "answer": "Take a break or look for creative options"
+    }
+  ],
+  "prompts": [
+    "Do you enjoy bargaining? Tell me about a time you negotiated a good price.",
+    "When did you last have to make a compromise? What concessions did you make?",
+    "What can you do when a discussion reaches a deadlock? How do you know a deal is of mutual benefit?"
+  ]
+}

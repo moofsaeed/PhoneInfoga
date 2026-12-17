@@ -1,0 +1,93 @@
+{
+  "id": "b2-gardens-on-the-roof",
+  "level": "B2",
+  "book": 2,
+  "order": 10,
+  "title": "Gardens on the Roof",
+  "titleAr": "حدائق على الأسطح",
+  "text": "Look down on any Gulf city from a plane and you will see thousands of flat, empty rooftops baking in the sun. A growing number of residents and businesses are now asking a simple question: why not turn them into gardens?\n\nRooftop farming is spreading across the region. In Dubai, some hotels have had kitchen gardens built on their roofs, where chefs grow herbs and vegetables for their restaurants. In Cairo, community projects have helped hundreds of families get simple growing tables installed on their buildings, giving them fresh food and a small income.\n\nThe benefits go beyond food. Plants on a roof absorb heat, which can reduce temperatures in the rooms below and cut air conditioning costs. Green roofs also absorb rainwater, reduce dust and give city residents a place to relax.\n\nStarting a rooftop garden is easier than many people think. Most rooftops can't support heavy soil, so many gardeners use lightweight containers or hydroponic systems, where plants grow in water with added nutrients instead of soil. It's best to have the roof checked by an engineer first, to make sure it can carry the weight. Shade nets are essential in summer, and a drip irrigation system saves both water and time.\n\nBeginners are advised to start with easy plants: mint, basil, tomatoes, peppers and lettuce in the cooler months. You can buy seeds cheaply, or ask neighbors for cuttings. Many rooftop gardeners also avoid chemical pesticides, using natural methods instead, such as planting marigolds to keep insects away.\n\nUmm Faris, a retired teacher in Amman, enjoyed her first harvest last spring. \"Picking my own tomatoes, on my own roof, in the middle of the city,\" she says, smiling, \"is the best feeling in the world.\"",
+  "words": [
+    {
+      "word": "rooftop",
+      "forms": [
+        "rooftops"
+      ],
+      "meaningAr": "سطح المبنى",
+      "example": "We had dinner at a rooftop restaurant."
+    },
+    {
+      "word": "harvest",
+      "forms": [
+        "harvests",
+        "harvested"
+      ],
+      "meaningAr": "حصاد؛ يحصد",
+      "example": "The date harvest begins in August."
+    },
+    {
+      "word": "soil",
+      "forms": [],
+      "meaningAr": "التربة",
+      "example": "Tomatoes grow well in rich soil."
+    },
+    {
+      "word": "seed",
+      "forms": [
+        "seeds"
+      ],
+      "meaningAr": "بذرة",
+      "example": "Plant the seeds in spring."
+    },
+    {
+      "word": "pesticide",
+      "forms": [
+        "pesticides"
+      ],
+      "meaningAr": "مبيد حشري",
+      "example": "These vegetables are grown without pesticides."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What have some Dubai hotels done with their roofs?",
+      "options": [
+        "Built swimming pools",
+        "Had kitchen gardens built on them",
+        "Installed solar panels"
+      ],
+      "answer": "Had kitchen gardens built on them"
+    },
+    {
+      "question": "How do rooftop plants help buildings?",
+      "options": [
+        "They make them taller",
+        "They absorb heat and can cut air conditioning costs",
+        "They block the internet signal"
+      ],
+      "answer": "They absorb heat and can cut air conditioning costs"
+    },
+    {
+      "question": "Why do many rooftop gardeners use hydroponic systems?",
+      "options": [
+        "Soil is too expensive",
+        "Most rooftops can't support heavy soil",
+        "Plants grow faster without water"
+      ],
+      "answer": "Most rooftops can't support heavy soil"
+    },
+    {
+      "question": "How do some gardeners avoid pesticides?",
+      "options": [
+        "They grow only herbs",
+        "They plant marigolds to keep insects away",
+        "They cover the plants with plastic"
+      ],
+      "answer": "They plant marigolds to keep insects away"
+    }
+  ],
+  "prompts": [
+    "Have you ever grown plants or vegetables? What was your first harvest like?",
+    "Would you like a rooftop garden? What would you grow from seed?",
+    "Do you prefer food grown without pesticides? What would help more people in cities grow their own food, even without much soil?"
+  ]
+}

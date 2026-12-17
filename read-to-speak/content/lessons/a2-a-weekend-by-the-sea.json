@@ -1,0 +1,98 @@
+{
+  "id": "a2-a-weekend-by-the-sea",
+  "level": "A2",
+  "book": 1,
+  "order": 7,
+  "title": "A Weekend by the Sea",
+  "titleAr": "عطلة نهاية الأسبوع على البحر",
+  "text": "Last weekend, Salem and his family went to the sea. On Wednesday night, they packed their bags: swimsuits, towels, sunscreen and a big bag of snacks. Salem's little daughter packed her toys too.\n\nThey left early on Thursday morning. The journey took three hours by car. The children sang songs and ate too many snacks on the way.\n\nThey stayed in a small hotel near the beach. From their room, they had a beautiful view of the sea. The water was blue and clear, and the sand was white.\n\nThey swam, built sandcastles and ate fresh fish for lunch. In the afternoon, Salem sat under an umbrella and read a book. He felt calm and relaxed for the first time in months.\n\nIn the evening, they walked along the beach and watched the sunset. The sky turned orange, pink and purple. \"This is the best view in the world,\" said his wife.\n\nOn Saturday, the journey home felt short. Everyone was sleepy and happy. Salem said, \"Let's come back next month!\"",
+  "words": [
+    {
+      "word": "pack",
+      "forms": [
+        "packs",
+        "packed",
+        "packing"
+      ],
+      "meaningAr": "يحزم (الأمتعة)",
+      "example": "I packed my bag last night."
+    },
+    {
+      "word": "journey",
+      "forms": [
+        "journeys"
+      ],
+      "meaningAr": "رحلة؛ الطريق من مكان إلى آخر",
+      "example": "The journey to Abha took six hours."
+    },
+    {
+      "word": "view",
+      "forms": [
+        "views"
+      ],
+      "meaningAr": "منظر؛ إطلالة",
+      "example": "Our room has a view of the mountains."
+    },
+    {
+      "word": "sunset",
+      "forms": [
+        "sunsets"
+      ],
+      "meaningAr": "غروب الشمس",
+      "example": "We watched the sunset from the beach."
+    },
+    {
+      "word": "relax",
+      "forms": [
+        "relaxes",
+        "relaxed",
+        "relaxing"
+      ],
+      "meaningAr": "يسترخي؛ يرتاح",
+      "example": "I relax by reading a book."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How long was the journey to the sea?",
+      "options": [
+        "One hour",
+        "Three hours",
+        "Six hours"
+      ],
+      "answer": "Three hours"
+    },
+    {
+      "question": "What could they see from their hotel room?",
+      "options": [
+        "The mountains",
+        "The sea",
+        "A park"
+      ],
+      "answer": "The sea"
+    },
+    {
+      "question": "What did Salem do in the afternoon?",
+      "options": [
+        "He went fishing",
+        "He read a book under an umbrella",
+        "He slept in the room"
+      ],
+      "answer": "He read a book under an umbrella"
+    },
+    {
+      "question": "What colors did the sky turn at sunset?",
+      "options": [
+        "Blue and white",
+        "Orange, pink and purple",
+        "Red and gold"
+      ],
+      "answer": "Orange, pink and purple"
+    }
+  ],
+  "prompts": [
+    "What do you pack when you go on a trip?",
+    "Tell me about a long journey you made. Where did you go?",
+    "Where do you like to relax? Do you have a favorite place to watch the sunset or enjoy a view?"
+  ]
+}

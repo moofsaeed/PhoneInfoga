@@ -1,0 +1,90 @@
+{
+  "id": "a2-renting-a-flat",
+  "level": "A2",
+  "book": 2,
+  "order": 1,
+  "title": "Renting a Flat",
+  "titleAr": "استئجار شقة",
+  "text": "Yusuf is a student from Egypt. He is starting university in Kuwait next month, so he needs a flat.\n\nYesterday he visited a small flat near the university. The landlord, Mr. Saleh, showed him around. \"There is one bedroom, a small kitchen and a bathroom,\" he said. \"There are two big windows in the living room, so the flat is very bright in the morning.\"\n\nYusuf looked at the furniture. There was a bed, a desk, a sofa and a small table with two chairs. \"There isn't a washing machine,\" said the landlord, \"but there is a laundry downstairs.\"\n\n\"Is the street noisy?\" asked Yusuf. \"I need a quiet place to study.\"\n\n\"No, it's very quiet. Most of the people here are families and students.\"\n\n\"How much is the rent?\"\n\n\"The rent is 180 dinars a month. You pay on the first day of every month.\"\n\nYusuf thought about it. The flat was bright, quiet and close to the university, and he didn't need to buy any furniture. He shook hands with the landlord and said, \"I'll take it!\"",
+  "words": [
+    {
+      "word": "rent",
+      "forms": [
+        "rents",
+        "rented",
+        "renting"
+      ],
+      "meaningAr": "إيجار؛ يستأجر",
+      "example": "The rent for this flat is 2,000 riyals a month."
+    },
+    {
+      "word": "landlord",
+      "forms": [
+        "landlords"
+      ],
+      "meaningAr": "مالك العقار؛ المؤجِّر",
+      "example": "Call the landlord if something is broken."
+    },
+    {
+      "word": "furniture",
+      "forms": [],
+      "meaningAr": "أثاث",
+      "example": "We bought new furniture for the living room."
+    },
+    {
+      "word": "bright",
+      "forms": [],
+      "meaningAr": "مُشرق؛ مليء بالضوء",
+      "example": "My bedroom is bright in the morning."
+    },
+    {
+      "word": "quiet",
+      "forms": [],
+      "meaningAr": "هادئ",
+      "example": "I need a quiet room to study."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why does Yusuf need a flat?",
+      "options": [
+        "He has a new job",
+        "He is starting university",
+        "His old flat is too small"
+      ],
+      "answer": "He is starting university"
+    },
+    {
+      "question": "Why is the flat bright in the morning?",
+      "options": [
+        "It has big lights",
+        "There are two big windows in the living room",
+        "The walls are white"
+      ],
+      "answer": "There are two big windows in the living room"
+    },
+    {
+      "question": "Where can Yusuf wash his clothes?",
+      "options": [
+        "In the kitchen",
+        "In a laundry downstairs",
+        "At the university"
+      ],
+      "answer": "In a laundry downstairs"
+    },
+    {
+      "question": "How much is the rent?",
+      "options": [
+        "108 dinars a month",
+        "180 dinars a month",
+        "280 dinars a month"
+      ],
+      "answer": "180 dinars a month"
+    }
+  ],
+  "prompts": [
+    "Describe your home. Is it bright and quiet?",
+    "What furniture is there in your bedroom?",
+    "Do you rent your home or own it? What makes a good landlord?"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "b2-travelling-for-treatment",
+  "level": "B2",
+  "book": 2,
+  "order": 4,
+  "title": "Travelling for Treatment",
+  "titleAr": "السفر من أجل العلاج",
+  "text": "Every year, millions of people travel abroad for medical care, and the Arab world is a big part of this industry. For decades, patients from the Gulf flew to Germany, the UK or the US for complex operations. Today, the picture is changing. Not only are more patients choosing destinations closer to home, but countries in the region are also attracting patients themselves.\n\nJordan, for example, has long been a leading destination for patients from Iraq, Libya and Yemen. Its hospitals offer high-quality surgery at prices far lower than in Europe. Turkey has become popular for hair transplants, dental work and eye surgery, while the UAE is investing heavily to become a hub for advanced treatment.\n\nWhy do people travel? The main reason is cost. A heart procedure that costs tens of thousands of dollars in one country may be affordable in another. Some patients also travel because the treatment they need is not available at home, or because waiting lists are too long.\n\nBut medical travel carries risks. Not only can complications occur far from home, but follow-up care may also be difficult once the patient returns. Some clinics advertise aggressively on social media with low prices and impressive photos, but not all of them meet international standards.\n\nExperts advise patients to choose hospitals that are accredited by recognized international organizations, to ask for the surgeon's qualifications, and to plan enough time to recover before flying home. Long flights soon after surgery can be dangerous.\n\n\"Never choose a hospital based only on price or Instagram photos,\" says one doctor in Amman. \"Rarely is the cheapest option the safest one. Your health is not the place to save money.\"",
+  "words": [
+    {
+      "word": "procedure",
+      "forms": [
+        "procedures"
+      ],
+      "meaningAr": "إجراء طبي؛ عملية",
+      "example": "The procedure takes about an hour."
+    },
+    {
+      "word": "affordable",
+      "forms": [],
+      "meaningAr": "بسعر معقول؛ في المتناول",
+      "example": "We are looking for an affordable flat."
+    },
+    {
+      "word": "recover",
+      "forms": [
+        "recovers",
+        "recovered",
+        "recovering",
+        "recovery"
+      ],
+      "meaningAr": "يتعافى",
+      "example": "It took him three months to recover from the accident."
+    },
+    {
+      "word": "accredited",
+      "forms": [
+        "accreditation"
+      ],
+      "meaningAr": "معتمَد رسميًّا",
+      "example": "This university is accredited internationally."
+    },
+    {
+      "word": "destination",
+      "forms": [
+        "destinations"
+      ],
+      "meaningAr": "وجهة",
+      "example": "Paris is a popular destination for tourists."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where did Gulf patients traditionally travel for complex operations?",
+      "options": [
+        "Jordan and Turkey",
+        "Germany, the UK or the US",
+        "India"
+      ],
+      "answer": "Germany, the UK or the US"
+    },
+    {
+      "question": "What is Turkey popular for, according to the text?",
+      "options": [
+        "Heart surgery",
+        "Hair transplants, dental work and eye surgery",
+        "Cancer treatment"
+      ],
+      "answer": "Hair transplants, dental work and eye surgery"
+    },
+    {
+      "question": "What is the main reason people travel for treatment?",
+      "options": [
+        "To have a holiday",
+        "Cost",
+        "Better weather"
+      ],
+      "answer": "Cost"
+    },
+    {
+      "question": "What do experts advise?",
+      "options": [
+        "Choose the cheapest clinic",
+        "Choose accredited hospitals and plan time to recover",
+        "Fly home immediately after surgery"
+      ],
+      "answer": "Choose accredited hospitals and plan time to recover"
+    }
+  ],
+  "prompts": [
+    "Do you know anyone who travelled abroad for treatment? What was their experience?",
+    "Is medical care affordable in your country?",
+    "What would you check before choosing a hospital abroad? How long would you stay to recover after a procedure?"
+  ]
+}

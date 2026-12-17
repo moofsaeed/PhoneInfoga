@@ -1,0 +1,96 @@
+{
+  "id": "b1-studying-for-exams",
+  "level": "B1",
+  "book": 2,
+  "order": 8,
+  "title": "Studying for Exams",
+  "titleAr": "المذاكرة للامتحانات",
+  "text": "For many students, May is the hardest month of the year. Final exams are coming, there are project deadlines everywhere, and the pressure from families can be enormous. Noor, a second-year engineering student in Sharjah, used to panic every exam season. This year, she tried a different approach.\n\nFirst, she made a plan. Before the exam season started, she wrote down every exam and every deadline in a calendar.\n\nShe also changed the way she studied. She used to study for six hours without stopping, but she couldn't focus after the first hour. Now she studies for fifty minutes and then takes a ten-minute break. She puts her phone in another room until the session is finished, because she can't focus when it's next to her.\n\nWhen she revises, she doesn't just read her notes. She tests herself with questions, explains topics out loud to her younger brother and does old exam papers.\n\nShe also talked to her parents about the pressure. \"I told them I was doing my best, and that comparing me to my cousin didn't help,\" she says. They listened, and they stopped asking about her grades every day.\n\nAfter the last exam, Noor went home and slept for twelve hours. Two weeks later, the results came out. She had her best results ever. \"I didn't study more than last year,\" she says. \"I just studied better.\"",
+  "words": [
+    {
+      "word": "revise",
+      "forms": [
+        "revises",
+        "revised",
+        "revising"
+      ],
+      "meaningAr": "يراجع الدروس للامتحان",
+      "example": "I need to revise for my history exam."
+    },
+    {
+      "word": "deadline",
+      "forms": [
+        "deadlines"
+      ],
+      "meaningAr": "الموعد النهائي",
+      "example": "The deadline for the project is Thursday."
+    },
+    {
+      "word": "focus",
+      "forms": [
+        "focuses",
+        "focused",
+        "focusing"
+      ],
+      "meaningAr": "يركّز؛ تركيز",
+      "example": "I can't focus when the TV is on."
+    },
+    {
+      "word": "pressure",
+      "forms": [],
+      "meaningAr": "ضغط",
+      "example": "There is a lot of pressure at work this month."
+    },
+    {
+      "word": "result",
+      "forms": [
+        "results"
+      ],
+      "meaningAr": "نتيجة",
+      "example": "My exam results were better than I expected."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Noor do before the exam season started?",
+      "options": [
+        "She bought new books",
+        "She wrote every exam and deadline in a calendar",
+        "She joined a study group"
+      ],
+      "answer": "She wrote every exam and deadline in a calendar"
+    },
+    {
+      "question": "How does she study now?",
+      "options": [
+        "For six hours without stopping",
+        "For fifty minutes, then a ten-minute break",
+        "Only at night"
+      ],
+      "answer": "For fifty minutes, then a ten-minute break"
+    },
+    {
+      "question": "What did she tell her parents?",
+      "options": [
+        "That she wanted to change her major",
+        "That comparing her to her cousin didn't help",
+        "That she needed a private teacher"
+      ],
+      "answer": "That comparing her to her cousin didn't help"
+    },
+    {
+      "question": "What does Noor say about her results?",
+      "options": [
+        "She studied more than last year",
+        "She studied better, not more",
+        "She was lucky"
+      ],
+      "answer": "She studied better, not more"
+    }
+  ],
+  "prompts": [
+    "How do you usually revise for an exam or prepare for a big task?",
+    "Do you work well under pressure, or do you need to plan before a deadline?",
+    "What helps you focus? Tell me about a result you were proud of."
+  ]
+}
