@@ -136,3 +136,12 @@ export function aiErrorResponse(e: unknown): Response {
       return jsonError(502, "تعذّر الوصول إلى المساعد الآن. حاول مرة أخرى بعد قليل.");
   }
 }
+
+/** Starting a payment: a few per hour per learner is plenty, and it bounds calls to Moyasar. */
+export async function checkoutRateLimit(userId: string): Promise<Response | null> {
+  const retryAfter = await hit(`checkout:user:${userId}`, limitFromEnv("RATE_LIMIT_CHECKOUT_PER_HOUR", 10));
+  if (retryAfter === 0) return null;
+  return jsonError(429, `محاولات دفع كثيرة. حاول مرة أخرى بعد ${minutesLabel(Math.ceil(retryAfter / 60))} تقريبًا.`, {
+    "retry-after": String(retryAfter),
+  });
+}

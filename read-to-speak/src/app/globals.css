@@ -229,3 +229,33 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Printing (the books at /books/[level]): always light, A4, one lesson per page. */
+@media print {
+  :root,
+  :root[data-theme="dark"],
+  :root:not([data-theme="light"]) {
+    --ground: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f2f2f2;
+    --ink: #000000;
+    --muted: #333333;
+    --line: #9a9a9a;
+    --accent: #c2005a;
+    --accent-soft: #ffffff;
+    color-scheme: light;
+  }
+  @page {
+    size: A4;
+    margin: 16mm;
+  }
+  .print-break {
+    break-before: page;
+  }
+  .avoid-break {
+    break-inside: avoid;
+  }
+  .book .card {
+    box-shadow: none;
+  }
+}
