@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { mergeLesson, mergeStates, sameLesson } from "./merge";
+import { mergeLesson, mergeStates, reconcileWithAccount, sameLesson } from "./merge";
 import { EMPTY_LESSON, type LessonProgress } from "./store";
 
 const lesson = (p: Partial<LessonProgress>): LessonProgress => ({ ...EMPTY_LESSON, ...p });
@@ -44,4 +44,30 @@ test("compares lessons regardless of key order", () => {
   const b = { ...a, wordUses: { y: 2, x: 1 } };
   assert.ok(sameLesson(a, b));
   assert.ok(!sameLesson(a, { ...a, updatedAt: 6 }));
+});
+
+test("after loading the account, a lesson reset elsewhere is not brought back from the cache", () => {
+  const remote = { version: 1 as const, lessons: { a: lesson({ steps: { listen: true }, updatedAt: 5 }) } };
+  const cached = {
+    version: 1 as const,
+    lessons: {
+      a: lesson({ steps: { listen: true }, updatedAt: 5 }),
+      gone: lesson({ steps: { read: true }, updatedAt: 4 }), // reset on another device
+      mine: lesson({ steps: { speak: true }, updatedAt: 6 }), // changed here, not uploaded
+    },
+  };
+  const m = reconcileWithAccount(remote, cached, ["mine"], []);
+  assert.deepEqual(Object.keys(m.lessons).sort(), ["a", "mine"]);
+});
+
+test("after loading the account, unsent changes are merged and unsent resets stay gone", () => {
+  const remote = {
+    version: 1 as const,
+    lessons: { a: lesson({ steps: { read: true }, updatedAt: 3 }), b: lesson({ steps: { listen: true }, updatedAt: 3 }) },
+  };
+  const local = { version: 1 as const, lessons: { a: lesson({ steps: { listen: true }, updatedAt: 7 }) } };
+  const m = reconcileWithAccount(remote, local, ["a"], ["b"]);
+  assert.deepEqual(Object.keys(m.lessons), ["a"]);
+  assert.deepEqual(m.lessons.a.steps, { read: true, listen: true });
+  assert.equal(m.lessons.a.updatedAt, 7);
 });

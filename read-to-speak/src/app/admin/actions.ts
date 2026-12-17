@@ -44,12 +44,13 @@ export async function generateLessonAction(input: z.input<typeof GenerateInput>)
   const avoidWords = [...new Set(existing.filter((l) => l.id !== id).flatMap((l) => l.words.map((w) => w.word)))];
 
   try {
-    const lesson = await generateLesson({ id, level, book, order, title, topic: topic || undefined, avoidWords });
+    // The page allows 300 seconds (maxDuration); keep a margin for the rest of the request.
+    const lesson = await generateLesson({ id, level, book, order, title, topic: topic || undefined, avoidWords, deadlineMs: 270_000 });
     return { ok: true, json: JSON.stringify(lesson, null, 2) };
   } catch (e) {
     console.error(`[admin] generation failed: ${e instanceof Error ? e.message : String(e)}`);
     if (e instanceof AIError && e.kind === "not_configured") return { ok: false, error: "مزوّد الذكاء الاصطناعي غير مُعدّ على الخادم." };
-    if (e instanceof LessonGenerationError) return { ok: false, error: "لم ينجح التوليد بعد 3 محاولات. غيّر العنوان أو الموضوع وحاول مرة أخرى." };
+    if (e instanceof LessonGenerationError) return { ok: false, error: "لم ينجح التوليد في الوقت المتاح. غيّر العنوان أو الموضوع وحاول مرة أخرى." };
     return { ok: false, error: "تعذّر التوليد الآن. حاول مرة أخرى بعد قليل." };
   }
 }

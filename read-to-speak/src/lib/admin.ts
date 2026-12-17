@@ -92,3 +92,19 @@ export async function getEditableLesson(id: string): Promise<{ data: unknown; st
   if (file) return { data: file, status: null, file: true };
   return null;
 }
+
+/**
+ * For the AI routes when an admin previews a lesson in /admin: the copy being edited, draft
+ * included. Returns null for anyone who is not an admin, or when that copy is not valid.
+ */
+export async function getPreviewLesson(id: string): Promise<Lesson | null> {
+  if (!(await getAdminUser())) return null;
+  try {
+    const editable = await getEditableLesson(id);
+    const parsed = LessonSchema.safeParse(editable?.data);
+    return parsed.success && parsed.data.id === id ? parsed.data : null;
+  } catch (e) {
+    console.error(`[admin] could not load preview lesson "${id}": ${e instanceof Error ? e.message : String(e)}`);
+    return null;
+  }
+}

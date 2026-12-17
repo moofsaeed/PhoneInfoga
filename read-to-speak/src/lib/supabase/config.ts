@@ -17,8 +17,19 @@ export function isSupabaseConfigured(): boolean {
 /** The Google button needs the provider enabled in Supabase first, so it is opt-in. */
 export const GOOGLE_SIGN_IN_ENABLED = process.env.NEXT_PUBLIC_AUTH_GOOGLE === "true";
 
-/** Only same-site paths are allowed after sign-in, never another origin. */
+/**
+ * Only same-site paths are allowed after sign-in, never another origin. URL parsing drops tabs
+ * and newlines and treats "\\" like "/", so control characters and backslashes are refused
+ * outright, and the result must still resolve to the same origin.
+ */
 export function safeNextPath(next: string | null | undefined, fallback = "/"): string {
-  if (!next || !next.startsWith("/") || next.startsWith("//") || next.startsWith("/\\")) return fallback;
-  return next;
+  if (!next || !next.startsWith("/") || next.includes("\\") || /[\u0000-\u001f\u007f]/.test(next)) return fallback;
+  try {
+    const base = "https://same-site.invalid";
+    const url = new URL(next, base);
+    if (url.origin !== base) return fallback;
+    return `${url.pathname}${url.search}${url.hash}`;
+  } catch {
+    return fallback;
+  }
 }

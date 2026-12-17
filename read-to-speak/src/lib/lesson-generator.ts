@@ -38,18 +38,31 @@ export type GenerateInput = {
   /** Target words already used by other lessons. */
   avoidWords: string[];
   onProgress?: (message: string) => void;
+  /**
+   * Total time for all attempts together, SDK retries included. Set it when the caller has a hard
+   * limit (the admin Server Action runs inside a 300-second function). Default: no overall limit.
+   */
+  deadlineMs?: number;
 };
+
+const ATTEMPT_TIMEOUT_MS = 240_000;
+/** An attempt with less time than this left is not started. */
+const MIN_ATTEMPT_MS = 30_000;
 
 export class LessonGenerationError extends Error {}
 
 export async function generateLesson(input: GenerateInput): Promise<Lesson> {
-  const { id, level, book, order, title, topic, avoidWords, onProgress } = input;
+  const { id, level, book, order, title, topic, avoidWords, onProgress, deadlineMs } = input;
+  const endsAt = deadlineMs ? Date.now() + deadlineMs : Infinity;
   if (!LESSON_ID_PATTERN.test(id) || id.length > 80) throw new LessonGenerationError(`invalid id "${id}" (lowercase letters, digits and dashes)`);
   const { provider, model } = getProviderInfo();
   onProgress?.(`Generating ${level} book ${book} lesson ${order}: "${title}" with ${provider} (${model})…`);
 
   let feedback: string | undefined;
   for (let attempt = 1; attempt <= 3; attempt++) {
+    const left = endsAt - Date.now();
+    if (left < MIN_ATTEMPT_MS) throw new LessonGenerationError(`Ran out of time after ${attempt - 1} attempt(s).`);
+    const timeoutMs = Math.min(ATTEMPT_TIMEOUT_MS, left);
     let body;
     try {
       body = await generateJSON({
@@ -58,7 +71,9 @@ export async function generateLesson(input: GenerateInput): Promise<Lesson> {
         schema: LessonBodySchema,
         schemaName: "lesson",
         maxTokens: 8000,
-        timeoutMs: 240_000,
+        timeoutMs,
+        // Also bounds the SDK's own retries, which each get a fresh request timeout.
+        signal: AbortSignal.timeout(timeoutMs),
       });
     } catch (e) {
       if (e instanceof AIError && e.kind === "invalid_output" && attempt < 3) {

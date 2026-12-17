@@ -7,7 +7,9 @@ import { createUserSupabase, getCurrentUser, isAdminEmail, type CurrentUser } fr
  * Who may open which lesson.
  * - Free plan: the first lesson of each level (book 1, lesson 1).
  * - profiles.plan = 'series', or a 'series' purchase: every lesson.
- * - A 'level-B1' (etc.) purchase: every lesson of that level.
+ * - A 'level-B1' (etc.) purchase: every lesson of that level. Level access always comes from
+ *   purchases rows: profiles.plan = 'level' is only a summary (it does not say which level),
+ *   so the payment webhook writes a purchases row for every sale.
  * - Admins (ADMIN_EMAILS): everything.
  * profiles.plan and purchases are written only by the server (see the grants in the first
  * migration), so the browser cannot unlock lessons. Without Supabase, every lesson is open.

@@ -12,7 +12,14 @@ export function SignOutButton() {
     const supabase = getBrowserSupabase();
     if (!supabase) return;
     setBusy(true);
-    await flushAccountProgress();
+    const uploaded = await flushAccountProgress();
+    if (
+      !uploaded &&
+      !window.confirm("بعض تقدّمك لم يُرفع إلى حسابك بعد (تحقّق من الاتصال). سيبقى محفوظًا على هذا الجهاز ويُرفع عند دخولك مرة أخرى. هل تريد الخروج الآن؟")
+    ) {
+      setBusy(false);
+      return;
+    }
     await supabase.auth.signOut();
     deactivateAccountProgress();
     router.replace("/");

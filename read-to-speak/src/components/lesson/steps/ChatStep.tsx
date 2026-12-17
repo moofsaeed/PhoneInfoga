@@ -11,6 +11,7 @@ import { WordChips } from "../WordChips";
 
 interface Props {
   lesson: Lesson;
+  preview?: boolean;
   opening: string;
   saved: ChatMessage[];
   uses: Record<string, number>;
@@ -63,7 +64,7 @@ function Reply({ text, id }: { text: string; id: string }) {
   );
 }
 
-export function ChatStep({ lesson, opening, saved, uses, onSave, onUses }: Props) {
+export function ChatStep({ lesson, preview = false, opening, saved, uses, onSave, onUses }: Props) {
   const tts = useTTS();
   const [draft, setDraft] = useState("");
   const [listening, setListening] = useState(false);
@@ -107,7 +108,7 @@ export function ChatStep({ lesson, opening, saved, uses, onSave, onUses }: Props
       const res = await fetch("/api/chat", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ lessonId: lesson.id, messages: next.slice(-20), wordUses: uses }),
+        body: JSON.stringify({ lessonId: lesson.id, messages: next.slice(-20), wordUses: uses, ...(preview && { preview }) }),
         signal: controller.signal,
       });
       if (!res.ok || !res.body) {

@@ -11,11 +11,12 @@ import { WordChips } from "../WordChips";
 
 interface Props {
   lesson: Lesson;
+  preview?: boolean;
   uses: Record<string, number>;
   onUses: (uses: Record<string, number>) => void;
 }
 
-export function SpeakStep({ lesson, uses, onUses }: Props) {
+export function SpeakStep({ lesson, preview = false, uses, onUses }: Props) {
   const [promptIndex, setPromptIndex] = useState(0);
   const [answer, setAnswer] = useState("");
   const [listening, setListening] = useState(false);
@@ -33,7 +34,7 @@ export function SpeakStep({ lesson, uses, onUses }: Props) {
       const res = await fetch("/api/correct", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ lessonId: lesson.id, promptIndex, answer: text }),
+        body: JSON.stringify({ lessonId: lesson.id, promptIndex, answer: text, ...(preview && { preview }) }),
       });
       const body = (await res.json().catch(() => null)) as (CorrectionResult & { error?: string }) | null;
       if (!res.ok || !body || body.error) {
