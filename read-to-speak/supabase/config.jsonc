@@ -282,13 +282,18 @@
       //   "sender_name": "Admin"
       // },
 
-      // Uncomment to customize email template
-      // "template": {
-      //   "invite": {
-      //     "subject": "You have been invited",
-      //     "content_path": "./supabase/templates/invite.html"
-      //   }
-      // },
+      // Sign-in emails carry a 6-digit code ({{ .Token }}) as well as the link. Paste the same
+      // files into the hosted project: Authentication → Emails (Magic Link and Confirm signup).
+      "template": {
+        "magic_link": {
+          "subject": "رمز الدخول إلى اقرأ لتتكلم",
+          "content_path": "./supabase/templates/magic_link.html"
+        },
+        "confirmation": {
+          "subject": "رمز الدخول إلى اقرأ لتتكلم",
+          "content_path": "./supabase/templates/confirmation.html"
+        }
+      },
 
       // Uncomment to customize notification email template
       // "notification": {
