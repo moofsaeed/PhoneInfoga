@@ -4,6 +4,7 @@ import { BuyButton } from "@/components/payments/BuyButton";
 import { Icon } from "@/components/ui/Icon";
 import { LEVELS } from "@/lib/lesson-schema";
 import { formatSAR, priceHalalas, vatIncluded, vatPercent, type ProductId } from "@/lib/payments/products";
+import { whatsappNumber, whatsappOrderLink } from "@/lib/payments/manual";
 import { isTestMode, paymentsEnabled } from "@/lib/payments/server";
 
 export const metadata: Metadata = {
@@ -33,17 +34,46 @@ function Price({ product }: { product: ProductId }) {
   );
 }
 
+/** Online checkout when Moyasar is on; else a WhatsApp order link when a number is set; else a disabled button. */
+function Buy({ product, label, primary = false }: { product: ProductId; label: string; primary?: boolean }) {
+  if (paymentsEnabled()) return <BuyButton product={product} label={label} primary={primary} />;
+  const number = whatsappNumber();
+  if (number) {
+    return (
+      <a
+        href={whatsappOrderLink(number, product)}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`btn w-full ${primary ? "btn-primary" : "btn-secondary"}`}
+      >
+        اطلب عبر واتساب
+      </a>
+    );
+  }
+  return <BuyButton product={product} label="الدفع غير مفعّل بعد" primary={primary} disabled />;
+}
+
 export default function PricingPage() {
   const enabled = paymentsEnabled();
-  const buyLabel = enabled ? "اشترِ الآن" : "الدفع غير مفعّل بعد";
+  const manual = !enabled && whatsappNumber() !== null;
   return (
     <div className="mx-auto max-w-4xl space-y-8 pt-4">
       <div>
         <h1 className="text-3xl font-bold">الخطط والأسعار</h1>
         <p className="mt-2 text-muted">
-          ابدأ مجانًا. حين تشتري، تُفتح الدروس في حسابك مباشرة وتبقى لك، مع نسخة كتب قابلة للطباعة. الدفع بمدى أو Apple Pay أو البطاقة الائتمانية عبر
-          بوابة ميسّر الآمنة.
+          ابدأ مجانًا. حين تشتري، تُفتح الدروس في حسابك وتبقى لك، مع نسخة كتب قابلة للطباعة.
+          {enabled && " الدفع بمدى أو Apple Pay أو البطاقة الائتمانية عبر بوابة ميسّر الآمنة."}
         </p>
+        {manual && (
+          <div className="mt-3 rounded-xl bg-accent-soft p-4 text-sm">
+            <p className="font-semibold">كيف تشتري الآن؟</p>
+            <ol className="mt-2 list-inside list-decimal space-y-1">
+              <li>سجّل الدخول في الموقع مرة واحدة ببريدك.</li>
+              <li>اضغط «اطلب عبر واتساب» على ما تريد، وأرسل لنا بريدك الذي سجّلت به.</li>
+              <li>نرسل لك طريقة التحويل، وبعده نفتح الدروس في حسابك.</li>
+            </ol>
+          </div>
+        )}
         {enabled && isTestMode() && (
           <p className="mt-3 rounded-xl bg-accent-soft p-3 text-sm font-semibold">وضع التجربة: لا تُخصم أي مبالغ حقيقية.</p>
         )}
@@ -66,7 +96,7 @@ export default function PricingPage() {
           </h2>
           <p className="flex-1 text-muted">كل المستويات الستة من A2 إلى C1، أي اثنا عشر كتابًا بكل دروسها، وكل كتاب بنسخة للطباعة.</p>
           <Price product="series" />
-          <BuyButton product="series" label={enabled ? "اشترِ السلسلة" : buyLabel} primary disabled={!enabled} />
+          <Buy product="series" label="اشترِ السلسلة" primary />
         </section>
       </div>
 
@@ -84,14 +114,14 @@ export default function PricingPage() {
                   <p className="text-sm text-muted">{LEVEL_NOTES[level]}</p>
                 </div>
                 <Price product={product} />
-                <BuyButton product={product} label={enabled ? `اشترِ المستوى ${level}` : buyLabel} disabled={!enabled} />
+                <Buy product={product} label={`اشترِ المستوى ${level}`} />
               </li>
             );
           })}
         </ul>
       </section>
 
-      <p className="text-sm text-muted">تحتاج إلى حساب لتُحفظ مشترياتك. بعد الدفع تجد كتبك للطباعة في صفحة «حسابي».</p>
+      <p className="text-sm text-muted">تحتاج إلى حساب لتُحفظ مشترياتك. بعد الشراء تجد كتبك للطباعة في صفحة «حسابي».</p>
       <Link href="/#levels" className="btn btn-secondary">
         <Icon name="next" className="h-5 w-5 rotate-180" />
         العودة إلى الدروس
