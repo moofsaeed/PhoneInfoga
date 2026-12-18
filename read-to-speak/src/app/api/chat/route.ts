@@ -3,6 +3,7 @@ import { AIError, streamText, type ChatTurn } from "@/lib/ai";
 import { chatSystemPrompt } from "@/lib/ai/prompts";
 import { canOpenLesson } from "@/lib/access";
 import { aiErrorResponse, jsonError, rateLimit, readJson } from "@/lib/api";
+import { getPreviewLesson } from "@/lib/admin";
 import { getLesson } from "@/lib/lessons";
 import { getCurrentUser } from "@/lib/supabase/server";
 import { countWordUses } from "@/lib/words";
@@ -14,8 +15,18 @@ const MAX_TURNS = 20;
 
 const RequestSchema = z.object({
   lessonId: z.string().min(1).max(80),
+  /** Set by the admin preview: use the lesson being edited (admins only). */
+  preview: z.boolean().optional(),
   messages: z
-    .array(z.object({ role: z.enum(["user", "assistant"]), content: z.string().trim().min(1).max(2000) }))
+    .array(
+      // The learner's own turns are capped at 2000 characters. Partner replies come back from the
+      // client as saved (up to 4000 in the progress store), so longer ones are cut, not refused:
+      // a single long reply must not lock the learner out of the conversation.
+      z.discriminatedUnion("role", [
+        z.object({ role: z.literal("user"), content: z.string().trim().min(1).max(2000) }),
+        z.object({ role: z.literal("assistant"), content: z.string().trim().min(1).max(8000).transform((t) => t.slice(0, 4000)) }),
+      ]),
+    )
     .min(1)
     .max(60),
   wordUses: z.record(z.string().max(40), z.number().int().min(0).max(99)).optional(),
@@ -30,7 +41,8 @@ export async function POST(req: Request): Promise<Response> {
   if ("response" in body) return body.response;
   const { lessonId, wordUses = {} } = body.data;
 
-  const lesson = await getLesson(lessonId);
+  const previewLesson = body.data.preview ? await getPreviewLesson(lessonId) : null;
+  const lesson = previewLesson ?? (await getLesson(lessonId));
   if (!lesson) return jsonError(404, "الدرس غير موجود.");
   if (!(await canOpenLesson(lesson))) return jsonError(403, "هذا الدرس غير متاح في خطتك الحالية.");
 

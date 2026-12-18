@@ -23,6 +23,11 @@ The product's one rule: **every new word is used in speech in the same session.*
 - **Accounts (optional):** Supabase through `@supabase/ssr`, in `src/lib/supabase/`. Every feature must still work with no Supabase env (signed out, everything open). The database lives in `supabase/migrations/`; add a new migration file, never edit an applied one.
 - **Access:** `src/lib/access.ts` decides who opens which lesson (free = book 1, lesson 1 of each level; `profiles.plan` or `purchases` for the rest). Check it on the server: in the lesson page and in every AI route. `profiles.plan` stays not writable from the browser.
 - **Lessons source:** `src/lib/lessons.ts` merges the JSON files with published rows of the `lessons` table (admin-created in `/admin`). Read lessons only through its functions; after a write, call `updateTag(LESSONS_TAG)`.
+- **Payments:** Moyasar, in `src/lib/payments/`:
+  - `products.ts`: products (`level-XX`, `series`) and VAT-inclusive prices in halalas from env. Never hard-code a price in a component.
+  - `moyasar.ts`: the only module that calls Moyasar. `fulfill.ts`: webhook handler and fulfilment, free of `server-only` so `fulfill.test.ts` runs it with mocks. `server.ts`: wiring with the service role key.
+  - A payment counts only after it is fetched back from Moyasar and matches its checkout's amount and currency. Every sale writes a `purchases` row (`provider_ref` unique); level access comes from those rows.
+  - `/books/[level]` (printable books) is for buyers only.
 - **Rate limit:** `rateLimit(req, userId)` in `src/lib/api.ts`, shared through Postgres (`hit_rate_limit`).
 
 ## Conventions

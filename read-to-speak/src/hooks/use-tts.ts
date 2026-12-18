@@ -86,7 +86,11 @@ const rateListeners = new Set<() => void>();
 
 function getRate(): number {
   if (rate === null) {
-    const saved = Number(typeof window !== "undefined" ? window.localStorage.getItem(RATE_KEY) : NaN);
+    let saved = NaN;
+    try {
+      // Storage can be blocked (privacy settings); reading it then throws a SecurityError.
+      if (typeof window !== "undefined") saved = Number(window.localStorage.getItem(RATE_KEY));
+    } catch {}
     rate = RATES.includes(saved as (typeof RATES)[number]) ? saved : 0.85;
   }
   return rate;

@@ -21,9 +21,11 @@ interface Props {
   lesson: Lesson;
   next: LessonSummary | null;
   chatOpening: string;
+  /** Admin preview of an unpublished copy: the AI steps ask for that copy. */
+  preview?: boolean;
 }
 
-export function LessonPlayer({ lesson, next, chatOpening }: Props) {
+export function LessonPlayer({ lesson, next, chatOpening, preview = false }: Props) {
   const p = useLessonProgress(lesson.id);
   const { progress } = p;
   const stats = lessonStats(progress, lesson.words.length);
@@ -69,10 +71,11 @@ export function LessonPlayer({ lesson, next, chatOpening }: Props) {
           {step.id === "shadow" && <ShadowStep lesson={lesson} done={progress.shadowDone} onToggle={p.toggleShadow} />}
           {step.id === "read" && <ReadStep lesson={lesson} />}
           {step.id === "words" && <WordsStep lesson={lesson} />}
-          {step.id === "speak" && <SpeakStep lesson={lesson} uses={progress.wordUses} onUses={p.addWordUses} />}
+          {step.id === "speak" && <SpeakStep lesson={lesson} preview={preview} uses={progress.wordUses} onUses={p.addWordUses} />}
           {step.id === "chat" && (
             <ChatStep
               lesson={lesson}
+              preview={preview}
               opening={chatOpening}
               saved={progress.chat}
               uses={progress.wordUses}

@@ -7,7 +7,7 @@ import { LEVELS, type Lesson } from "@/lib/lesson-schema";
 import { getAllLessons } from "@/lib/lessons";
 import { LessonProgressSchema, SQUARES_PER_WORD, STEP_IDS } from "@/lib/progress/store";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
-import { getAccess, planLabel } from "@/lib/access";
+import { getAccess, planLabel, type Access } from "@/lib/access";
 import { createUserSupabase, getCurrentUser } from "@/lib/supabase/server";
 
 export const metadata: Metadata = { title: "حسابي", robots: { index: false } };
@@ -31,7 +31,7 @@ async function Dashboard() {
   if (!user) redirect("/signin?next=/me");
   const supabase = (await createUserSupabase())!;
 
-  const [lessons, progress, attempts, plan] = await Promise.all([
+  const [lessons, progress, attempts, access] = await Promise.all([
     getAllLessons(),
     supabase.from("lesson_progress").select("lesson_id, state, completed_at").eq("user_id", user.id),
     supabase
@@ -40,7 +40,7 @@ async function Dashboard() {
       .eq("user_id", user.id)
       .order("created_at", { ascending: false })
       .limit(300),
-    getAccess().then(planLabel),
+    getAccess(),
   ]);
   if (progress.error) console.error(`[me] progress: ${progress.error.message}`);
   if (attempts.error) console.error(`[me] attempts: ${attempts.error.message}`);
@@ -63,10 +63,12 @@ async function Dashboard() {
       <section className="card flex flex-wrap items-center justify-between gap-4 p-5" aria-label="الحساب">
         <div className="min-w-0">
           <p className="en truncate font-semibold">{user.email}</p>
-          <p className="text-sm text-muted">الخطة: {plan}</p>
+          <p className="text-sm text-muted">الخطة: {planLabel(access)}</p>
         </div>
         <SignOutButton />
       </section>
+
+      <BooksSection access={access} />
 
       <section aria-labelledby="totals" className="grid grid-cols-3 gap-3">
         <h2 id="totals" className="sr-only">
@@ -210,5 +212,35 @@ function MeSkeleton() {
       </div>
       <div className="card h-56 animate-pulse" />
     </div>
+  );
+}
+
+/** Printable books of the levels the learner owns, or a way to buy them. */
+function BooksSection({ access }: { access: Access }) {
+  const owned = LEVELS.filter((l) => access.admin || access.allLevels || access.levels.has(l));
+  return (
+    <section className="card space-y-3 p-5" aria-labelledby="books">
+      <h2 id="books" className="text-lg font-bold">
+        كتبك للطباعة
+      </h2>
+      {owned.length ? (
+        <ul className="flex flex-wrap gap-2">
+          {owned.map((l) => (
+            <li key={l}>
+              <Link href={`/books/${encodeURIComponent(l)}`} className="btn btn-secondary btn-sm en">
+                {l}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="text-sm text-muted">
+          اشترِ مستوى أو السلسلة كاملة لتفتح كل الدروس وتحصل على الكتب بنسخة PDF.{" "}
+          <Link href="/pricing" className="underline underline-offset-4">
+            الأسعار
+          </Link>
+        </p>
+      )}
+    </section>
   );
 }

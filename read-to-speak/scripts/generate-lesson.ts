@@ -59,10 +59,15 @@ async function main() {
   const sameBook = existing.filter((l) => l.level === level.data && l.book === book);
   const order = values.order ? Number(values.order) : nextOrder(existing, level.data, book);
   if (!Number.isInteger(order) || order < 1 || order > 99) usage("--order must be an integer from 1 to 99");
-  if (sameBook.some((l) => l.order === order) && !values.force) usage(`level ${level.data} book ${book} already has a lesson with order ${order} (use --order or --force)`);
 
   const id = values.id ?? defaultLessonId(level.data, title);
   if (!LESSON_ID_PATTERN.test(id)) usage(`invalid id "${id}" (lowercase letters, digits and dashes)`);
+  // --force only replaces the lesson with this id. Two lessons in one slot break the build,
+  // so a slot held by another lesson is refused before any AI call is paid for.
+  const holder = sameBook.find((l) => l.order === order);
+  if (holder && holder.id !== id) {
+    usage(`level ${level.data} book ${book} order ${order} is already "${holder.id}" (choose another --order, or pass --id ${holder.id} --force to replace it)`);
+  }
   const file = path.join(LESSONS_DIR, `${id}.json`);
   if (fs.existsSync(file) && !values.force) usage(`${path.relative(process.cwd(), file)} already exists (use --force to overwrite)`);
 

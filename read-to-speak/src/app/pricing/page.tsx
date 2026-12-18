@@ -1,34 +1,97 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BuyButton } from "@/components/payments/BuyButton";
 import { Icon } from "@/components/ui/Icon";
+import { LEVELS } from "@/lib/lesson-schema";
+import { formatSAR, priceHalalas, vatIncluded, vatPercent, type ProductId } from "@/lib/payments/products";
+import { isTestMode, paymentsEnabled } from "@/lib/payments/server";
 
 export const metadata: Metadata = {
-  title: "الخطط",
-  description: "الخطة المجانية تفتح الدرس الأول من كل مستوى. افتح مستوى كاملًا أو السلسلة كلها.",
+  title: "الخطط والأسعار",
+  description: "ابدأ مجانًا بالدرس الأول من كل مستوى. اشترِ مستوى كاملًا (كتابين) أو السلسلة كلها (12 كتابًا).",
 };
 
-const PLANS = [
-  { name: "مجانية", detail: "الدرس الأول من كل مستوى من المستويات الستة.", note: "متاحة الآن" },
-  { name: "مستوى واحد", detail: "كل دروس مستوى واحد: الكتابان كاملان.", note: "الدفع قريبًا" },
-  { name: "السلسلة كاملة", detail: "كل الدروس من A2 إلى C1، مع حفظ تقدّمك على كل أجهزتك.", note: "الدفع قريبًا" },
-];
+const LEVEL_NOTES: Record<(typeof LEVELS)[number], string> = {
+  A2: "أساسيات الحديث اليومي",
+  B1: "مواقف الحياة والعمل",
+  "B1+": "تعبير أطول وأوضح",
+  B2: "نقاش وآراء",
+  "B2+": "طلاقة في مواضيع أعمق",
+  C1: "لغة متقدّمة ودقيقة",
+};
+
+function Price({ product }: { product: ProductId }) {
+  const total = priceHalalas(product);
+  const vat = vatIncluded(total, vatPercent());
+  return (
+    <p>
+      <span className="font-display text-2xl font-bold">{formatSAR(total)}</span>
+      <span className="block text-xs text-muted">
+        شامل ضريبة القيمة المضافة {vatPercent()}٪ ({formatSAR(vat)}) · دفعة واحدة
+      </span>
+    </p>
+  );
+}
 
 export default function PricingPage() {
+  const enabled = paymentsEnabled();
+  const buyLabel = enabled ? "اشترِ الآن" : "الدفع غير مفعّل بعد";
   return (
-    <div className="mx-auto max-w-3xl space-y-6 pt-4">
+    <div className="mx-auto max-w-4xl space-y-8 pt-4">
       <div>
-        <h1 className="text-3xl font-bold">الخطط</h1>
-        <p className="mt-2 text-muted">ابدأ مجانًا. الدفع الإلكتروني يُضاف قريبًا، وحين يُفعّل تُفتح الدروس في حسابك مباشرة.</p>
+        <h1 className="text-3xl font-bold">الخطط والأسعار</h1>
+        <p className="mt-2 text-muted">
+          ابدأ مجانًا. حين تشتري، تُفتح الدروس في حسابك مباشرة وتبقى لك، مع نسخة كتب قابلة للطباعة. الدفع بمدى أو Apple Pay أو البطاقة الائتمانية عبر
+          بوابة ميسّر الآمنة.
+        </p>
+        {enabled && isTestMode() && (
+          <p className="mt-3 rounded-xl bg-accent-soft p-3 text-sm font-semibold">وضع التجربة: لا تُخصم أي مبالغ حقيقية.</p>
+        )}
       </div>
-      <ul className="grid gap-3 sm:grid-cols-3">
-        {PLANS.map((p) => (
-          <li key={p.name} className="card flex flex-col gap-2 p-5">
-            <h2 className="text-xl font-bold">{p.name}</h2>
-            <p className="flex-1 text-muted">{p.detail}</p>
-            <span className="text-sm font-semibold">{p.note}</span>
-          </li>
-        ))}
-      </ul>
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        <section className="card flex flex-col gap-3 p-5" aria-labelledby="free">
+          <h2 id="free" className="text-xl font-bold">
+            مجانية
+          </h2>
+          <p className="flex-1 text-muted">الدرس الأول من كل مستوى من المستويات الستة، بكل خطواته.</p>
+          <p className="font-display text-2xl font-bold">0 ر.س</p>
+          <Link href="/#levels" className="btn btn-secondary w-full">
+            ابدأ الآن
+          </Link>
+        </section>
+        <section className="card flex flex-col gap-3 border-2 border-accent p-5" aria-labelledby="series">
+          <h2 id="series" className="text-xl font-bold">
+            السلسلة كاملة
+          </h2>
+          <p className="flex-1 text-muted">كل المستويات الستة من A2 إلى C1، أي اثنا عشر كتابًا بكل دروسها، وكل كتاب بنسخة للطباعة.</p>
+          <Price product="series" />
+          <BuyButton product="series" label={enabled ? "اشترِ السلسلة" : buyLabel} primary disabled={!enabled} />
+        </section>
+      </div>
+
+      <section aria-labelledby="levels" className="space-y-3">
+        <h2 id="levels" className="text-2xl font-bold">
+          مستوى واحد (كتابان)
+        </h2>
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {LEVELS.map((level) => {
+            const product = `level-${level}` as const;
+            return (
+              <li key={level} className="card flex flex-col gap-3 p-5">
+                <div>
+                  <h3 className="en font-display text-xl font-bold">{level}</h3>
+                  <p className="text-sm text-muted">{LEVEL_NOTES[level]}</p>
+                </div>
+                <Price product={product} />
+                <BuyButton product={product} label={enabled ? `اشترِ المستوى ${level}` : buyLabel} disabled={!enabled} />
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+
+      <p className="text-sm text-muted">تحتاج إلى حساب لتُحفظ مشترياتك. بعد الدفع تجد كتبك للطباعة في صفحة «حسابي».</p>
       <Link href="/#levels" className="btn btn-secondary">
         <Icon name="next" className="h-5 w-5 rotate-180" />
         العودة إلى الدروس

@@ -2,7 +2,7 @@
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { localStorageAdapter, setProgressStorage } from "./store";
-import { createAccountProgressStorage, userCacheKey, type AccountProgressStorage } from "./supabase-storage";
+import { createAccountProgressStorage, pendingKey, userCacheKey, type AccountProgressStorage } from "./supabase-storage";
 
 /** Switches the progress store between this device (signed out) and the account (signed in). */
 let active: { userId: string; storage: AccountProgressStorage } | null = null;
@@ -19,21 +19,30 @@ export function activateAccountProgress(supabase: SupabaseClient, userId: string
   });
 }
 
-/** Uploads anything still waiting (call before signing out). */
-export async function flushAccountProgress(): Promise<void> {
-  await active?.storage.flush();
+/** Uploads anything still waiting (call before signing out). Resolves true when nothing is left. */
+export async function flushAccountProgress(): Promise<boolean> {
+  if (!active) return true;
+  await active.storage.flush();
+  return !active.storage.hasPending();
 }
 
-/** Back to device-only progress. The account's cached copy is removed from this device. */
+/**
+ * Back to device-only progress. The account's cached copy is removed from this device, unless
+ * some change could not be uploaded: then it stays, and is uploaded at the next sign-in.
+ */
 export function deactivateAccountProgress(): void {
   if (!active) return;
   const { userId, storage } = active;
+  const keep = storage.hasPending();
   storage.dispose();
   active = null;
-  try {
-    window.localStorage.removeItem(userCacheKey(userId));
-  } catch {
-    /* ignore */
+  if (!keep) {
+    try {
+      window.localStorage.removeItem(userCacheKey(userId));
+      window.localStorage.removeItem(pendingKey(userId));
+    } catch {
+      /* ignore */
+    }
   }
   setProgressStorage(localStorageAdapter);
 }

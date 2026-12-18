@@ -46,7 +46,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:right-2 focus:z-50 btn btn-primary">
           تخطَّ إلى المحتوى
         </a>
-        <header className="sticky top-0 z-30 border-b border-line bg-ground/90 backdrop-blur supports-[backdrop-filter]:bg-ground/75">
+        <header className="print:hidden sticky top-0 z-30 border-b border-line bg-ground/90 backdrop-blur supports-[backdrop-filter]:bg-ground/75">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2">
             <Link href="/" className="flex min-h-11 items-center gap-2 rounded-lg font-display text-lg font-bold">
               <span aria-hidden="true" className="inline-block h-3 w-3 rounded-full bg-accent" />
@@ -63,11 +63,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </div>
           </div>
         </header>
-        <main id="main" className="mx-auto max-w-6xl px-4 pb-16 pt-6">
+        <main id="main" className="mx-auto max-w-6xl px-4 pb-16 pt-6 print:p-0">
           {children}
         </main>
         {accounts && <ProgressSync />}
-        <footer className="border-t border-line py-6 text-center text-sm text-muted">
+        <footer className="print:hidden border-t border-line py-6 text-center text-sm text-muted">
           اقرأ لتتكلم: اللي تتعلمه اليوم، تتكلم فيه اليوم.
         </footer>
       </body>

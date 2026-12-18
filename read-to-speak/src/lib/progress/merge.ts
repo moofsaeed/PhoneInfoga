@@ -43,6 +43,27 @@ export function mergeStates(...states: ProgressState[]): ProgressState {
   return { version: 1, lessons };
 }
 
+/**
+ * The copy a signed-in learner works from after loading the account: the account copy, except
+ * that lessons changed on this device and not uploaded yet (`dirty`) are merged in, and lessons
+ * reset here and not deleted on the account yet (`removed`) stay gone. Lessons that are only in
+ * this device's cache are not brought back: the account dropped them (reset on another device).
+ */
+export function reconcileWithAccount(
+  remote: ProgressState,
+  local: ProgressState,
+  dirty: Iterable<string>,
+  removed: Iterable<string>,
+): ProgressState {
+  const lessons: ProgressState["lessons"] = { ...remote.lessons };
+  for (const id of removed) delete lessons[id];
+  for (const id of dirty) {
+    const mine = local.lessons[id];
+    if (mine) lessons[id] = lessons[id] ? mergeLesson(lessons[id], mine) : mine;
+  }
+  return { version: 1, lessons };
+}
+
 /** True when two lesson records hold the same data, whatever their key order (Postgres jsonb reorders keys). */
 export function sameLesson(a: LessonProgress | undefined, b: LessonProgress | undefined): boolean {
   return canonical(a ?? null) === canonical(b ?? null);

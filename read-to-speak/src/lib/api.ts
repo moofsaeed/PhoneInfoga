@@ -48,8 +48,17 @@ function limitFromEnv(name: string, fallback: number): number {
   return Number.isInteger(n) && n > 0 ? n : fallback;
 }
 
+/**
+ * The client IP as the nearest proxy saw it. Headers set by the platform come first (Vercel
+ * replaces x-forwarded-for and x-real-ip; Nginx usually sets x-real-ip to $remote_addr). In
+ * x-forwarded-for only the right-most hop was added by our proxy: the left ones come from the
+ * client and can be forged, so they are never used.
+ */
 export function clientIp(req: Request): string {
-  return (req.headers.get("x-forwarded-for")?.split(",")[0] ?? req.headers.get("x-real-ip") ?? "local").trim();
+  const platform = req.headers.get("x-vercel-forwarded-for") ?? req.headers.get("x-real-ip");
+  if (platform?.trim()) return platform.split(",")[0].trim();
+  const hops = req.headers.get("x-forwarded-for")?.split(",").map((h) => h.trim()).filter(Boolean) ?? [];
+  return hops.at(-1) ?? "local";
 }
 
 const buckets = new Map<string, { count: number; reset: number }>();
@@ -76,20 +85,31 @@ function minutesLabel(n: number): string {
   return `${n} دقيقة`;
 }
 
-/** Counts one AI request. Returns a 429 response when the hourly limit is used up. */
-export async function rateLimit(req: Request, userId: string | null): Promise<Response | null> {
-  const key = userId ? `ai:user:${userId}` : `ai:ip:${clientIp(req)}`;
-  const limit = userId ? limitFromEnv("RATE_LIMIT_USER_PER_HOUR", 120) : limitFromEnv("RATE_LIMIT_GUEST_PER_HOUR", 60);
-
-  let retryAfter: number | null = null;
+/** One counter hit; returns seconds to wait (0 when allowed). */
+async function hit(key: string, limit: number): Promise<number> {
   const admin = createAdminSupabase();
   if (admin) {
     const { data, error } = await admin.rpc("hit_rate_limit", { p_key: key, p_limit: limit, p_window_seconds: HOUR_SECONDS });
     const row = Array.isArray(data) ? (data[0] as { allowed: boolean; retry_after: number } | undefined) : undefined;
-    if (error || !row) console.error(`[rate-limit] shared limiter unavailable, using memory: ${error?.message ?? "no row"}`);
-    else retryAfter = row.allowed ? 0 : Math.max(1, row.retry_after);
+    if (!error && row) return row.allowed ? 0 : Math.max(1, row.retry_after);
+    console.error(`[rate-limit] shared limiter unavailable, using memory: ${error?.message ?? "no row"}`);
   }
-  retryAfter ??= memoryHit(key, limit, HOUR_SECONDS * 1000);
+  return memoryHit(key, limit, HOUR_SECONDS * 1000);
+}
+
+/**
+ * Counts one AI request. Returns a 429 response when the hourly limit is used up.
+ * Signed-out requests also count against one shared guest budget, a backstop in case
+ * the IP is shared or wrong, so AI spend from anonymous traffic always has a ceiling.
+ */
+export async function rateLimit(req: Request, userId: string | null): Promise<Response | null> {
+  let retryAfter: number;
+  if (userId) {
+    retryAfter = await hit(`ai:user:${userId}`, limitFromEnv("RATE_LIMIT_USER_PER_HOUR", 120));
+  } else {
+    retryAfter = await hit(`ai:ip:${clientIp(req)}`, limitFromEnv("RATE_LIMIT_GUEST_PER_HOUR", 60));
+    if (retryAfter === 0) retryAfter = await hit("ai:guests", limitFromEnv("RATE_LIMIT_GUESTS_TOTAL_PER_HOUR", 1000));
+  }
 
   if (retryAfter > 0) {
     return jsonError(429, `وصلت إلى حدّ التمارين في هذه الساعة. حاول مرة أخرى بعد ${minutesLabel(Math.ceil(retryAfter / 60))} تقريبًا.`, {
@@ -115,4 +135,13 @@ export function aiErrorResponse(e: unknown): Response {
     default:
       return jsonError(502, "تعذّر الوصول إلى المساعد الآن. حاول مرة أخرى بعد قليل.");
   }
+}
+
+/** Starting a payment: a few per hour per learner is plenty, and it bounds calls to Moyasar. */
+export async function checkoutRateLimit(userId: string): Promise<Response | null> {
+  const retryAfter = await hit(`checkout:user:${userId}`, limitFromEnv("RATE_LIMIT_CHECKOUT_PER_HOUR", 10));
+  if (retryAfter === 0) return null;
+  return jsonError(429, `محاولات دفع كثيرة. حاول مرة أخرى بعد ${minutesLabel(Math.ceil(retryAfter / 60))} تقريبًا.`, {
+    "retry-after": String(retryAfter),
+  });
 }

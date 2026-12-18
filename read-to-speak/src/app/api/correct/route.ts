@@ -4,6 +4,7 @@ import { correctionSystemPrompt, correctionUserMessage } from "@/lib/ai/prompts"
 import { canOpenLesson } from "@/lib/access";
 import { aiErrorResponse, jsonError, rateLimit, readJson } from "@/lib/api";
 import { type CorrectionResult } from "@/lib/correction";
+import { getPreviewLesson } from "@/lib/admin";
 import { getLesson } from "@/lib/lessons";
 import { createUserSupabase, getCurrentUser } from "@/lib/supabase/server";
 
@@ -11,6 +12,8 @@ export const maxDuration = 60;
 
 const RequestSchema = z.object({
   lessonId: z.string().min(1).max(80),
+  /** Set by the admin preview: use the lesson being edited (admins only). */
+  preview: z.boolean().optional(),
   promptIndex: z.number().int().min(0).max(2),
   answer: z.string().trim().min(2).max(2000),
 });
@@ -34,7 +37,8 @@ export async function POST(req: Request): Promise<Response> {
   if ("response" in body) return body.response;
   const { lessonId, promptIndex, answer } = body.data;
 
-  const lesson = await getLesson(lessonId);
+  const previewLesson = body.data.preview ? await getPreviewLesson(lessonId) : null;
+  const lesson = previewLesson ?? (await getLesson(lessonId));
   if (!lesson) return jsonError(404, "الدرس غير موجود.");
   if (!(await canOpenLesson(lesson))) return jsonError(403, "هذا الدرس غير متاح في خطتك الحالية.");
   const question = lesson.prompts[promptIndex];
@@ -59,7 +63,7 @@ export async function POST(req: Request): Promise<Response> {
       score: Math.min(10, Math.max(1, Math.round(Number.isFinite(out.score) ? out.score : 5))),
       followup: out.followup.trim().slice(0, 300),
     };
-    if (user) await saveAttempt(user.id, lessonId, promptIndex, answer, result);
+    if (user && !previewLesson) await saveAttempt(user.id, lessonId, promptIndex, answer, result);
     return Response.json(result, { headers: { "cache-control": "no-store" } });
   } catch (e) {
     return aiErrorResponse(e);

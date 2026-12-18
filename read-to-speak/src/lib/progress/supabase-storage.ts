@@ -1,7 +1,7 @@
 "use client";
 
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { mergeStates, sameLesson } from "./merge";
+import { mergeStates, reconcileWithAccount, sameLesson } from "./merge";
 import {
   LessonProgressSchema,
   STEP_IDS,
@@ -20,11 +20,32 @@ export type AccountProgressStorage = ProgressStorage & {
   ready: Promise<void>;
   /** Uploads pending changes now. */
   flush(): Promise<void>;
+  /** True while some change on this device has not reached the account yet. */
+  hasPending(): boolean;
   dispose(): void;
 };
 
 export function userCacheKey(userId: string): string {
   return `${STORAGE_KEY}:user:${userId}`;
+}
+
+/** Lessons changed or reset on this device that the account does not have yet. */
+export function pendingKey(userId: string): string {
+  return `${userCacheKey(userId)}:pending`;
+}
+
+type Pending = { dirty: string[]; removed: string[] };
+
+function readPending(key: string): Pending | null {
+  try {
+    const raw = window.localStorage.getItem(key);
+    if (!raw) return null;
+    const value = JSON.parse(raw) as Partial<Pending>;
+    const ids = (list: unknown) => (Array.isArray(list) ? list.filter((x): x is string => typeof x === "string") : []);
+    return { dirty: ids(value.dirty), removed: ids(value.removed) };
+  } catch {
+    return null;
+  }
 }
 
 function readLocal(key: string): ProgressState {
@@ -48,24 +69,41 @@ function writeLocal(key: string, state: ProgressState) {
  * Progress for a signed-in learner. Reads and writes go to memory first, with a per-user
  * copy in localStorage so the page works offline and loads instantly. Each changed lesson is
  * upserted into `lesson_progress` (one row per lesson, `state` = LessonProgress) after a short
- * pause. On start, the account copy, the cached copy and any signed-out progress on this device
- * are merged (see merge.ts); once that merge is uploaded, the signed-out copy is cleared.
+ * pause. On start, the account copy is taken as it is, except for lessons changed on this device
+ * and not uploaded yet (kept in a pending list in localStorage) and any signed-out progress on this
+ * device: those are merged in (see merge.ts). Once that is uploaded, the signed-out copy is cleared.
  */
 export function createAccountProgressStorage(supabase: SupabaseClient, userId: string): AccountProgressStorage {
   const cacheKey = userCacheKey(userId);
+  const pendKey = pendingKey(userId);
   const anonymous = readLocal(STORAGE_KEY);
-  let memory = mergeStates(readLocal(cacheKey), anonymous);
+  const cached = readLocal(cacheKey);
+  const pending = readPending(pendKey);
+  let memory = mergeStates(cached, anonymous);
   writeLocal(cacheKey, memory);
 
   /** What the server holds, as far as we know. */
   let synced: Record<string, LessonProgress> = {};
   let serverLoaded = false;
-  const dirty = new Set<string>(Object.keys(memory.lessons));
-  const removed = new Set<string>();
+  // Only lessons changed here since the last upload are pushed to the account. Everything else
+  // in the cache is just a copy of the account, so a lesson reset on another device is not
+  // brought back from here. (A cache without a pending list predates it: upload it all once.)
+  const dirty = new Set<string>([...(pending ? pending.dirty : Object.keys(cached.lessons)), ...Object.keys(anonymous.lessons)]);
+  const removed = new Set<string>(pending?.removed ?? []);
   const listeners = new Set<() => void>();
   let timer: ReturnType<typeof setTimeout> | null = null;
   let inflight: Promise<void> | null = null;
   let disposed = false;
+
+  function persistPending() {
+    try {
+      if (dirty.size === 0 && removed.size === 0) window.localStorage.removeItem(pendKey);
+      else window.localStorage.setItem(pendKey, JSON.stringify({ dirty: [...dirty], removed: [...removed] } satisfies Pending));
+    } catch {
+      /* ignore */
+    }
+  }
+  persistPending();
 
   const notify = () => {
     for (const l of listeners) l();
@@ -110,6 +148,7 @@ export function createAccountProgressStorage(supabase: SupabaseClient, userId: s
         // A newer change made while uploading stays dirty.
         if (memory.lessons[id] === state) dirty.delete(id);
       }
+      persistPending();
     }
     if (gone.length) {
       const { error } = await supabase.from("lesson_progress").delete().eq("user_id", userId).in("lesson_id", gone);
@@ -122,6 +161,7 @@ export function createAccountProgressStorage(supabase: SupabaseClient, userId: s
         if (!memory.lessons[id]) removed.delete(id);
       }
     }
+    persistPending();
     return true;
   }
 
@@ -154,11 +194,13 @@ export function createAccountProgressStorage(supabase: SupabaseClient, userId: s
       if (typeof row.lesson_id === "string" && parsed.success) remote.lessons[row.lesson_id] = parsed.data;
     }
     synced = { ...remote.lessons };
-    memory = mergeStates(remote, memory);
+    memory = reconcileWithAccount(remote, memory, dirty, removed);
     dirty.clear();
     for (const [id, lesson] of Object.entries(memory.lessons)) {
       if (!sameLesson(lesson, synced[id])) dirty.add(id);
     }
+    for (const id of [...removed]) if (!synced[id]) removed.delete(id);
+    persistPending();
     serverLoaded = true;
     writeLocal(cacheKey, memory);
     notify();
@@ -177,8 +219,9 @@ export function createAccountProgressStorage(supabase: SupabaseClient, userId: s
     if (document.visibilityState === "hidden" && (dirty.size || removed.size)) void flush();
   };
   const onStorage = (e: StorageEvent) => {
+    // Another tab of this account saved: its copy is the latest. It uploads its own changes.
     if (e.key !== cacheKey) return;
-    memory = mergeStates(memory, readLocal(cacheKey));
+    memory = readLocal(cacheKey);
     notify();
   };
   window.addEventListener("visibilitychange", onHide);
@@ -189,6 +232,7 @@ export function createAccountProgressStorage(supabase: SupabaseClient, userId: s
   return {
     ready,
     flush,
+    hasPending: () => dirty.size > 0 || removed.size > 0,
     load: () => memory,
     save(next) {
       for (const [id, lesson] of Object.entries(next.lessons)) {
@@ -205,6 +249,7 @@ export function createAccountProgressStorage(supabase: SupabaseClient, userId: s
       }
       memory = next;
       writeLocal(cacheKey, memory);
+      persistPending();
       schedule();
     },
     subscribe(onExternalChange) {

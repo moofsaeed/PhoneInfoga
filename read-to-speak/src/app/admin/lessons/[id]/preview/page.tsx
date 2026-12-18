@@ -40,7 +40,7 @@ async function Preview({ params }: { params: PageProps<"/admin/lessons/[id]/prev
         )}
       </div>
       {parsed.success ? (
-        <LessonPlayer lesson={parsed.data} next={null} chatOpening={chatOpening(parsed.data)} />
+        <LessonPlayer lesson={parsed.data} next={null} chatOpening={chatOpening(parsed.data)} preview />
       ) : (
         <p className="card p-5">هذا الدرس غير صالح بعد. صحّح JSON في صفحة التحرير.</p>
       )}
