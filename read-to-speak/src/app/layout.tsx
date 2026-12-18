@@ -53,14 +53,17 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               اقرأ لتتكلم
               <span className="en hidden text-sm font-medium text-muted sm:inline">Read to Speak</span>
             </Link>
-            <div className="flex items-center gap-1">
+            <nav aria-label="روابط الموقع" className="flex items-center gap-1">
+              <Link href="/pricing" className="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium hover:bg-surface-2">
+                الأسعار
+              </Link>
               {accounts && (
                 <Suspense fallback={<span className="inline-block h-11 w-11" aria-hidden="true" />}>
                   <AccountLink />
                 </Suspense>
               )}
               <ThemeToggle />
-            </div>
+            </nav>
           </div>
         </header>
         <main id="main" className="mx-auto max-w-6xl px-4 pb-16 pt-6 print:p-0">
