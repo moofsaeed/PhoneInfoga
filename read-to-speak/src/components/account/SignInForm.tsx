@@ -25,11 +25,8 @@ export function SignInForm() {
     setStatus({ kind: "sending" });
     const { error } = await supabase.auth.signInWithOtp({ email: address, options: { emailRedirectTo: callbackUrl() } });
     if (error) {
-      console.error(`[auth] ${error.message}`);
-      setStatus({
-        kind: "error",
-        message: error.status === 429 ? "أُرسلت روابط كثيرة. انتظر دقيقة ثم حاول مرة أخرى." : "تعذّر إرسال الرابط. تأكد من البريد وحاول مرة أخرى.",
-      });
+      console.error(`[auth] ${error.code ?? error.status}: ${error.message}`);
+      setStatus({ kind: "error", message: signInErrorMessage(error.code, error.status) });
       return;
     }
     setStatus({ kind: "sent", email: address });
@@ -122,4 +119,24 @@ function GoogleMark() {
       <path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.6 2.8C6.6 7.4 9.1 5.4 12 5.4z" />
     </svg>
   );
+}
+
+/** Arabic message for a failed magic-link request. The code is shown so a site owner can find the cause. */
+function signInErrorMessage(code: string | undefined, status: number | undefined): string {
+  const tag = code ? ` (${code})` : status ? ` (${status})` : "";
+  switch (code) {
+    case "over_email_send_rate_limit":
+      return `أُرسلت روابط كثيرة في وقت قصير. حاول مرة أخرى بعد ساعة تقريبًا.${tag}`;
+    case "email_address_invalid":
+    case "validation_failed":
+      return `هذا البريد غير صحيح. تأكد من كتابته وحاول مرة أخرى.${tag}`;
+    case "email_address_not_authorized":
+      return `لا يستطيع الموقع إرسال رسائل إلى هذا البريد بعد. حاول لاحقًا أو تواصل معنا.${tag}`;
+    case "signup_disabled":
+    case "otp_disabled":
+    case "email_provider_disabled":
+      return `الدخول بالبريد غير مفعّل حاليًا.${tag}`;
+  }
+  if (status === 429) return `أُرسلت روابط كثيرة. انتظر قليلًا ثم حاول مرة أخرى.${tag}`;
+  return `تعذّر إرسال الرابط الآن. حاول مرة أخرى بعد قليل.${tag}`;
 }
