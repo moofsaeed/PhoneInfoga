@@ -259,7 +259,8 @@ npx supabase status       # لعرض المفاتيح مرة أخرى
 
 1. طبّق الهجرات: `npx supabase link --project-ref …` ثم `npx supabase db push`، أو الصق ملفات `supabase/migrations/` بالترتيب في SQL Editor. يمكن تشغيلها أكثر من مرة بأمان.
 2. في Authentication → URL Configuration: اجعل Site URL عنوان موقعك، وأضف `https://موقعك/auth/callback` إلى Redirect URLs.
-3. لدخول Google: أنشئ OAuth client في Google Cloud، وضع عنوان الاستدعاء الذي يعرضه Supabase، وفعّل المزوّد في Authentication → Providers، ثم ضع `NEXT_PUBLIC_AUTH_GOOGLE=true`.
+3. رمز الدخول: رسالة الدخول فيها رمز من ٦ أرقام يعمل في أي متصفح، ورابط يعمل في المتصفح الذي طُلب منه فقط. في Authentication → Emails الصق `supabase/templates/magic_link.html` في قالب Magic Link، و`supabase/templates/confirmation.html` في قالب Confirm signup. وتأكد أن Email OTP Length يساوي 6 في إعدادات مزوّد Email.
+4. لدخول Google: أنشئ OAuth client في Google Cloud، وضع عنوان الاستدعاء الذي يعرضه Supabase، وفعّل المزوّد في Authentication → Providers، ثم ضع `NEXT_PUBLIC_AUTH_GOOGLE=true`.
 
 ### ماذا يحدث
 

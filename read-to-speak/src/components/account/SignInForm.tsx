@@ -4,9 +4,11 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { Icon } from "@/components/ui/Icon";
 import { getBrowserSupabase } from "@/lib/supabase/client";
+import { normalizeCode } from "@/lib/supabase/auth-code";
 import { GOOGLE_SIGN_IN_ENABLED, safeNextPath } from "@/lib/supabase/config";
 
 type Status = { kind: "idle" } | { kind: "sending" } | { kind: "sent"; email: string } | { kind: "error"; message: string };
+type CodeStatus = { kind: "idle" } | { kind: "checking" } | { kind: "error"; message: string };
 
 export function SignInForm() {
   const params = useSearchParams();
@@ -14,6 +16,8 @@ export function SignInForm() {
   const linkFailed = params.get("error") === "1";
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>({ kind: "idle" });
+  const [code, setCode] = useState("");
+  const [codeStatus, setCodeStatus] = useState<CodeStatus>({ kind: "idle" });
 
   const callbackUrl = () => `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}`;
 
@@ -29,7 +33,30 @@ export function SignInForm() {
       setStatus({ kind: "error", message: signInErrorMessage(error.code, error.status) });
       return;
     }
+    setCode("");
+    setCodeStatus({ kind: "idle" });
     setStatus({ kind: "sent", email: address });
+  }
+
+  /** The code in the email works in any browser, unlike the link, which needs the browser that asked for it. */
+  async function checkCode(e: React.FormEvent) {
+    e.preventDefault();
+    const supabase = getBrowserSupabase();
+    const token = normalizeCode(code);
+    if (!supabase || status.kind !== "sent") return;
+    if (token.length < 6) {
+      setCodeStatus({ kind: "error", message: "اكتب الرمز كاملًا كما وصلك في البريد." });
+      return;
+    }
+    setCodeStatus({ kind: "checking" });
+    const { error } = await supabase.auth.verifyOtp({ email: status.email, token, type: "email" });
+    if (error) {
+      console.error(`[auth] ${error.code ?? error.status}: ${error.message}`);
+      setCodeStatus({ kind: "error", message: codeErrorMessage(error.code, error.status) });
+      return;
+    }
+    // A full load, so the server sees the new session cookie everywhere.
+    window.location.assign(next);
   }
 
   async function google() {
@@ -40,20 +67,53 @@ export function SignInForm() {
   }
 
   if (status.kind === "sent") {
+    const checking = codeStatus.kind === "checking";
     return (
-      <div className="card p-5" role="status">
-        <div className="flex items-center gap-3">
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-success-soft text-success">
-            <Icon name="mail" />
-          </span>
-          <h2 className="text-xl font-bold">افتح بريدك</h2>
+      <div className="card space-y-4 p-5">
+        <div role="status">
+          <div className="flex items-center gap-3">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-success-soft text-success">
+              <Icon name="mail" />
+            </span>
+            <h2 className="text-xl font-bold">افتح بريدك</h2>
+          </div>
+          <p className="mt-3">
+            أرسلنا رسالة الدخول إلى <span className="en inline font-semibold">{status.email}</span>. فيها رمز من ٦ أرقام ورابط.
+          </p>
         </div>
-        <p className="mt-3">
-          أرسلنا رابط الدخول إلى <span className="en inline font-semibold">{status.email}</span>. افتحه من هذا المتصفح نفسه.
-        </p>
-        <p className="mt-2 text-sm text-muted">لم يصل؟ انظر في مجلد الرسائل غير المرغوبة، أو أعد الإرسال بعد دقيقة.</p>
-        <button type="button" className="btn btn-ghost btn-sm mt-3" onClick={() => setStatus({ kind: "idle" })}>
-          استخدم بريدًا آخر
+        <form onSubmit={checkCode} className="space-y-3">
+          <label htmlFor="code" className="block font-semibold">
+            اكتب الرمز هنا
+          </label>
+          <input
+            id="code"
+            name="code"
+            required
+            autoComplete="one-time-code"
+            inputMode="numeric"
+            dir="ltr"
+            maxLength={12}
+            className="field en text-center text-2xl tracking-[0.4em]"
+            placeholder="••••••"
+            value={code}
+            onChange={(e) => setCode(e.target.value)}
+            aria-describedby="code-help"
+          />
+          <button type="submit" className="btn btn-primary w-full" disabled={checking}>
+            {checking ? "جارٍ التحقق…" : "ادخل بالرمز"}
+          </button>
+          <p id="code-help" className="text-sm text-muted">
+            الرمز يعمل في أي متصفح. أما الرابط فافتحه من هذا المتصفح نفسه.
+          </p>
+          {codeStatus.kind === "error" && (
+            <p role="alert" className="rounded-xl bg-danger-soft p-3 text-sm">
+              {codeStatus.message}
+            </p>
+          )}
+        </form>
+        <p className="text-sm text-muted">لم تصل الرسالة؟ انظر في مجلد الرسائل غير المرغوبة، أو أعد الإرسال بعد دقيقة.</p>
+        <button type="button" className="btn btn-ghost btn-sm" onClick={() => setStatus({ kind: "idle" })}>
+          أعد الإرسال أو استخدم بريدًا آخر
         </button>
       </div>
     );
@@ -63,7 +123,7 @@ export function SignInForm() {
     <div className="card space-y-5 p-5">
       {linkFailed && status.kind === "idle" && (
         <p role="alert" className="rounded-xl bg-danger-soft p-3 text-sm">
-          انتهت صلاحية الرابط أو استُخدم من قبل. اطلب رابطًا جديدًا.
+          لم ينجح الرابط: ربما انتهت صلاحيته، أو فُتح في متصفح غير الذي طلبته منه. اطلب رسالة جديدة وادخل بالرمز.
         </p>
       )}
       <form onSubmit={sendLink} className="space-y-3">
@@ -84,9 +144,9 @@ export function SignInForm() {
         />
         <button type="submit" className="btn btn-primary w-full" disabled={status.kind === "sending"}>
           <Icon name="mail" />
-          {status.kind === "sending" ? "جارٍ الإرسال…" : "أرسل لي رابط الدخول"}
+          {status.kind === "sending" ? "جارٍ الإرسال…" : "أرسل لي رمز الدخول"}
         </button>
-        <p className="text-sm text-muted">بلا كلمة مرور: نرسل لك رابطًا تضغطه فتدخل.</p>
+        <p className="text-sm text-muted">بلا كلمة مرور: نرسل لك رمزًا من ٦ أرقام ورابطًا، واختر الأسهل لك.</p>
       </form>
       {GOOGLE_SIGN_IN_ENABLED && (
         <>
@@ -138,5 +198,14 @@ function signInErrorMessage(code: string | undefined, status: number | undefined
       return `الدخول بالبريد غير مفعّل حاليًا.${tag}`;
   }
   if (status === 429) return `أُرسلت روابط كثيرة. انتظر قليلًا ثم حاول مرة أخرى.${tag}`;
-  return `تعذّر إرسال الرابط الآن. حاول مرة أخرى بعد قليل.${tag}`;
+  return `تعذّر إرسال رسالة الدخول الآن. حاول مرة أخرى بعد قليل.${tag}`;
+}
+
+/** Arabic message for a code that was not accepted. */
+function codeErrorMessage(code: string | undefined, status: number | undefined): string {
+  const tag = code ? ` (${code})` : status ? ` (${status})` : "";
+  if (code === "over_request_rate_limit" || status === 429) return `محاولات كثيرة. انتظر قليلًا ثم حاول مرة أخرى.${tag}`;
+  if (code === "otp_expired" || code === "invalid_credentials" || status === 403 || status === 400)
+    return `الرمز غير صحيح أو انتهت صلاحيته. تأكد منه، أو اطلب رسالة جديدة واستخدم أحدث رمز.${tag}`;
+  return `تعذّر التحقق من الرمز الآن. حاول مرة أخرى بعد قليل.${tag}`;
 }
