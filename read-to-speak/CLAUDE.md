@@ -4,7 +4,7 @@ Read `AGENTS.md` first. It holds the Next.js 16 rule: read the guide in `node_mo
 
 ## What this is
 
-"اقرأ لتتكلم / Read to Speak" is an English-speaking course for Arabic-speaking adults, A2 → C1. It has 6 levels, and each level has 2 books.
+"اقرأ لتتكلم / Read to Speak" is an English-speaking course for Arabic-speaking adults, Pre-A1 → C1. It has 8 levels (Pre-A1 تمهيدي, A1, A2, B1, B1+, B2, B2+, C1), and each level has 2 books.
 
 Every lesson is one study session in six steps:
 - input: `listen`, `shadow`, `read`, `words`;
@@ -21,6 +21,7 @@ The product's one rule: **every new word is used in speech in the same session.*
 - **Speech:** the browser's Web Speech API, in `src/hooks/use-tts.ts` and `src/hooks/use-speech-recognition.ts`.
 - **Progress:** `src/lib/progress/store.ts`, through the hook in `src/hooks/use-progress.ts`. It is kept in localStorage behind a replaceable `ProgressStorage` adapter (`setProgressStorage`). For signed-in users, `src/lib/progress/supabase-storage.ts` replaces it (registered by `ProgressSync`): it merges local progress into the account (`merge.ts`) and upserts `lesson_progress` with a debounce. Components never talk to Supabase for progress.
 - **Practice (motivation):** `src/lib/progress/practice.ts` derives points (XP), level, daily goal, streak (one missed day a week forgiven), badges and spaced word review (1, 3, 7, 16, 35 days) from the progress state. Its data (`wordReview`, `dayXp`) lives inside each lesson's record, so it syncs with no extra table. Pages: `/review`, `/progress`; the home page shows the "today" dashboard to learners who have started. The research behind it is in `content/method-review.md` and `/method`.
+- **Placement test (optional):** `/placement`, in `src/lib/placement/` (item bank, adaptive routing, can-do statements) and `src/components/placement/PlacementTest.tsx`. The result stays on the device (`iqra-placement`); the lessons page marks the suggested level. Specification and sources: `content/placement-test.md`. Keep every level's bank at 6+ written and 2+ listening items (the test file checks it).
 - **Accounts (optional):** Supabase through `@supabase/ssr`, in `src/lib/supabase/`. Every feature must still work with no Supabase env (signed out, everything open). The database lives in `supabase/migrations/`; add a new migration file, never edit an applied one.
 - **Access:** `src/lib/access.ts` decides who opens which lesson (free = book 1, lesson 1 of each level; `profiles.plan` or `purchases` for the rest). Check it on the server: in the lesson page and in every AI route. `profiles.plan` stays not writable from the browser.
 - **Lessons source:** `src/lib/lessons.ts` merges the JSON files with published rows of the `lessons` table (admin-created in `/admin`). Read lessons only through its functions; after a write, call `updateTag(LESSONS_TAG)`.

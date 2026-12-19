@@ -1,0 +1,96 @@
+{
+  "id": "a1-pets-at-home",
+  "level": "A1",
+  "book": 2,
+  "order": 6,
+  "title": "Pets at Home",
+  "titleAr": "حيوانات أليفة في البيت",
+  "text": "Many people in my building have pets. I have two kinds: a cat and some fish.\n\nMy cat is called Lulu. She is white and very soft. I feed her twice a day, in the morning and in the evening. She likes fish and chicken. Every week, I clean her box. Lulu sleeps on my bed every night.\n\nMy fish live in a big glass tank in the living room. There are six fish, orange and blue. I feed them a little food every morning. Once a month, my son and I clean the tank. It takes an hour.\n\nMy neighbor has a beautiful green bird. It lives in a big cage near the window. It can say \"Hello!\" and \"Good morning!\"\n\nDo you have a pet? Pets need time and love, but they make us happy.",
+  "words": [
+    {
+      "word": "pet",
+      "forms": [
+        "pets"
+      ],
+      "meaningAr": "حيوان أليف",
+      "example": "My son wants a pet."
+    },
+    {
+      "word": "feed",
+      "forms": [
+        "feeds",
+        "fed",
+        "feeding"
+      ],
+      "meaningAr": "يُطعِم",
+      "example": "I feed the cat in the morning."
+    },
+    {
+      "word": "fish",
+      "forms": [],
+      "meaningAr": "سمك؛ سمكة",
+      "example": "There are three fish in the tank."
+    },
+    {
+      "word": "cage",
+      "forms": [
+        "cages"
+      ],
+      "meaningAr": "قفص",
+      "example": "The bird is in its cage."
+    },
+    {
+      "word": "clean",
+      "forms": [
+        "cleans",
+        "cleaned",
+        "cleaning"
+      ],
+      "meaningAr": "نظيف؛ ينظّف",
+      "example": "I clean my room on Saturday."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What color is Lulu?",
+      "options": [
+        "Black",
+        "White",
+        "Orange"
+      ],
+      "answer": "White"
+    },
+    {
+      "question": "How often does the writer feed Lulu?",
+      "options": [
+        "Once a day",
+        "Twice a day",
+        "Every week"
+      ],
+      "answer": "Twice a day"
+    },
+    {
+      "question": "How many fish are there?",
+      "options": [
+        "Two",
+        "Six",
+        "Ten"
+      ],
+      "answer": "Six"
+    },
+    {
+      "question": "What can the neighbor's bird say?",
+      "options": [
+        "Hello and Good morning",
+        "Its name",
+        "Goodbye"
+      ],
+      "answer": "Hello and Good morning"
+    }
+  ],
+  "prompts": [
+    "Do you have a pet? What is its name?",
+    "Who feeds the pets or animals in your family?",
+    "Do you like birds in a cage? Why or why not?"
+  ]
+}

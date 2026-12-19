@@ -1,0 +1,96 @@
+{
+  "id": "a1-new-clothes",
+  "level": "A1",
+  "book": 1,
+  "order": 6,
+  "title": "New Clothes",
+  "titleAr": "ملابس جديدة",
+  "text": "Reem needs new clothes for her new job. On Saturday, she goes to a clothes shop in the mall.\n\nShe sees a beautiful blue dress. \"Can I try on this dress, please?\" she asks.\n\"Of course,\" says the shop assistant. \"What size are you?\"\n\"Medium, I think.\"\n\nReem tries on the dress, but it is too big. \"Do you have a small size?\" she asks. The assistant brings a small one. It is perfect!\n\n\"How much is it?\" Reem asks.\n\"Four hundred riyals.\"\n\"Oh, that's expensive!\" Reem looks at another dress. It is grey and cheaper, only two hundred riyals. But she really likes the blue one.\n\nIn the end, Reem buys the blue dress. \"It's expensive,\" she says, \"but I love it.\"",
+  "words": [
+    {
+      "word": "size",
+      "forms": [
+        "sizes"
+      ],
+      "meaningAr": "مقاس؛ حجم",
+      "example": "What size are your shoes?"
+    },
+    {
+      "word": "big",
+      "forms": [
+        "bigger",
+        "biggest"
+      ],
+      "meaningAr": "كبير",
+      "example": "This shirt is too big."
+    },
+    {
+      "word": "small",
+      "forms": [
+        "smaller",
+        "smallest"
+      ],
+      "meaningAr": "صغير",
+      "example": "I need a small size."
+    },
+    {
+      "word": "try on",
+      "forms": [
+        "tries on",
+        "tried on",
+        "trying on"
+      ],
+      "meaningAr": "يجرّب (ملابس)",
+      "example": "Can I try on these shoes?"
+    },
+    {
+      "word": "expensive",
+      "forms": [],
+      "meaningAr": "غالٍ؛ باهظ الثمن",
+      "example": "This phone is expensive."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why does Reem need new clothes?",
+      "options": [
+        "For a wedding",
+        "For her new job",
+        "For a holiday"
+      ],
+      "answer": "For her new job"
+    },
+    {
+      "question": "What is the problem with the first dress?",
+      "options": [
+        "It is too small",
+        "It is too big",
+        "It is the wrong color"
+      ],
+      "answer": "It is too big"
+    },
+    {
+      "question": "How much is the blue dress?",
+      "options": [
+        "Two hundred riyals",
+        "Four hundred riyals",
+        "Forty riyals"
+      ],
+      "answer": "Four hundred riyals"
+    },
+    {
+      "question": "Which dress does Reem buy?",
+      "options": [
+        "The grey dress",
+        "The blue dress",
+        "No dress"
+      ],
+      "answer": "The blue dress"
+    }
+  ],
+  "prompts": [
+    "What size are your shoes?",
+    "Do you try on clothes in the shop before you buy them?",
+    "What expensive clothes do you have? Why do you like them?"
+  ]
+}

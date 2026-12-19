@@ -1,0 +1,96 @@
+{
+  "id": "a1-nice-to-meet-you",
+  "level": "A1",
+  "book": 1,
+  "order": 1,
+  "title": "Nice to Meet You",
+  "titleAr": "سعيد بلقائك",
+  "text": "Hi, everyone! My name is Rashid Al-Harbi. I'm thirty-two years old, and I'm from Saudi Arabia. I live in Riyadh, the capital city, with my wife and our two sons.\n\nMy country is very big, and the people are friendly. I speak Arabic at home, and I speak a little English at work. English is an important language for my job. I work for an oil company.\n\nOur address is 15 King Fahd Road. It is a busy street, but our flat is quiet.\n\nNow I'm in an English class. My classmate is Ana. She is from Brazil, and her language is Portuguese. \"Where do you live?\" I ask. \"I live in Al-Olaya, near the big mall,\" she says. \"Nice to meet you, Rashid!\"",
+  "words": [
+    {
+      "word": "country",
+      "forms": [
+        "countries"
+      ],
+      "meaningAr": "بلد؛ دولة",
+      "example": "My country is hot in summer."
+    },
+    {
+      "word": "city",
+      "forms": [
+        "cities"
+      ],
+      "meaningAr": "مدينة",
+      "example": "Jeddah is a big city."
+    },
+    {
+      "word": "live",
+      "forms": [
+        "lives",
+        "lived",
+        "living"
+      ],
+      "meaningAr": "يسكن؛ يعيش",
+      "example": "I live with my family."
+    },
+    {
+      "word": "language",
+      "forms": [
+        "languages"
+      ],
+      "meaningAr": "لغة",
+      "example": "I speak two languages."
+    },
+    {
+      "word": "address",
+      "forms": [
+        "addresses"
+      ],
+      "meaningAr": "عنوان",
+      "example": "What is your address?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How old is Rashid?",
+      "options": [
+        "Twenty-three",
+        "Thirty-two",
+        "Forty"
+      ],
+      "answer": "Thirty-two"
+    },
+    {
+      "question": "Where does Rashid speak English?",
+      "options": [
+        "At home",
+        "At work",
+        "With his sons"
+      ],
+      "answer": "At work"
+    },
+    {
+      "question": "What is his address?",
+      "options": [
+        "15 King Fahd Road",
+        "51 King Fahd Road",
+        "15 Olaya Street"
+      ],
+      "answer": "15 King Fahd Road"
+    },
+    {
+      "question": "Where is Ana from?",
+      "options": [
+        "Brazil",
+        "Portugal",
+        "Spain"
+      ],
+      "answer": "Brazil"
+    }
+  ],
+  "prompts": [
+    "Introduce yourself: your name, your age, your country and your city.",
+    "What languages do you speak? Where do you speak them?",
+    "Where do you live? Do you like your city?"
+  ]
+}

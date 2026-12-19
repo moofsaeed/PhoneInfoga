@@ -1,0 +1,96 @@
+{
+  "id": "a1-sports-i-like",
+  "level": "A1",
+  "book": 1,
+  "order": 4,
+  "title": "Sports I Like",
+  "titleAr": "رياضات أحبّها",
+  "text": "Football is very popular in Saudi Arabia, and Bader loves it. He likes playing football and watching it on TV.\n\nEvery Monday and Wednesday evening, Bader plays football with his friends from work. They play in a small park near his house. Bader is not a great player, but he likes running after the ball and talking with his friends.\n\nOn the weekend, Bader watches football matches on TV. His favorite team is Al-Hilal. When Al-Hilal plays, his whole family watches the match together. His little daughter shouts, \"Goal!\" every time someone kicks the ball.\n\nBader's wife, Sara, doesn't like football. She likes walking and swimming. \"Football is boring,\" she says. \"Twenty-two men and one ball!\"\n\nDo you like sports? What sports do you play or watch?",
+  "words": [
+    {
+      "word": "football",
+      "forms": [],
+      "meaningAr": "كرة القدم",
+      "example": "I play football on Friday."
+    },
+    {
+      "word": "play",
+      "forms": [
+        "plays",
+        "played",
+        "playing"
+      ],
+      "meaningAr": "يلعب",
+      "example": "My children play in the garden."
+    },
+    {
+      "word": "watch",
+      "forms": [
+        "watches",
+        "watched",
+        "watching"
+      ],
+      "meaningAr": "يشاهد",
+      "example": "I watch the news at night."
+    },
+    {
+      "word": "ball",
+      "forms": [
+        "balls"
+      ],
+      "meaningAr": "كرة",
+      "example": "My son has a new ball."
+    },
+    {
+      "word": "match",
+      "forms": [
+        "matches"
+      ],
+      "meaningAr": "مباراة",
+      "example": "The match starts at nine."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "When does Bader play football?",
+      "options": [
+        "Every day",
+        "On Monday and Wednesday evenings",
+        "On the weekend"
+      ],
+      "answer": "On Monday and Wednesday evenings"
+    },
+    {
+      "question": "Where does he play?",
+      "options": [
+        "In a stadium",
+        "In a park near his house",
+        "At work"
+      ],
+      "answer": "In a park near his house"
+    },
+    {
+      "question": "What is his favorite team?",
+      "options": [
+        "Al-Nassr",
+        "Al-Hilal",
+        "Al-Ittihad"
+      ],
+      "answer": "Al-Hilal"
+    },
+    {
+      "question": "What does Sara like?",
+      "options": [
+        "Football",
+        "Walking and swimming",
+        "Watching TV"
+      ],
+      "answer": "Walking and swimming"
+    }
+  ],
+  "prompts": [
+    "Do you like football? Do you play it or watch it?",
+    "What is your favorite sport? When do you play or watch it?",
+    "Tell me about a great match you watched."
+  ]
+}

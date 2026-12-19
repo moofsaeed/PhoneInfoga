@@ -1,0 +1,94 @@
+{
+  "id": "pre-a1-what-time-is-it",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 10,
+  "title": "What Time Is It?",
+  "titleAr": "كم الساعة؟",
+  "text": "Look at the clock. What time is it? It is seven o'clock in the morning.\n\nMona wakes up at six o'clock every morning. She drinks coffee at seven. She goes to work at half past seven. Her work starts at eight o'clock.\n\nMona works for eight hours. One hour is for lunch. She goes home at four o'clock.\n\nAt night, Mona reads a book. She goes to bed at ten o'clock. She sleeps for eight hours.\n\nWhat time is it now?",
+  "words": [
+    {
+      "word": "time",
+      "forms": [
+        "times"
+      ],
+      "meaningAr": "وقت؛ الساعة",
+      "example": "What time is it, please?"
+    },
+    {
+      "word": "clock",
+      "forms": [
+        "clocks"
+      ],
+      "meaningAr": "ساعة حائط",
+      "example": "The clock in my kitchen is big."
+    },
+    {
+      "word": "hour",
+      "forms": [
+        "hours"
+      ],
+      "meaningAr": "ساعة (ستون دقيقة)",
+      "example": "I work for eight hours a day."
+    },
+    {
+      "word": "morning",
+      "forms": [
+        "mornings"
+      ],
+      "meaningAr": "صباح",
+      "example": "I drink tea in the morning."
+    },
+    {
+      "word": "night",
+      "forms": [
+        "nights"
+      ],
+      "meaningAr": "ليل؛ ليلة",
+      "example": "I read at night."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What time does Mona wake up?",
+      "options": [
+        "Six o'clock",
+        "Seven o'clock",
+        "Eight o'clock"
+      ],
+      "answer": "Six o'clock"
+    },
+    {
+      "question": "When does her work start?",
+      "options": [
+        "At seven o'clock",
+        "At eight o'clock",
+        "At four o'clock"
+      ],
+      "answer": "At eight o'clock"
+    },
+    {
+      "question": "How many hours does she work?",
+      "options": [
+        "Four",
+        "Eight",
+        "Ten"
+      ],
+      "answer": "Eight"
+    },
+    {
+      "question": "What does she do at night?",
+      "options": [
+        "She drinks coffee",
+        "She reads a book",
+        "She goes to work"
+      ],
+      "answer": "She reads a book"
+    }
+  ],
+  "prompts": [
+    "What time do you wake up in the morning?",
+    "What time is it now? Look at a clock and say it in English.",
+    "What do you do at night?"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "a1-a-day-in-my-life",
+  "level": "A1",
+  "book": 1,
+  "order": 2,
+  "title": "A Day in My Life",
+  "titleAr": "يوم في حياتي",
+  "text": "Mona is a nurse at a hospital in Dammam. Her day starts very early.\n\nShe gets up at five o'clock. First, she has a shower. Then she has a quick breakfast: an egg, some bread and a cup of tea. She leaves home at six and starts work at seven.\n\nAt work, Mona is always busy. She has lunch at twelve thirty in the hospital café, usually rice and salad. Sometimes she has no time for lunch.\n\nMona finishes work at three. In the afternoon, she rests and calls her mother. In the evening, she cooks dinner for her husband and children. They usually eat dinner together at eight.\n\nMona goes to bed early, at ten o'clock. Tomorrow, her day starts at five again!",
+  "words": [
+    {
+      "word": "breakfast",
+      "forms": [
+        "breakfasts"
+      ],
+      "meaningAr": "الفطور؛ وجبة الإفطار",
+      "example": "I have breakfast at seven."
+    },
+    {
+      "word": "lunch",
+      "forms": [
+        "lunches"
+      ],
+      "meaningAr": "الغداء",
+      "example": "We have lunch at two."
+    },
+    {
+      "word": "dinner",
+      "forms": [
+        "dinners"
+      ],
+      "meaningAr": "العشاء",
+      "example": "My family eats dinner together."
+    },
+    {
+      "word": "shower",
+      "forms": [
+        "showers"
+      ],
+      "meaningAr": "استحمام؛ دُش",
+      "example": "I have a shower in the morning."
+    },
+    {
+      "word": "early",
+      "forms": [],
+      "meaningAr": "مبكّرًا؛ باكرًا",
+      "example": "I go to bed early."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What time does Mona get up?",
+      "options": [
+        "At five",
+        "At six",
+        "At seven"
+      ],
+      "answer": "At five"
+    },
+    {
+      "question": "Where does she have lunch?",
+      "options": [
+        "At home",
+        "In the hospital café",
+        "At a restaurant"
+      ],
+      "answer": "In the hospital café"
+    },
+    {
+      "question": "What does she do in the afternoon?",
+      "options": [
+        "She works",
+        "She rests and calls her mother",
+        "She cooks lunch"
+      ],
+      "answer": "She rests and calls her mother"
+    },
+    {
+      "question": "What time does the family eat dinner?",
+      "options": [
+        "At six",
+        "At eight",
+        "At ten"
+      ],
+      "answer": "At eight"
+    }
+  ],
+  "prompts": [
+    "What time do you get up? Do you have a shower in the morning or at night?",
+    "What do you usually have for breakfast and lunch?",
+    "Who do you eat dinner with? What time?"
+  ]
+}

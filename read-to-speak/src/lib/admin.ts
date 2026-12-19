@@ -1,6 +1,6 @@
 import "server-only";
 import { notFound, redirect } from "next/navigation";
-import { LessonSchema, type Lesson } from "./lesson-schema";
+import { LEVELS, LessonSchema, type Lesson } from "./lesson-schema";
 import { getFileLessons } from "./lessons";
 import { createAdminSupabase, getCurrentUser, isAdminEmail, type CurrentUser } from "./supabase/server";
 
@@ -78,7 +78,7 @@ export async function getAdminLessons(): Promise<AdminLessonItem[]> {
       db: { status: row.status, updatedAt: row.updated_at, valid: parsed.success },
     });
   }
-  const levels = ["A2", "B1", "B1+", "B2", "B2+", "C1"];
+  const levels: readonly string[] = LEVELS;
   return [...items.values()].sort(
     (a, b) => levels.indexOf(a.level) - levels.indexOf(b.level) || a.book - b.book || a.order - b.order || a.id.localeCompare(b.id),
   );

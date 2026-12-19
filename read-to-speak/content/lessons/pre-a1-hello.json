@@ -1,0 +1,92 @@
+{
+  "id": "pre-a1-hello",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 1,
+  "title": "Hello!",
+  "titleAr": "مرحبًا!",
+  "text": "Hello! My name is Sara. I am from Riyadh. I am a teacher.\n\nThis is Omar. He is my friend. He is from Jeddah. Omar is a driver.\n\nOmar: \"Hello, Sara! How are you?\"\nSara: \"I am fine, thank you. Omar, this is Lina. She is my new friend.\"\nOmar: \"Hello, Lina. Nice to meet you.\"\nLina: \"Nice to meet you too, Omar.\"\n\nLina is from Cairo. Her name is Lina Hassan. She is a student. Sara, Omar and Lina are friends now. They meet every week.",
+  "words": [
+    {
+      "word": "hello",
+      "forms": [],
+      "meaningAr": "مرحبًا (تحيّة)",
+      "example": "Hello! I am Ahmed."
+    },
+    {
+      "word": "name",
+      "forms": [
+        "names"
+      ],
+      "meaningAr": "اسم",
+      "example": "My name is Khalid."
+    },
+    {
+      "word": "meet",
+      "forms": [
+        "meets",
+        "met",
+        "meeting"
+      ],
+      "meaningAr": "يقابل؛ يتعرّف على",
+      "example": "I meet my friends on Friday."
+    },
+    {
+      "word": "friend",
+      "forms": [
+        "friends"
+      ],
+      "meaningAr": "صديق",
+      "example": "Ali is my friend from work."
+    },
+    {
+      "word": "nice",
+      "forms": [],
+      "meaningAr": "لطيف؛ جميل",
+      "example": "Nice to meet you!"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is Sara's job?",
+      "options": [
+        "A doctor",
+        "A teacher",
+        "A driver"
+      ],
+      "answer": "A teacher"
+    },
+    {
+      "question": "Where is Omar from?",
+      "options": [
+        "Riyadh",
+        "Cairo",
+        "Jeddah"
+      ],
+      "answer": "Jeddah"
+    },
+    {
+      "question": "Who is Sara's new friend?",
+      "options": [
+        "Lina",
+        "Omar",
+        "Mona"
+      ],
+      "answer": "Lina"
+    },
+    {
+      "question": "Where is Lina from?",
+      "options": [
+        "Cairo",
+        "Dubai",
+        "Jeddah"
+      ],
+      "answer": "Cairo"
+    }
+  ],
+  "prompts": [
+    "Hello! What is your name? Where are you from?",
+    "Who is your best friend? What is his or her name?",
+    "Imagine you meet a new person today. What do you say?"
+  ]
+}

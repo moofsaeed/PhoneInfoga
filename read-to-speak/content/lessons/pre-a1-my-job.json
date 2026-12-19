@@ -1,0 +1,96 @@
+{
+  "id": "pre-a1-my-job",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 5,
+  "title": "My Job",
+  "titleAr": "عملي",
+  "text": "Everyone in my family has a job.\n\nMy father is a doctor. He works in a big hospital. He helps sick people. My mother is a nurse. She works in the same hospital. She starts work at seven in the morning.\n\nMy brother Majed is a driver. He drives a bus. He takes children to school every day.\n\nMy sister is a student. She doesn't work. She studies at the university.\n\nAnd me? I work in a bank. My job is good, and my office is near my home.\n\nWhat is your job?",
+  "words": [
+    {
+      "word": "job",
+      "forms": [
+        "jobs"
+      ],
+      "meaningAr": "وظيفة؛ عمل",
+      "example": "I like my job."
+    },
+    {
+      "word": "doctor",
+      "forms": [
+        "doctors"
+      ],
+      "meaningAr": "طبيب",
+      "example": "My brother is a doctor."
+    },
+    {
+      "word": "nurse",
+      "forms": [
+        "nurses"
+      ],
+      "meaningAr": "ممرّض؛ ممرّضة",
+      "example": "The nurse is very kind."
+    },
+    {
+      "word": "driver",
+      "forms": [
+        "drivers"
+      ],
+      "meaningAr": "سائق",
+      "example": "The bus driver is friendly."
+    },
+    {
+      "word": "work",
+      "forms": [
+        "works",
+        "worked",
+        "working"
+      ],
+      "meaningAr": "يعمل؛ عمل",
+      "example": "I work in an office."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the father's job?",
+      "options": [
+        "A driver",
+        "A doctor",
+        "A nurse"
+      ],
+      "answer": "A doctor"
+    },
+    {
+      "question": "Where does the mother work?",
+      "options": [
+        "In a school",
+        "In a bank",
+        "In a hospital"
+      ],
+      "answer": "In a hospital"
+    },
+    {
+      "question": "What does Majed drive?",
+      "options": [
+        "A taxi",
+        "A bus",
+        "A car"
+      ],
+      "answer": "A bus"
+    },
+    {
+      "question": "Where does the writer work?",
+      "options": [
+        "In a bank",
+        "In a hospital",
+        "At a university"
+      ],
+      "answer": "In a bank"
+    }
+  ],
+  "prompts": [
+    "What is your job? Where do you work?",
+    "What jobs do people in your family have?",
+    "What time do you start work or school?"
+  ]
+}

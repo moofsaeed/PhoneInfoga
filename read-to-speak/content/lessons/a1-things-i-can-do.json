@@ -1,0 +1,101 @@
+{
+  "id": "a1-things-i-can-do",
+  "level": "A1",
+  "book": 1,
+  "order": 7,
+  "title": "Things I Can Do",
+  "titleAr": "أشياء أستطيع فعلها",
+  "text": "Lina is twenty-six, and she can do many things.\n\nShe can speak three languages: Arabic, English and a little French. She can read and write in all three. She loves books, and she reads a new book every month.\n\nLina can drive. She drives to work every day. She can ride a bike too. On Friday mornings, she rides her bike by the sea with her sister.\n\nBut there are things Lina can't do. She can't swim, and she can't cook very well. \"My mother cooks and I eat!\" she laughs.\n\nThis year, Lina wants to learn to swim. She also wants to write a short story in English. \"I can't do it now,\" she says, \"but I can learn!\"\n\nWhat can you do? What can't you do?",
+  "words": [
+    {
+      "word": "drive",
+      "forms": [
+        "drives",
+        "drove",
+        "driving"
+      ],
+      "meaningAr": "يقود (سيارة)",
+      "example": "I drive to work."
+    },
+    {
+      "word": "ride",
+      "forms": [
+        "rides",
+        "rode",
+        "riding"
+      ],
+      "meaningAr": "يركب",
+      "example": "I can ride a horse."
+    },
+    {
+      "word": "bike",
+      "forms": [
+        "bikes"
+      ],
+      "meaningAr": "درّاجة هوائية",
+      "example": "My son has a red bike."
+    },
+    {
+      "word": "read",
+      "forms": [
+        "reads",
+        "reading"
+      ],
+      "meaningAr": "يقرأ",
+      "example": "I read the news every morning."
+    },
+    {
+      "word": "write",
+      "forms": [
+        "writes",
+        "wrote",
+        "writing"
+      ],
+      "meaningAr": "يكتب",
+      "example": "I write emails at work."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many languages can Lina speak?",
+      "options": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": "Three"
+    },
+    {
+      "question": "How does Lina go to work?",
+      "options": [
+        "She drives",
+        "She rides a bike",
+        "She takes a bus"
+      ],
+      "answer": "She drives"
+    },
+    {
+      "question": "What does she do on Friday mornings?",
+      "options": [
+        "She cooks",
+        "She rides her bike by the sea",
+        "She swims"
+      ],
+      "answer": "She rides her bike by the sea"
+    },
+    {
+      "question": "What does Lina want to learn this year?",
+      "options": [
+        "To drive",
+        "To swim",
+        "To speak French"
+      ],
+      "answer": "To swim"
+    }
+  ],
+  "prompts": [
+    "Can you drive? Can you ride a bike?",
+    "What do you like to read? Do you read in English?",
+    "What can't you do now, but you want to learn?"
+  ]
+}

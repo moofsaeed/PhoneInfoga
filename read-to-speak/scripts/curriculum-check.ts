@@ -33,7 +33,7 @@ function readPlan(): PlanRow[] {
   let level: Level | null = null;
   let book: 1 | 2 | null = null;
   for (const line of fs.readFileSync(CURRICULUM, "utf8").split("\n")) {
-    const heading = line.match(/^## (A2|B1\+|B1|B2\+|B2|C1):.*\(Book ([12])/);
+    const heading = line.match(/^## (Pre-A1|A1|A2|B1\+|B1|B2\+|B2|C1):.*\(Book ([12])/);
     if (heading) {
       level = heading[1] as Level;
       book = Number(heading[2]) as 1 | 2;

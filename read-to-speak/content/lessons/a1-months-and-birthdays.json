@@ -1,0 +1,94 @@
+{
+  "id": "a1-months-and-birthdays",
+  "level": "A1",
+  "book": 1,
+  "order": 10,
+  "title": "Months and Birthdays",
+  "titleAr": "الشهور وأعياد الميلاد",
+  "text": "There are twelve months in a year. Dana's favorite month is March, because her birthday is in March. Her birthday is on the fifteenth of March.\n\nThis year, Dana is thirty. Her husband, Ali, has a plan. A week before the date, he buys a big chocolate cake and thirty small candles. Her children make a card for her.\n\nOn her birthday, Dana comes home from work. The house is dark. Suddenly, the lights come on. \"Happy birthday!\" everyone shouts. There is the cake with thirty candles on the table.\n\nDana blows out the candles, and everyone claps. \"Thank you!\" she says. \"This is the best birthday!\"\n\nAli's birthday is on the second of November. \"What is the date today?\" he asks. \"The tenth of September,\" says Dana. \"You have two months!\"",
+  "words": [
+    {
+      "word": "month",
+      "forms": [
+        "months"
+      ],
+      "meaningAr": "شهر",
+      "example": "My holiday is next month."
+    },
+    {
+      "word": "birthday",
+      "forms": [
+        "birthdays"
+      ],
+      "meaningAr": "عيد ميلاد",
+      "example": "My birthday is in May."
+    },
+    {
+      "word": "date",
+      "forms": [
+        "dates"
+      ],
+      "meaningAr": "تاريخ (اليوم)",
+      "example": "What is the date today?"
+    },
+    {
+      "word": "cake",
+      "forms": [
+        "cakes"
+      ],
+      "meaningAr": "كعكة",
+      "example": "I like chocolate cake."
+    },
+    {
+      "word": "candle",
+      "forms": [
+        "candles"
+      ],
+      "meaningAr": "شمعة",
+      "example": "There are ten candles on the cake."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "When is Dana's birthday?",
+      "options": [
+        "The fifth of March",
+        "The fifteenth of March",
+        "The second of November"
+      ],
+      "answer": "The fifteenth of March"
+    },
+    {
+      "question": "How old is Dana this year?",
+      "options": [
+        "Thirteen",
+        "Thirty",
+        "Forty"
+      ],
+      "answer": "Thirty"
+    },
+    {
+      "question": "What do the children make?",
+      "options": [
+        "A cake",
+        "A card",
+        "Dinner"
+      ],
+      "answer": "A card"
+    },
+    {
+      "question": "When is Ali's birthday?",
+      "options": [
+        "The tenth of September",
+        "The second of November",
+        "The fifteenth of March"
+      ],
+      "answer": "The second of November"
+    }
+  ],
+  "prompts": [
+    "When is your birthday? What month is it in?",
+    "What is your favorite month? Why?",
+    "How do you and your family celebrate birthdays?"
+  ]
+}

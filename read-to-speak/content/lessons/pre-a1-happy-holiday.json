@@ -1,0 +1,94 @@
+{
+  "id": "pre-a1-happy-holiday",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 10,
+  "title": "Happy Holiday",
+  "titleAr": "عطلة سعيدة",
+  "text": "It is the summer holiday. Majed and his family are at the beach in Jeddah.\n\nThe sea is blue and warm. The sun is hot. Majed's children swim in the sea. They are very happy. Majed can't swim well, so he sits under an umbrella and reads a book.\n\nHis wife, Amal, likes the beach too. She walks on the sand and takes photos of the sea.\n\nIn the evening, they eat fish at a restaurant near the beach.\n\n\"I love our holiday!\" says Majed's son.\n\nWhere do you like to go on holiday?",
+  "words": [
+    {
+      "word": "holiday",
+      "forms": [
+        "holidays"
+      ],
+      "meaningAr": "عطلة؛ إجازة",
+      "example": "Our holiday is in July."
+    },
+    {
+      "word": "beach",
+      "forms": [
+        "beaches"
+      ],
+      "meaningAr": "شاطئ",
+      "example": "We go to the beach on Friday."
+    },
+    {
+      "word": "sea",
+      "forms": [
+        "seas"
+      ],
+      "meaningAr": "بحر",
+      "example": "The sea is blue."
+    },
+    {
+      "word": "swim",
+      "forms": [
+        "swims",
+        "swam",
+        "swimming"
+      ],
+      "meaningAr": "يسبح",
+      "example": "My children can swim."
+    },
+    {
+      "word": "happy",
+      "forms": [],
+      "meaningAr": "سعيد",
+      "example": "I am happy today."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where is the family?",
+      "options": [
+        "At the beach in Jeddah",
+        "In the mountains",
+        "At a farm"
+      ],
+      "answer": "At the beach in Jeddah"
+    },
+    {
+      "question": "What does Majed do?",
+      "options": [
+        "He swims",
+        "He reads a book",
+        "He takes photos"
+      ],
+      "answer": "He reads a book"
+    },
+    {
+      "question": "What does Amal do?",
+      "options": [
+        "She swims in the sea",
+        "She walks on the sand and takes photos",
+        "She reads a book"
+      ],
+      "answer": "She walks on the sand and takes photos"
+    },
+    {
+      "question": "What do they eat in the evening?",
+      "options": [
+        "Chicken",
+        "Fish",
+        "Rice"
+      ],
+      "answer": "Fish"
+    }
+  ],
+  "prompts": [
+    "Do you like the beach? Can you swim?",
+    "Where do you like to go on holiday?",
+    "Tell me about a happy holiday with your family."
+  ]
+}

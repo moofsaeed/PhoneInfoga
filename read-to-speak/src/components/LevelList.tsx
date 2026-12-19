@@ -1,19 +1,14 @@
 import Link from "next/link";
 import { BookStatus, LessonStatus } from "@/components/LessonStatus";
+import { SuggestedLevelChip } from "@/components/placement/PlacementTest";
 import { Icon } from "@/components/ui/Icon";
-import { LEVELS, type Lesson, type Level } from "@/lib/lesson-schema";
+import { LEVEL_NAMES } from "@/lib/level-names";
+import { LEVELS, type Lesson } from "@/lib/lesson-schema";
 import { accessControlEnabled, isFreeLesson } from "@/lib/access";
 
-export const LEVEL_NAMES: Record<Level, string> = {
-  A2: "أساسي",
-  B1: "متوسط",
-  "B1+": "متوسط متقدّم",
-  B2: "فوق المتوسط",
-  "B2+": "فوق المتوسط المتقدّم",
-  C1: "متقدّم",
-};
+export { LEVEL_NAMES };
 
-/** The six levels, each with its two books and their lessons (progress shown per lesson). */
+/** The eight levels, each with its two books and their lessons (progress shown per lesson). */
 export function LevelList({ lessons }: { lessons: Lesson[] }) {
   const gated = accessControlEnabled();
   return (
@@ -24,7 +19,10 @@ export function LevelList({ lessons }: { lessons: Lesson[] }) {
             <h3 id={`level-${level}`} className="scroll-mt-24 text-xl font-bold">
               <span className="en">{level}</span>
             </h3>
-            <span className="text-sm text-muted">{LEVEL_NAMES[level]}</span>
+            <span className="flex items-center gap-2 text-sm text-muted">
+              <SuggestedLevelChip level={level} />
+              {LEVEL_NAMES[level]}
+            </span>
           </header>
           <div className="divide-y divide-line">
             {([1, 2] as const).map((book) => {

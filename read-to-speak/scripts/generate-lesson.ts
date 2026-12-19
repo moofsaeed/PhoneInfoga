@@ -14,13 +14,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import { defaultLessonId, generateLesson, nextOrder } from "../src/lib/lesson-generator";
-import { LESSON_ID_PATTERN, LevelSchema } from "../src/lib/lesson-schema";
+import { LESSON_ID_PATTERN, LEVELS, LevelSchema } from "../src/lib/lesson-schema";
 import { LESSONS_DIR, loadAllLessons, writeLessonIndex } from "./lib/lesson-files";
 
 function usage(message?: string): never {
   if (message) console.error(`Error: ${message}\n`);
   console.error(
-    'Usage: npm run lesson:new -- --level <A2|B1|B1+|B2|B2+|C1> --book <1|2> --title "Title" [--topic "notes"] [--order N] [--id slug] [--force]',
+    'Usage: npm run lesson:new -- --level <Pre-A1|A1|A2|B1|B1+|B2|B2+|C1> --book <1|2> --title "Title" [--topic "notes"] [--order N] [--id slug] [--force]',
   );
   process.exit(1);
 }
@@ -48,8 +48,8 @@ async function main() {
   });
   if (values.help) usage();
 
-  const level = LevelSchema.safeParse(values.level?.toUpperCase());
-  if (!level.success) usage("--level must be one of A2, B1, B1+, B2, B2+, C1");
+  const level = LevelSchema.safeParse(LEVELS.find((l) => l.toLowerCase() === values.level?.trim().toLowerCase()) ?? values.level);
+  if (!level.success) usage(`--level must be one of ${LEVELS.join(", ")}`);
   const book = Number(values.book ?? "1");
   if (book !== 1 && book !== 2) usage("--book must be 1 or 2");
   const title = values.title?.trim();

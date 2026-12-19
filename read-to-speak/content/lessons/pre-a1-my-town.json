@@ -1,0 +1,94 @@
+{
+  "id": "pre-a1-my-town",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 2,
+  "title": "My Town",
+  "titleAr": "مدينتي",
+  "text": "I live in a small town. I like my town.\n\nThere is a big mosque in the center of town. Near the mosque, there is a long street with many shops. There is a bakery, a pharmacy and a phone shop.\n\nThere is a school on my street. My son and daughter go to that school. Next to the school, there is a park. The park is green and quiet. In the evening, families walk in the park.\n\nThere is no cinema in my town, but there is a nice café.\n\nWhat is there in your town?",
+  "words": [
+    {
+      "word": "street",
+      "forms": [
+        "streets"
+      ],
+      "meaningAr": "شارع",
+      "example": "My street is quiet."
+    },
+    {
+      "word": "shop",
+      "forms": [
+        "shops"
+      ],
+      "meaningAr": "متجر؛ محل",
+      "example": "There is a shop near my house."
+    },
+    {
+      "word": "park",
+      "forms": [
+        "parks"
+      ],
+      "meaningAr": "حديقة عامة",
+      "example": "I walk in the park on Friday."
+    },
+    {
+      "word": "mosque",
+      "forms": [
+        "mosques"
+      ],
+      "meaningAr": "مسجد",
+      "example": "The mosque is near my home."
+    },
+    {
+      "word": "school",
+      "forms": [
+        "schools"
+      ],
+      "meaningAr": "مدرسة",
+      "example": "My son's school is big."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is in the center of town?",
+      "options": [
+        "A school",
+        "A big mosque",
+        "A cinema"
+      ],
+      "answer": "A big mosque"
+    },
+    {
+      "question": "What is next to the school?",
+      "options": [
+        "A park",
+        "A pharmacy",
+        "A café"
+      ],
+      "answer": "A park"
+    },
+    {
+      "question": "When do families walk in the park?",
+      "options": [
+        "In the morning",
+        "In the evening",
+        "At lunch"
+      ],
+      "answer": "In the evening"
+    },
+    {
+      "question": "What is not in the town?",
+      "options": [
+        "A café",
+        "A cinema",
+        "A bakery"
+      ],
+      "answer": "A cinema"
+    }
+  ],
+  "prompts": [
+    "What is there on your street?",
+    "Is there a park near your home? Do you go there?",
+    "What is your favorite shop in your town?"
+  ]
+}

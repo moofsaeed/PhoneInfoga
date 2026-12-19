@@ -1,0 +1,95 @@
+{
+  "id": "pre-a1-numbers-and-age",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 2,
+  "title": "Numbers and Age",
+  "titleAr": "الأرقام والعمر",
+  "text": "This is Faisal. He is thirty-five years old. His wife, Huda, is thirty-two. They have two children. Their son, Sami, is eight. Their daughter, Reem, is five.\n\nToday is a big day for Reem. She is six years old now! Her age is six.\n\nFaisal has a new phone. His phone number is 0551234567. Huda has an old phone. Her number is 0559876543.\n\nSami: \"Dad, how old are you?\"\nFaisal: \"I am thirty-five.\"\nSami: \"That is old!\"\nFaisal laughs. \"No, it is not!\"",
+  "words": [
+    {
+      "word": "number",
+      "forms": [
+        "numbers"
+      ],
+      "meaningAr": "رقم",
+      "example": "My phone number is new."
+    },
+    {
+      "word": "age",
+      "forms": [
+        "ages"
+      ],
+      "meaningAr": "عُمر",
+      "example": "What is your age?"
+    },
+    {
+      "word": "old",
+      "forms": [
+        "older",
+        "oldest"
+      ],
+      "meaningAr": "كبير في السن؛ قديم",
+      "example": "My car is old, but I like it."
+    },
+    {
+      "word": "phone",
+      "forms": [
+        "phones"
+      ],
+      "meaningAr": "هاتف",
+      "example": "My phone is black."
+    },
+    {
+      "word": "year",
+      "forms": [
+        "years"
+      ],
+      "meaningAr": "سنة؛ عام",
+      "example": "My son is ten years old."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How old is Faisal?",
+      "options": [
+        "Thirty-two",
+        "Thirty-five",
+        "Eight"
+      ],
+      "answer": "Thirty-five"
+    },
+    {
+      "question": "How many children do Faisal and Huda have?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "How old is Reem today?",
+      "options": [
+        "Five",
+        "Six",
+        "Eight"
+      ],
+      "answer": "Six"
+    },
+    {
+      "question": "Who has an old phone?",
+      "options": [
+        "Faisal",
+        "Sami",
+        "Huda"
+      ],
+      "answer": "Huda"
+    }
+  ],
+  "prompts": [
+    "How old are you? How old is your best friend?",
+    "Is your phone new or old?",
+    "What year is it now? Say the year in English."
+  ]
+}

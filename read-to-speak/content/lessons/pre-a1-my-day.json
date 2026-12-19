@@ -1,0 +1,100 @@
+{
+  "id": "pre-a1-my-day",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 7,
+  "title": "My Day",
+  "titleAr": "يومي",
+  "text": "Hi, I'm Turki. I am a student. This is my day.\n\nI wake up at six thirty. I eat breakfast with my family. I eat eggs and bread.\n\nAt seven thirty, I go to university by bus. My classes start at eight.\n\nAt one o'clock, I eat lunch with my friends. Then I go to the library.\n\nI go home at five. I watch TV, and I talk to my mother. At ten o'clock, I sleep. I sleep for eight hours.\n\nWhat time do you wake up? What time do you go to sleep?",
+  "words": [
+    {
+      "word": "wake up",
+      "forms": [
+        "wakes up",
+        "woke up",
+        "waking up"
+      ],
+      "meaningAr": "يستيقظ",
+      "example": "I wake up at six."
+    },
+    {
+      "word": "eat",
+      "forms": [
+        "eats",
+        "ate",
+        "eating"
+      ],
+      "meaningAr": "يأكل",
+      "example": "I eat lunch at one."
+    },
+    {
+      "word": "sleep",
+      "forms": [
+        "sleeps",
+        "slept",
+        "sleeping"
+      ],
+      "meaningAr": "ينام؛ نوم",
+      "example": "I sleep for seven hours."
+    },
+    {
+      "word": "go",
+      "forms": [
+        "goes",
+        "went",
+        "going"
+      ],
+      "meaningAr": "يذهب",
+      "example": "I go to work by car."
+    },
+    {
+      "word": "home",
+      "forms": [],
+      "meaningAr": "البيت؛ المنزل",
+      "example": "I go home at five."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does Turki eat for breakfast?",
+      "options": [
+        "Eggs and bread",
+        "Rice and chicken",
+        "Fruit"
+      ],
+      "answer": "Eggs and bread"
+    },
+    {
+      "question": "How does he go to university?",
+      "options": [
+        "By car",
+        "By bus",
+        "By taxi"
+      ],
+      "answer": "By bus"
+    },
+    {
+      "question": "Where does he go after lunch?",
+      "options": [
+        "Home",
+        "The library",
+        "The park"
+      ],
+      "answer": "The library"
+    },
+    {
+      "question": "What time does he go home?",
+      "options": [
+        "At one",
+        "At five",
+        "At ten"
+      ],
+      "answer": "At five"
+    }
+  ],
+  "prompts": [
+    "What time do you wake up?",
+    "What do you eat for breakfast?",
+    "What time do you go home, and what do you do at home?"
+  ]
+}

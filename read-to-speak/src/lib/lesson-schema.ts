@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { formsOf, findMissingWords } from "./words";
 
-export const LEVELS = ["A2", "B1", "B1+", "B2", "B2+", "C1"] as const;
+export const LEVELS = ["Pre-A1", "A1", "A2", "B1", "B1+", "B2", "B2+", "C1"] as const;
 export type Level = (typeof LEVELS)[number];
 
 export const LevelSchema = z.enum(LEVELS);

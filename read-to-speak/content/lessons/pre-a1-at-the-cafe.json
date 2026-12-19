@@ -1,0 +1,90 @@
+{
+  "id": "pre-a1-at-the-cafe",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 6,
+  "title": "At the Café",
+  "titleAr": "في المقهى",
+  "text": "Huda and Rana are at a café. It is four o'clock.\n\nWaiter: \"Hello! What can I get you?\"\nHuda: \"Can I have a coffee, please? With milk, no sugar.\"\nRana: \"Can I have a cup of tea, please? With sugar.\"\nWaiter: \"One sugar or two?\"\nRana: \"Two, please.\"\nWaiter: \"Anything else?\"\nHuda: \"Yes, two pieces of chocolate cake, please.\"\n\nThe waiter brings the drinks. Huda's coffee is hot and good. Rana's tea is sweet.\n\nHuda: \"How much is it?\"\nWaiter: \"Forty-five riyals, please.\"\n\nDo you drink coffee or tea?",
+  "words": [
+    {
+      "word": "coffee",
+      "forms": [
+        "coffees"
+      ],
+      "meaningAr": "قهوة",
+      "example": "I drink coffee every morning."
+    },
+    {
+      "word": "tea",
+      "forms": [
+        "teas"
+      ],
+      "meaningAr": "شاي",
+      "example": "Can I have tea with milk?"
+    },
+    {
+      "word": "milk",
+      "forms": [],
+      "meaningAr": "حليب",
+      "example": "My children drink milk."
+    },
+    {
+      "word": "sugar",
+      "forms": [],
+      "meaningAr": "سكر",
+      "example": "No sugar, please."
+    },
+    {
+      "word": "cup",
+      "forms": [
+        "cups"
+      ],
+      "meaningAr": "كوب؛ فنجان",
+      "example": "I drink two cups of tea a day."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What time is it?",
+      "options": [
+        "Two o'clock",
+        "Four o'clock",
+        "Six o'clock"
+      ],
+      "answer": "Four o'clock"
+    },
+    {
+      "question": "How does Huda like her coffee?",
+      "options": [
+        "With milk and sugar",
+        "With milk, no sugar",
+        "With no milk"
+      ],
+      "answer": "With milk, no sugar"
+    },
+    {
+      "question": "How many sugars does Rana want?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "How much is it?",
+      "options": [
+        "Fifteen riyals",
+        "Forty riyals",
+        "Forty-five riyals"
+      ],
+      "answer": "Forty-five riyals"
+    }
+  ],
+  "prompts": [
+    "Do you like coffee or tea? With milk or sugar?",
+    "How many cups of coffee or tea do you drink every day?",
+    "Imagine you are at a café. What can you say to the waiter?"
+  ]
+}

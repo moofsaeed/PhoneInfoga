@@ -54,6 +54,31 @@ const SOURCES = [
   "Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning. Psychological Science, 17(3), 249–255.",
   "Lally, P., et al. (2010). How are habits formed. European Journal of Social Psychology, 40(6), 998–1009.",
   "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory. American Psychologist, 55(1), 68–78.",
+  "North, B., Ortega, Á., & Sheehan, S. (2010). British Council – EAQUALS Core Inventory for General English. British Council / EAQUALS.",
+  "O'Keeffe, A., & Mark, G. (2017). The English Grammar Profile of learner competence. International Journal of Corpus Linguistics, 22(4), 457–489.",
+  "Capel, A. (2015). The English Vocabulary Profile. In J. Harrison & F. Barker (Eds.), English Profile in Practice. Cambridge University Press.",
+  "Alderson, J. C. (2005). Diagnosing Foreign Language Proficiency: The Interface between Learning and Assessment. Continuum.",
+  "Ross, S. (1998). Self-assessment in second language testing: A meta-analysis. Language Testing, 15(1), 1–20.",
+  "Luecht, R. M., & Nungester, R. J. (1998). Some practical examples of computer-adaptive sequential testing. Journal of Educational Measurement, 35(3), 229–249.",
+];
+
+const PLACEMENT = [
+  {
+    title: "ثمانية مستويات من الإطار الأوروبي",
+    body: "التمهيدي (Pre-A1) وA1 للمبتدئين، ثم A2 حتى C1. المستويان التمهيدي و«الزائد» (B1+ وB2+) من الطبعة المرافقة للإطار (2020).",
+  },
+  {
+    title: "أسئلة من كل مستوى",
+    body: "لكل مستوى بنك أسئلة في المفردات والقواعد والقراءة والاستماع. القواعد مأخوذة من «ملف القواعد الإنجليزية» وقائمة المحتوى الأساسي، والمفردات من «ملف المفردات الإنجليزية».",
+  },
+  {
+    title: "اختبار متكيّف على مراحل",
+    body: "يبدأ من المستوى الذي تختاره في سؤال التقييم الذاتي، وكل مرحلة خمسة أسئلة. أربع إجابات صحيحة تعني الإتقان فيرتفع المستوى، وإلا ينخفض. هكذا تكفي غالبًا ١٠–٢٠ سؤالًا بدل اختبار طويل.",
+  },
+  {
+    title: "تبدأ من أول مستوى لم تتقنه",
+    body: "النتيجة هي المستوى الذي فيه ما تتعلّمه: فوق ما تتقنه مباشرة. زر «لا أعرف» يقلّل التخمين فتكون النتيجة أدق، والاختبار اختياري ويمكن إعادته.",
+  },
 ];
 
 export default function MethodPage() {
@@ -66,7 +91,7 @@ export default function MethodPage() {
         </p>
         <h1 className="mt-3 max-w-3xl text-3xl font-bold sm:text-5xl">لماذا تنجح هذه الطريقة؟</h1>
         <p className="mt-4 max-w-2xl text-lg text-muted">
-          كل خطوة في الدرس لها سبب من أبحاث تعلّم اللغات وعلم الذاكرة. المستويات مرتّبة حسب الإطار الأوروبي المرجعي (CEFR) من A2 إلى C1.
+          كل خطوة في الدرس لها سبب من أبحاث تعلّم اللغات وعلم الذاكرة. المستويات مرتّبة حسب الإطار الأوروبي المرجعي (CEFR) من المستوى التمهيدي (Pre-A1) إلى C1.
         </p>
       </section>
 
@@ -105,6 +130,26 @@ export default function MethodPage() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section id="placement" aria-labelledby="placement-title" className="scroll-mt-24">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <h2 id="placement-title" className="text-2xl font-bold sm:text-3xl">
+            كيف بُني اختبار تحديد المستوى؟
+          </h2>
+          <Link href="/placement" className="inline-flex min-h-11 items-center gap-1 font-semibold underline-offset-4 hover:underline">
+            <Icon name="target" />
+            جرّب الاختبار
+          </Link>
+        </div>
+        <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+          {PLACEMENT.map((p) => (
+            <li key={p.title} className="card p-5">
+              <h3 className="text-lg font-bold">{p.title}</h3>
+              <p className="mt-2 text-muted">{p.body}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section aria-labelledby="sources-title" className="card p-5 sm:p-8">

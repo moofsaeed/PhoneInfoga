@@ -1,0 +1,92 @@
+{
+  "id": "pre-a1-my-body",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 5,
+  "title": "My Body",
+  "titleAr": "جسمي",
+  "text": "This is Ali. He is a doctor. He talks to children about the body.\n\n\"We have one head,\" Ali says. \"We have two eyes, two ears and one nose. We have two hands and ten fingers. We have two legs and two feet.\"\n\nA little girl puts her hand up. \"Doctor, my hair is long!\"\n\"Yes,\" says Ali. \"Your hair is long and black. My hair is short.\"\n\n\"Now, touch your head! Touch your eyes! Move your legs!\" The children laugh. They like Dr. Ali.",
+  "words": [
+    {
+      "word": "head",
+      "forms": [
+        "heads"
+      ],
+      "meaningAr": "رأس",
+      "example": "My head is hot."
+    },
+    {
+      "word": "hand",
+      "forms": [
+        "hands"
+      ],
+      "meaningAr": "يد",
+      "example": "Wash your hands, please."
+    },
+    {
+      "word": "eye",
+      "forms": [
+        "eyes"
+      ],
+      "meaningAr": "عين",
+      "example": "My eyes are brown."
+    },
+    {
+      "word": "leg",
+      "forms": [
+        "legs"
+      ],
+      "meaningAr": "ساق؛ رِجل",
+      "example": "My legs are tired today."
+    },
+    {
+      "word": "hair",
+      "forms": [],
+      "meaningAr": "شَعر",
+      "example": "My hair is short and black."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is Ali's job?",
+      "options": [
+        "A teacher",
+        "A doctor",
+        "A driver"
+      ],
+      "answer": "A doctor"
+    },
+    {
+      "question": "How many fingers do we have?",
+      "options": [
+        "Five",
+        "Ten",
+        "Twenty"
+      ],
+      "answer": "Ten"
+    },
+    {
+      "question": "What is the little girl's hair like?",
+      "options": [
+        "Short and black",
+        "Long and black",
+        "Long and red"
+      ],
+      "answer": "Long and black"
+    },
+    {
+      "question": "Do the children like Dr. Ali?",
+      "options": [
+        "Yes, they do",
+        "No, they don't",
+        "They are sad"
+      ],
+      "answer": "Yes, they do"
+    }
+  ],
+  "prompts": [
+    "What color are your eyes? What color is your hair?",
+    "Is your hair long or short?",
+    "How many hands, legs and eyes do you have? Answer in full sentences."
+  ]
+}

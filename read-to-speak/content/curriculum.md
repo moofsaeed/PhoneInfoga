@@ -1,12 +1,76 @@
-# Curriculum: Read to Speak (A2 → C1)
+# Curriculum: Read to Speak (Pre-A1 → C1)
 
-6 levels × 2 books × 10 lessons = 120 lessons. Each lesson is one study session with a short original passage and 5 target words. The learner must use every target word in speech in the same session.
+8 levels × 2 books × 10 lessons = 160 lessons. Each lesson is one study session with a short original passage and 5 target words. The learner must use every target word in speech in the same session.
 
 **How to read this plan:**
 - **Grammar:** the point the passage quietly recycles. It is used often in the text, not taught as a rule.
 - **Target words:** exactly the `word` values in the lesson JSON. No target word repeats across the series. `npm run lessons:index` rejects duplicate forms inside a lesson. The content check in `scripts/curriculum-check.ts` rejects a target word that repeats in another lesson, or a lesson that drifts from this plan.
 
-**Topics:** everyday adult life in the Gulf and abroad. They grow from personal life (A2) to work and society (B1–B2), negotiation (B2+), and opinion and debate (C1).
+**Topics:** everyday adult life in the Gulf and abroad. They grow from first words about oneself (Pre-A1, A1) and personal life (A2) to work and society (B1–B2), negotiation (B2+), and opinion and debate (C1).
+
+## Pre-A1: Starter (Book 1: First words)
+
+For learners who start from zero. Passages are 70-110 words of very short sentences; every target word is concrete and can be said about the learner's own life on the first day.
+
+| # | Title | العنوان | Topic | Grammar | Target words |
+|---|---|---|---|---|---|
+| 1 | Hello! | مرحبًا! | Greetings and names | I am / My name is | hello, name, meet, friend, nice |
+| 2 | Numbers and Age | الأرقام والعمر | Age and phone numbers | be + numbers 1-100 | number, age, old, phone, year |
+| 3 | My Family | عائلتي | Family members | This is my… | mother, father, brother, sister, family |
+| 4 | Colors All Around | الألوان حولنا | Colors of everyday things | Adjective + noun | color, red, blue, green, white |
+| 5 | My Body | جسمي | Parts of the body | have / has | head, hand, eye, leg, hair |
+| 6 | In My Bag | في حقيبتي | Everyday objects | a / an, plural -s | bag, key, book, pen, wallet |
+| 7 | Days of the Week | أيام الأسبوع | Days and plans | on + day | day, week, today, tomorrow, weekend |
+| 8 | Food I Like | طعام أحبّه | Basic food and drink | I like / I don't like | rice, bread, chicken, fruit, water |
+| 9 | My Clothes | ملابسي | Clothes for work and home | Present simple (I wear) | shirt, shoe, dress, jacket, wear |
+| 10 | What Time Is It? | كم الساعة؟ | Telling the time | It's … o'clock | time, clock, hour, morning, night |
+
+## Pre-A1: Starter (Book 2: My world)
+
+| # | Title | العنوان | Topic | Grammar | Target words |
+|---|---|---|---|---|---|
+| 1 | My House | بيتي | Rooms of a home | There is / There are | house, room, kitchen, bed, door |
+| 2 | My Town | مدينتي | Places in a town | There is / There are + near | street, shop, park, mosque, school |
+| 3 | Animals | الحيوانات | Animals at a farm | can / can't | cat, dog, bird, horse, camel |
+| 4 | The Weather Today | الطقس اليوم | Today's weather | It is + adjective | hot, cold, sun, rain, wind |
+| 5 | My Job | عملي | Jobs | He / She is a… | job, doctor, nurse, driver, work |
+| 6 | At the Café | في المقهى | Drinks at a café | Can I have…? | coffee, tea, milk, sugar, cup |
+| 7 | My Day | يومي | A simple day | Present simple (I) | wake up, eat, sleep, go, home |
+| 8 | Buying Fruit | شراء الفاكهة | Fruit and prices | How much is…? | buy, apple, banana, orange, cheap |
+| 9 | My Best Friend | صديقي المفضّل | Describing a person | He / She is + adjective | tall, short, kind, funny, young |
+| 10 | Happy Holiday | عطلة سعيدة | A holiday by the sea | I like / I can | holiday, beach, sea, swim, happy |
+
+## A1: Beginner (Book 1: Everyday me)
+
+Passages are 100-150 words. The learner talks about their own life with short, simple sentences.
+
+| # | Title | العنوان | Topic | Grammar | Target words |
+|---|---|---|---|---|---|
+| 1 | Nice to Meet You | سعيد بلقائك | Introducing yourself | be: questions and short answers | country, city, live, language, address |
+| 2 | A Day in My Life | يوم في حياتي | Meals and a working day | Present simple, time words | breakfast, lunch, dinner, shower, early |
+| 3 | My Neighbors | جيراني | People in my building | Present simple (he / she) | neighbor, building, near, friendly, upstairs |
+| 4 | Sports I Like | رياضات أحبّها | Watching and playing sports | like + -ing | football, play, watch, ball, match |
+| 5 | How Do You Feel? | كيف تشعر؟ | Feelings and small health problems | feel + adjective | feel, tired, sick, headache, better |
+| 6 | New Clothes | ملابس جديدة | Buying clothes in a shop | this / that, too + adjective | size, big, small, try on, expensive |
+| 7 | Things I Can Do | أشياء أستطيع فعلها | Abilities | can / can't | drive, ride, bike, read, write |
+| 8 | In the Classroom | في الصف | An English class | Imperatives | teacher, student, question, answer, class |
+| 9 | Last Weekend | عطلة الأسبوع الماضي | A weekend out | was / were | yesterday, cinema, film, fun, late |
+| 10 | Months and Birthdays | الشهور وأعياد الميلاد | Dates and birthdays | Ordinal numbers, in / on | month, birthday, date, cake, candle |
+
+## A1: Beginner (Book 2: Out and about)
+
+| # | Title | العنوان | Topic | Grammar | Target words |
+|---|---|---|---|---|---|
+| 1 | Around My Town | في أنحاء مدينتي | Finding places | Prepositions of place | hospital, library, next to, between, behind |
+| 2 | Taking a Taxi | ركوب سيارة الأجرة | A taxi ride | Imperatives (turn, stop) | taxi, car, left, right, stop |
+| 3 | At the Hotel | في الفندق | Checking in at a hotel | Can I…? / Is there…? | hotel, reception, floor, lift, towel |
+| 4 | Summer and Winter | الصيف والشتاء | Two seasons in the Gulf | Present simple vs. continuous | summer, winter, warm, outside, inside |
+| 5 | A Picnic in the Park | نزهة في الحديقة | A family picnic | Present continuous | picnic, grass, tree, sandwich, juice |
+| 6 | Pets at Home | حيوانات أليفة في البيت | Looking after a pet | Present simple routines | pet, feed, fish, cage, clean |
+| 7 | At the Market | في السوق | Buying vegetables | some / any, How much…? | market, vegetable, tomato, potato, sell |
+| 8 | Jobs in My Family | المهن في عائلتي | Family members' jobs | Present simple questions | engineer, farmer, chef, uniform, busy |
+| 9 | What Are You Doing Now? | ماذا تفعل الآن؟ | A video call with family | Present continuous | now, cook, wash, laugh, together |
+| 10 | A Trip to the Mountains | رحلة إلى الجبال | A short trip by train | Past simple (regular and common irregular) | trip, mountain, train, walk, beautiful |
 
 ## A2: Basic (Book 1: Everyday life)
 

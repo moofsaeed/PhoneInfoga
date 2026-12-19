@@ -1,0 +1,88 @@
+{
+  "id": "a1-my-neighbors",
+  "level": "A1",
+  "book": 1,
+  "order": 3,
+  "title": "My Neighbors",
+  "titleAr": "جيراني",
+  "text": "I live in a tall building in Jeddah. There are ten floors, and my flat is on the fourth floor. I know many of my neighbors.\n\nMy neighbor next door is Mr. Saeed. He is an old man, and he is very friendly. Every morning, he says, \"Good morning!\" with a big smile. Sometimes he gives my children sweets.\n\nUpstairs, on the fifth floor, there is a young family. They have a baby, and the baby cries at night. It's OK. Babies cry!\n\nDownstairs, there is a student from Egypt. His name is Karim. He studies medicine and plays the oud in the evening. He plays very well.\n\nThere is a small shop near our building. The neighbors meet there and talk. I like my neighbors.",
+  "words": [
+    {
+      "word": "neighbor",
+      "forms": [
+        "neighbors"
+      ],
+      "meaningAr": "جار",
+      "example": "My neighbor is a doctor."
+    },
+    {
+      "word": "building",
+      "forms": [
+        "buildings"
+      ],
+      "meaningAr": "مبنى؛ عمارة",
+      "example": "My building has six floors."
+    },
+    {
+      "word": "near",
+      "forms": [],
+      "meaningAr": "قريب من",
+      "example": "My office is near my home."
+    },
+    {
+      "word": "friendly",
+      "forms": [],
+      "meaningAr": "ودود؛ لطيف",
+      "example": "The people here are friendly."
+    },
+    {
+      "word": "upstairs",
+      "forms": [],
+      "meaningAr": "في الطابق العلوي",
+      "example": "My bedroom is upstairs."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What floor is the writer's flat on?",
+      "options": [
+        "The second",
+        "The fourth",
+        "The fifth"
+      ],
+      "answer": "The fourth"
+    },
+    {
+      "question": "What does Mr. Saeed give the children?",
+      "options": [
+        "Books",
+        "Sweets",
+        "Money"
+      ],
+      "answer": "Sweets"
+    },
+    {
+      "question": "Who lives upstairs?",
+      "options": [
+        "An old man",
+        "A student from Egypt",
+        "A young family"
+      ],
+      "answer": "A young family"
+    },
+    {
+      "question": "What does Karim study?",
+      "options": [
+        "Music",
+        "Medicine",
+        "English"
+      ],
+      "answer": "Medicine"
+    }
+  ],
+  "prompts": [
+    "Do you live in a building or a house? Who are your neighbors?",
+    "Are your neighbors friendly? Tell me about one of them.",
+    "What is near your home?"
+  ]
+}

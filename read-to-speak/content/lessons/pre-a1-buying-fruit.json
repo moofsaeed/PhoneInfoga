@@ -1,0 +1,97 @@
+{
+  "id": "pre-a1-buying-fruit",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 8,
+  "title": "Buying Fruit",
+  "titleAr": "شراء الفاكهة",
+  "text": "Laila is at the fruit shop. She wants to buy fruit for her family.\n\n\"Good morning! How much are the apples?\" she asks.\n\"Ten riyals a kilo,\" says the man. \"They are red and sweet.\"\n\"OK. Two kilos of apples, please. And how much are the bananas?\"\n\"Six riyals a kilo. They are cheap today!\"\n\"Great! One kilo of bananas, please.\"\n\nThere are oranges too. They are big and sweet. Laila buys five oranges for juice.\n\n\"That's thirty-one riyals, please.\"\nLaila pays and says, \"Thank you!\"\n\nWhat fruit do you buy?",
+  "words": [
+    {
+      "word": "buy",
+      "forms": [
+        "buys",
+        "bought",
+        "buying"
+      ],
+      "meaningAr": "يشتري",
+      "example": "I buy bread every morning."
+    },
+    {
+      "word": "apple",
+      "forms": [
+        "apples"
+      ],
+      "meaningAr": "تفاحة",
+      "example": "I eat an apple every day."
+    },
+    {
+      "word": "banana",
+      "forms": [
+        "bananas"
+      ],
+      "meaningAr": "موزة",
+      "example": "My son likes bananas."
+    },
+    {
+      "word": "orange",
+      "forms": [
+        "oranges"
+      ],
+      "meaningAr": "برتقالة؛ برتقالي",
+      "example": "I drink orange juice."
+    },
+    {
+      "word": "cheap",
+      "forms": [
+        "cheaper",
+        "cheapest"
+      ],
+      "meaningAr": "رخيص",
+      "example": "This shop is cheap."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How much is a kilo of apples?",
+      "options": [
+        "Six riyals",
+        "Ten riyals",
+        "Thirty-one riyals"
+      ],
+      "answer": "Ten riyals"
+    },
+    {
+      "question": "How many kilos of apples does Laila buy?",
+      "options": [
+        "One",
+        "Two",
+        "Five"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "Why does Laila buy oranges?",
+      "options": [
+        "For juice",
+        "For a cake",
+        "For lunch"
+      ],
+      "answer": "For juice"
+    },
+    {
+      "question": "How much does Laila pay?",
+      "options": [
+        "Twenty-six riyals",
+        "Thirty-one riyals",
+        "Ten riyals"
+      ],
+      "answer": "Thirty-one riyals"
+    }
+  ],
+  "prompts": [
+    "What fruit do you like to buy?",
+    "Is fruit cheap or expensive in your town?",
+    "Imagine you are at a fruit shop. Ask for two kilos of apples."
+  ]
+}
