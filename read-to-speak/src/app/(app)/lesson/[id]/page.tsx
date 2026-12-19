@@ -45,7 +45,9 @@ export default async function LessonPage({ params }: PageProps<"/lesson/[id]">) 
           <span className="en">{lesson.level}</span> · الكتاب {lesson.book === 1 ? "الأول" : "الثاني"} · الدرس {lesson.order}
         </nav>
         <h1 className="mt-2 text-3xl font-bold sm:text-4xl">{lesson.titleAr}</h1>
-        <p className="en mt-1 text-lg text-muted">{lesson.title}</p>
+        <p className="mt-1 text-lg text-muted">
+          <span className="en">{lesson.title}</span>
+        </p>
       </div>
       {open ? (
         <Player lesson={lesson} />

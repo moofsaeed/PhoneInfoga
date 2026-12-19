@@ -4,6 +4,7 @@ import { BuyButton } from "@/components/payments/BuyButton";
 import { Icon } from "@/components/ui/Icon";
 import { accessControlEnabled } from "@/lib/access";
 import { LEVELS } from "@/lib/lesson-schema";
+import { LEVEL_NOTES } from "@/lib/level-names";
 import { formatSAR, priceHalalas, vatIncluded, vatPercent, type ProductId } from "@/lib/payments/products";
 import { whatsappNumber, whatsappOrderLink } from "@/lib/payments/manual";
 import { isTestMode, paymentsEnabled } from "@/lib/payments/server";
@@ -13,16 +14,6 @@ export const metadata: Metadata = {
   description: "ابدأ مجانًا بالدرس الأول من كل مستوى. اشترِ مستوى كاملًا (كتابين) أو السلسلة كلها (16 كتابًا).",
 };
 
-const LEVEL_NOTES: Record<(typeof LEVELS)[number], string> = {
-  "Pre-A1": "أول الكلمات والجمل لمن يبدأ من الصفر",
-  A1: "التعريف بالنفس والمواقف البسيطة",
-  A2: "أساسيات الحديث اليومي",
-  B1: "مواقف الحياة والعمل",
-  "B1+": "تعبير أطول وأوضح",
-  B2: "نقاش وآراء",
-  "B2+": "طلاقة في مواضيع أعمق",
-  C1: "لغة متقدّمة ودقيقة",
-};
 
 function Price({ product }: { product: ProductId }) {
   const total = priceHalalas(product);

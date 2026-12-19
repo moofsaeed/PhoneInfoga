@@ -27,8 +27,8 @@ const LABELS: Record<Theme, string> = { system: "حسب الجهاز", light: "�
 const NEXT: Record<Theme, Theme> = { system: "light", light: "dark", dark: "system" };
 const ICONS = { system: "auto", light: "sun", dark: "moon" } as const;
 
-export function ThemeToggle() {
-  const theme = useSyncExternalStore(
+function useTheme(): Theme {
+  return useSyncExternalStore(
     (cb) => {
       listeners.add(cb);
       return () => listeners.delete(cb);
@@ -36,6 +36,10 @@ export function ThemeToggle() {
     read,
     () => "system" as Theme,
   );
+}
+
+export function ThemeToggle() {
+  const theme = useTheme();
   return (
     <button
       type="button"
@@ -46,5 +50,20 @@ export function ThemeToggle() {
       <Icon name={ICONS[theme]} />
       <span className="hidden text-sm lg:inline">{LABELS[theme]}</span>
     </button>
+  );
+}
+
+/** The three themes side by side, for the settings page. */
+export function ThemePicker() {
+  const theme = useTheme();
+  return (
+    <div role="radiogroup" aria-label="المظهر" className="flex flex-wrap gap-2">
+      {(["system", "light", "dark"] as const).map((t) => (
+        <button key={t} type="button" role="radio" aria-checked={theme === t} onClick={() => apply(t)} className={`btn ${theme === t ? "btn-primary" : "btn-secondary"}`}>
+          <Icon name={ICONS[t]} />
+          {LABELS[t]}
+        </button>
+      ))}
+    </div>
   );
 }

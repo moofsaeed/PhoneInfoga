@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState, useTransition } from "react";
-import { generateLessonAction, saveLessonAction } from "@/app/admin/actions";
+import { generateLessonAction, saveLessonAction } from "@/app/(app)/admin/actions";
 import { LEVELS, LessonSchema } from "@/lib/lesson-schema";
 
 type Props = {

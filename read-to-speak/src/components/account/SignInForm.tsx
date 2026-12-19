@@ -12,7 +12,7 @@ type CodeStatus = { kind: "idle" } | { kind: "checking" } | { kind: "error"; mes
 
 export function SignInForm() {
   const params = useSearchParams();
-  const next = safeNextPath(params.get("next"));
+  const next = safeNextPath(params.get("next"), "/dashboard");
   const linkFailed = params.get("error") === "1";
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>({ kind: "idle" });

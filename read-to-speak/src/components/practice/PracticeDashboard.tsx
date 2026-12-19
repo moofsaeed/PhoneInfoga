@@ -2,20 +2,16 @@
 
 import Link from "next/link";
 import { Icon } from "@/components/ui/Icon";
-import { useDailyGoal, useHydrated, usePracticeStats, useProgressState } from "@/hooks/use-progress";
+import { useDailyGoal, useHydrated, usePracticeStats } from "@/hooks/use-progress";
 import { DAILY_GOALS, badges } from "@/lib/progress/practice";
-import { STEP_IDS } from "@/lib/progress/store";
 import { ProgressRing } from "./ProgressRing";
-
-export type LessonRef = { id: string; titleAr: string; title: string; level: string };
 
 const GOAL_NAMES: Record<number, string> = { 20: "خفيف", 40: "منتظم", 80: "مكثّف" };
 
-/** "Today" panel: streak, daily goal, level, words due for review and the lesson to continue. */
-export function PracticeDashboard({ lessons }: { lessons: LessonRef[] }) {
+/** "Today" panel: daily goal, streak, level, words due for review and the last seven days. */
+export function PracticeDashboard() {
   const hydrated = useHydrated();
   const stats = usePracticeStats();
-  const state = useProgressState();
   const [goal, setGoal] = useDailyGoal();
   if (!hydrated) return <DashboardSkeleton />;
 
@@ -24,13 +20,6 @@ export function PracticeDashboard({ lessons }: { lessons: LessonRef[] }) {
   const levelIn = stats.xp - stats.level.from;
   const earned = badges(stats).filter((b) => b.earned).length;
 
-  // The most recently touched lesson that is not finished, else the first lesson not started.
-  const byRecent = Object.entries(state.lessons)
-    .filter(([, p]) => !STEP_IDS.every((s) => p.steps[s]))
-    .sort(([, a], [, b]) => b.updatedAt - a.updatedAt);
-  const lessonIds = new Set(lessons.map((l) => l.id));
-  const continueId = byRecent.find(([id]) => lessonIds.has(id))?.[0] ?? lessons.find((l) => !state.lessons[l.id])?.id;
-  const continueLesson = lessons.find((l) => l.id === continueId);
   const maxWeek = Math.max(goal, ...stats.week.map((d) => d.xp));
 
   return (
@@ -114,22 +103,7 @@ export function PracticeDashboard({ lessons }: { lessons: LessonRef[] }) {
         </Link>
       </div>
 
-      <div className="grid gap-3 lg:grid-cols-3">
-        {continueLesson && (
-          <Link href={`/lesson/${continueLesson.id}`} className="card hero-card group flex items-center justify-between gap-4 p-5 lg:col-span-2">
-            <span className="min-w-0">
-              <span className="block text-sm font-medium text-muted">{state.lessons[continueLesson.id] ? "تابع من حيث توقفت" : "الدرس التالي"}</span>
-              <span className="mt-1 block truncate text-xl font-bold">{continueLesson.titleAr}</span>
-              <span className="en block truncate text-muted">
-                {continueLesson.level} · {continueLesson.title}
-              </span>
-            </span>
-            <span className="btn btn-primary shrink-0">
-              ابدأ
-              <Icon name="next" />
-            </span>
-          </Link>
-        )}
+      <div>
         <div className="card p-4">
           <p className="font-bold">نقاطك في آخر ٧ أيام</p>
           <ol className="mt-3 flex h-20 items-end gap-1.5" aria-label="النقاط اليومية لآخر سبعة أيام">
