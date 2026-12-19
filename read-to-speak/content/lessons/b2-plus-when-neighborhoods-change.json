@@ -58,38 +58,38 @@
     {
       "question": "What first attracted artists to Mar Mikhael?",
       "options": [
-        "Expensive hotels",
-        "Low rents and large, light-filled spaces",
-        "Government grants"
+        "Expensive hotels and trendy bars",
+        "Government grants for new artists",
+        "Low rents and large, light-filled spaces"
       ],
       "answer": "Low rents and large, light-filled spaces"
     },
     {
       "question": "How does gentrification typically begin?",
       "options": [
-        "With new government offices",
-        "When creative people move into a run-down but affordable area",
-        "With a new airport"
+        "Creative people move into a cheap, run-down area",
+        "The government builds new offices there",
+        "A new airport is built near the old streets"
       ],
-      "answer": "When creative people move into a run-down but affordable area"
+      "answer": "Creative people move into a cheap, run-down area"
     },
     {
       "question": "What do critics argue about gentrification?",
       "options": [
-        "It brings no change",
-        "Its benefits bypass those who need them most, and residents are displaced",
-        "It makes streets less safe"
+        "It brings no real change to the area at all",
+        "Its benefits bypass the people who need them most",
+        "It makes the streets less safe at night"
       ],
-      "answer": "Its benefits bypass those who need them most, and residents are displaced"
+      "answer": "Its benefits bypass the people who need them most"
     },
     {
       "question": "How has Vienna tried to prevent mass displacement?",
       "options": [
-        "By banning tourists",
-        "By owning or subsidizing a large share of its housing",
-        "By building only offices"
+        "By banning tourists from renting flats",
+        "By building only offices in the center",
+        "By owning or subsidizing much of its housing"
       ],
-      "answer": "By owning or subsidizing a large share of its housing"
+      "answer": "By owning or subsidizing much of its housing"
     }
   ],
   "prompts": [

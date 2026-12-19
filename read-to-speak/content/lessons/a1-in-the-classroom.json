@@ -55,16 +55,16 @@
       "question": "How many students are in the class?",
       "options": [
         "Ten",
-        "Twelve",
-        "Twenty"
+        "Twenty",
+        "Twelve"
       ],
       "answer": "Twelve"
     },
     {
       "question": "What page do the students open?",
       "options": [
-        "Page twelve",
         "Page twenty",
+        "Page twelve",
         "Page eight"
       ],
       "answer": "Page twenty"
@@ -72,8 +72,8 @@
     {
       "question": "What is Salem's favorite food?",
       "options": [
-        "Kabsa",
         "Chicken",
+        "Kabsa",
         "Rice"
       ],
       "answer": "Kabsa"
@@ -81,9 +81,9 @@
     {
       "question": "What is the homework?",
       "options": [
-        "Read a story",
-        "Write five sentences",
-        "Learn new words"
+        "Read a story about food",
+        "Learn ten new words",
+        "Write five sentences"
       ],
       "answer": "Write five sentences"
     }

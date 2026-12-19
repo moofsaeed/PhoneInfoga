@@ -48,18 +48,18 @@
     {
       "question": "What was the problem with the family upstairs?",
       "options": [
-        "They played loud music",
-        "Their boys made noise late in the evening",
-        "They were rude"
+        "They played loud music every night",
+        "They were rude to Sami's family",
+        "Their boys made noise late in the evening"
       ],
       "answer": "Their boys made noise late in the evening"
     },
     {
       "question": "Why was Sami late for a meeting?",
       "options": [
-        "His car broke down",
         "A neighbor's car was in his parking space",
-        "His baby was sick"
+        "His car broke down on the way to work",
+        "His baby was sick early that morning"
       ],
       "answer": "A neighbor's car was in his parking space"
     },
@@ -75,9 +75,9 @@
     {
       "question": "What did the upstairs family do?",
       "options": [
-        "They moved out",
-        "They had a carpet put down and made a no-running rule",
-        "They paid Sami compensation"
+        "They moved out to another building nearby",
+        "They paid Sami some money for all the trouble",
+        "They had a carpet put down and made a no-running rule"
       ],
       "answer": "They had a carpet put down and made a no-running rule"
     }

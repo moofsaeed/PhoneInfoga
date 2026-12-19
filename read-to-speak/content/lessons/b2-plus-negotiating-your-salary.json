@@ -53,20 +53,20 @@
     {
       "question": "Why did Noor almost accept the first offer?",
       "options": [
-        "The salary was perfect",
-        "She was afraid the company might withdraw the offer",
-        "Her friend told her to"
+        "The salary was exactly what she had hoped for",
+        "Her friend in HR advised her to accept it quickly",
+        "She was afraid the company might withdraw the offer"
       ],
       "answer": "She was afraid the company might withdraw the offer"
     },
     {
       "question": "What did her research show?",
       "options": [
-        "The offer was above average",
-        "The offer was about fifteen percent below the market average",
-        "Salaries in the UAE were falling"
+        "The offer was about fifteen percent below average",
+        "The offer was well above the market average",
+        "Salaries in the UAE had started to fall"
       ],
-      "answer": "The offer was about fifteen percent below the market average"
+      "answer": "The offer was about fifteen percent below average"
     },
     {
       "question": "How did she justify her request?",
@@ -80,11 +80,11 @@
     {
       "question": "What did the company's counteroffer include?",
       "options": [
-        "Twenty-three thousand dirhams",
-        "Twenty-one thousand, a housing allowance and an extra week of leave",
-        "A company car"
+        "Twenty-three thousand dirhams and a bonus",
+        "Twenty thousand, a company car and training",
+        "Twenty-one thousand, housing and extra leave"
       ],
-      "answer": "Twenty-one thousand, a housing allowance and an extra week of leave"
+      "answer": "Twenty-one thousand, housing and extra leave"
     }
   ],
   "prompts": [

@@ -51,16 +51,16 @@
       "question": "Why do people walk in malls in the Gulf in summer?",
       "options": [
         "Malls are cheaper",
-        "It's too hot outside",
-        "They have to go to work"
+        "They have to go to work",
+        "It's too hot outside"
       ],
       "answer": "It's too hot outside"
     },
     {
       "question": "What did the sisters plan to do at the mall?",
       "options": [
-        "Buy new clothes",
         "Just browse",
+        "Buy new clothes",
         "Meet friends"
       ],
       "answer": "Just browse"
@@ -68,20 +68,20 @@
     {
       "question": "What was special about the outlet?",
       "options": [
-        "It sold only luxury goods",
+        "It sold only expensive luxury goods",
         "It sold famous brands at lower prices",
-        "It was new"
+        "It had opened for the first time that week"
       ],
       "answer": "It sold famous brands at lower prices"
     },
     {
       "question": "Why did Noura buy the sports shoes?",
       "options": [
-        "She needed new shoes",
-        "She bought them on impulse because they were half price",
-        "Her sister asked her to"
+        "She needed new shoes for the gym",
+        "Her sister asked her to buy them",
+        "It was an impulse buy at half price"
       ],
-      "answer": "She bought them on impulse because they were half price"
+      "answer": "It was an impulse buy at half price"
     }
   ],
   "prompts": [

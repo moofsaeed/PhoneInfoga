@@ -48,9 +48,9 @@
     {
       "question": "Why couldn't Lina use the map on her phone?",
       "options": [
-        "She had no internet",
         "Her phone battery was dead",
-        "She forgot her phone"
+        "She had no internet on her phone",
+        "She left her phone at home"
       ],
       "answer": "Her phone battery was dead"
     },
@@ -75,8 +75,8 @@
     {
       "question": "What does Lina carry in her bag now?",
       "options": [
-        "A new phone",
         "A paper map",
+        "A new phone",
         "A battery"
       ],
       "answer": "A paper map"

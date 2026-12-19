@@ -57,28 +57,28 @@
       "question": "What has Dubai done, according to the text?",
       "options": [
         "Banned cars from the city center",
-        "Moved most government services online",
-        "Built a new airport"
+        "Built a new airport",
+        "Moved most government services online"
       ],
       "answer": "Moved most government services online"
     },
     {
       "question": "What concern do critics raise?",
       "options": [
-        "Smart cities are too expensive",
-        "The line between public safety and surveillance can be thin",
-        "Sensors break too often"
+        "Public safety can turn into surveillance",
+        "Smart cities cost more than they save",
+        "The sensors break too often in the heat"
       ],
-      "answer": "The line between public safety and surveillance can be thin"
+      "answer": "Public safety can turn into surveillance"
     },
     {
       "question": "What do some urban planners say makes the smartest city?",
       "options": [
-        "The most technology",
-        "Being pleasant to live in, with shade, safe crossings and parks",
-        "The tallest buildings"
+        "Having the most technology",
+        "Being pleasant to live in",
+        "Having the tallest buildings"
       ],
-      "answer": "Being pleasant to live in, with shade, safe crossings and parks"
+      "answer": "Being pleasant to live in"
     }
   ],
   "prompts": [

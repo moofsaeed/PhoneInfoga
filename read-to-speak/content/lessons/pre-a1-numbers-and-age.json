@@ -53,8 +53,8 @@
     {
       "question": "How old is Faisal?",
       "options": [
-        "Thirty-two",
         "Thirty-five",
+        "Thirty-two",
         "Eight"
       ],
       "answer": "Thirty-five"
@@ -72,17 +72,17 @@
       "question": "How old is Reem today?",
       "options": [
         "Five",
-        "Six",
-        "Eight"
+        "Eight",
+        "Six"
       ],
       "answer": "Six"
     },
     {
       "question": "Who has an old phone?",
       "options": [
+        "Huda",
         "Faisal",
-        "Sami",
-        "Huda"
+        "Sami"
       ],
       "answer": "Huda"
     }

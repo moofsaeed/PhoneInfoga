@@ -59,17 +59,17 @@
     {
       "question": "What happens on a suborbital flight?",
       "options": [
-        "Passengers spend a week in space",
-        "Passengers experience a few minutes of weightlessness",
-        "Passengers land on the Moon"
+        "A week aboard the space station",
+        "A short landing on the Moon",
+        "A few minutes of weightlessness"
       ],
-      "answer": "Passengers experience a few minutes of weightlessness"
+      "answer": "A few minutes of weightlessness"
     },
     {
       "question": "What did the UAE's Hope probe achieve?",
       "options": [
-        "It landed on the Moon",
         "It reached Mars orbit in 2021",
+        "It landed on the Moon",
         "It carried tourists to space"
       ],
       "answer": "It reached Mars orbit in 2021"
@@ -77,11 +77,11 @@
     {
       "question": "What do critics argue?",
       "options": [
-        "Space tourism is too slow",
-        "The money would do more good spent on climate solutions or poverty",
-        "Space tourism should be free"
+        "Space tourism is moving too slowly",
+        "The money would do more good on Earth",
+        "Space flights should be free for all"
       ],
-      "answer": "The money would do more good spent on climate solutions or poverty"
+      "answer": "The money would do more good on Earth"
     }
   ],
   "prompts": [

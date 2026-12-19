@@ -54,38 +54,38 @@
     {
       "question": "What happened after major terrorist attacks in the early 2000s?",
       "options": [
-        "Surveillance was banned",
         "Many governments expanded their surveillance powers",
-        "Privacy laws became stricter"
+        "Surveillance was banned in most democracies",
+        "Privacy laws became much stricter everywhere"
       ],
       "answer": "Many governments expanded their surveillance powers"
     },
     {
       "question": "Why do critics say privacy matters beyond hiding wrongdoing?",
       "options": [
-        "It saves money",
-        "It is a precondition for freedom of thought, association and expression",
-        "It helps the police"
+        "It saves governments a lot of money",
+        "It is needed for free thought and expression",
+        "It helps the police catch criminals"
       ],
-      "answer": "It is a precondition for freedom of thought, association and expression"
+      "answer": "It is needed for free thought and expression"
     },
     {
       "question": "What did Edward Snowden's revelations show?",
       "options": [
-        "Surveillance had stopped",
-        "Mass collection of citizens' data had gone far beyond what people imagined",
-        "Terrorists use social media"
+        "Government surveillance had completely stopped",
+        "Terrorists mainly use social media to plan",
+        "Mass data collection went far beyond expectations"
       ],
-      "answer": "Mass collection of citizens' data had gone far beyond what people imagined"
+      "answer": "Mass data collection went far beyond expectations"
     },
     {
       "question": "What distinction do many legal experts emphasize?",
       "options": [
-        "Between old and new technology",
-        "Between targeted surveillance with a warrant and mass surveillance",
-        "Between rich and poor countries"
+        "Targeted surveillance versus mass surveillance",
+        "Old technology versus new technology",
+        "Rich countries versus poor countries"
       ],
-      "answer": "Between targeted surveillance with a warrant and mass surveillance"
+      "answer": "Targeted surveillance versus mass surveillance"
     }
   ],
   "prompts": [

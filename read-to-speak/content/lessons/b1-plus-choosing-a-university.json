@@ -51,17 +51,17 @@
       "question": "What did Yara's parents want her to study at first?",
       "options": [
         "Architecture",
-        "Medicine",
-        "Engineering"
+        "Engineering",
+        "Medicine"
       ],
       "answer": "Medicine"
     },
     {
       "question": "Why couldn't she go to the top private university without help?",
       "options": [
-        "Her grades were too low",
         "The tuition was too expensive for her family",
-        "It didn't offer architecture"
+        "Her grades were too low for that university",
+        "It didn't offer the architecture course"
       ],
       "answer": "The tuition was too expensive for her family"
     },
@@ -77,9 +77,9 @@
     {
       "question": "What did she need for admission?",
       "options": [
-        "Only good grades",
-        "High grades, a portfolio and an interview",
-        "A letter from her school"
+        "Only good grades from her last school",
+        "A letter from the head of her old school",
+        "High grades, a portfolio and an interview"
       ],
       "answer": "High grades, a portfolio and an interview"
     }

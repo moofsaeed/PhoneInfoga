@@ -46,36 +46,36 @@
     {
       "question": "What happened to businesses in car-free city centers, according to the text?",
       "options": [
-        "Many closed",
         "They thrived, contrary to shopkeepers' fears",
-        "They moved to the suburbs"
+        "Many of them closed within a few years",
+        "They moved out to shopping malls in the suburbs"
       ],
       "answer": "They thrived, contrary to shopkeepers' fears"
     },
     {
       "question": "What hidden cost of car-dependent cities is mentioned?",
       "options": [
-        "Higher salaries",
+        "Higher salaries for city workers",
         "Sprawl and large areas devoted to parking",
-        "Fewer jobs"
+        "Fewer jobs for people in the center"
       ],
       "answer": "Sprawl and large areas devoted to parking"
     },
     {
       "question": "What legitimate objection do critics raise for the Gulf?",
       "options": [
-        "Cars are cheap",
-        "Walking or cycling can be difficult in hot climates",
-        "People prefer taxis"
+        "Cars are very cheap to buy there",
+        "Most people prefer to take taxis",
+        "Heat makes walking and cycling difficult"
       ],
-      "answer": "Walking or cycling can be difficult in hot climates"
+      "answer": "Heat makes walking and cycling difficult"
     },
     {
       "question": "What does the writer conclude about reclaiming streets?",
       "options": [
-        "It is nostalgic",
         "Cities are rediscovering what they are for",
-        "It is too expensive"
+        "It is only nostalgia for the past",
+        "It is far too expensive for most cities"
       ],
       "answer": "Cities are rediscovering what they are for"
     }

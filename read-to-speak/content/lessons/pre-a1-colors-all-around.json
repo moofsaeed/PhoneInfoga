@@ -53,18 +53,18 @@
     {
       "question": "What color is the writer's car?",
       "options": [
-        "White",
         "Red",
-        "Black"
+        "Black",
+        "White"
       ],
       "answer": "White"
     },
     {
       "question": "What is the writer's favorite color?",
       "options": [
+        "Red",
         "Blue",
-        "Green",
-        "Red"
+        "Green"
       ],
       "answer": "Red"
     },

@@ -54,9 +54,9 @@
     {
       "question": "What is Dana's problem?",
       "options": [
-        "Her colleagues don't like her",
         "She says yes to everything and is exhausted",
-        "She has too little work"
+        "Her colleagues don't like working with her",
+        "She has too little work and feels bored"
       ],
       "answer": "She says yes to everything and is exhausted"
     },
@@ -64,25 +64,25 @@
       "question": "Why does saying no feel uncomfortable in Arab culture, according to the text?",
       "options": [
         "People are afraid of their managers",
-        "Generosity is a core value, and refusing can feel rude",
-        "Nobody ever asks for help"
+        "Refusing can feel rude or selfish",
+        "Nobody ever asks anyone for help"
       ],
-      "answer": "Generosity is a core value, and refusing can feel rude"
+      "answer": "Refusing can feel rude or selfish"
     },
     {
       "question": "What does being assertive mean?",
       "options": [
-        "Always refusing requests",
-        "Expressing your needs honestly and calmly",
-        "Shouting to get what you want"
+        "Refusing every request you receive",
+        "Shouting until you get what you want",
+        "Expressing your needs honestly and calmly"
       ],
       "answer": "Expressing your needs honestly and calmly"
     },
     {
       "question": "What happened when Dana declined to organize the office party?",
       "options": [
-        "Her manager was angry",
         "Nobody was angry",
+        "Her manager was angry",
         "She lost her job"
       ],
       "answer": "Nobody was angry"

@@ -55,26 +55,26 @@
     {
       "question": "What does research on high-performing teams tend to suggest?",
       "options": [
-        "They never disagree",
+        "The best teams never disagree about anything",
         "Teams that never disagree often make worse decisions",
-        "Conflict should always be avoided"
+        "Conflict at work should always be avoided"
       ],
       "answer": "Teams that never disagree often make worse decisions"
     },
     {
       "question": "What is the difference between task conflict and relationship conflict?",
       "options": [
-        "There is no difference",
-        "Task conflict is about ideas; relationship conflict involves personal dislike",
-        "Relationship conflict is always constructive"
+        "There is no real difference between them",
+        "Relationship conflict is always constructive",
+        "One is about ideas; the other is personal"
       ],
-      "answer": "Task conflict is about ideas; relationship conflict involves personal dislike"
+      "answer": "One is about ideas; the other is personal"
     },
     {
       "question": "What was the compliance manager's real grievance?",
       "options": [
-        "She disliked the creative director",
         "She was always consulted too late",
+        "She disliked the creative director",
         "She wanted a bigger budget"
       ],
       "answer": "She was always consulted too late"

@@ -54,38 +54,38 @@
     {
       "question": "What did Harris Cooper's review find?",
       "options": [
-        "Homework always improves results",
-        "Little evidence that homework improves achievement in primary school",
-        "Homework is harmful at all ages"
+        "Little benefit for primary school achievement",
+        "Homework always improves results at every age",
+        "Homework is harmful for children of all ages"
       ],
-      "answer": "Little evidence that homework improves achievement in primary school"
+      "answer": "Little benefit for primary school achievement"
     },
     {
       "question": "Why do critics say homework widens inequality?",
       "options": [
-        "Rich schools give more homework",
-        "Some children get help from educated parents while others struggle alone",
-        "Poor children do more homework"
+        "Rich schools give much more homework than others",
+        "Only some children get help from educated parents",
+        "Poor children are given more homework to do"
       ],
-      "answer": "Some children get help from educated parents while others struggle alone"
+      "answer": "Only some children get help from educated parents"
     },
     {
       "question": "What is the main counterargument for homework?",
       "options": [
-        "It improves sleep",
-        "It develops independence and time management",
-        "It replaces classroom teaching"
+        "It helps children sleep better at night",
+        "It can replace some classroom teaching",
+        "It develops independence and time management"
       ],
       "answer": "It develops independence and time management"
     },
     {
       "question": "What does the writer conclude?",
       "options": [
-        "Homework should be banned completely",
-        "The kind and amount of homework matter more than whether it exists",
-        "Homework should be doubled"
+        "The kind and amount of homework matter most",
+        "Homework should be banned completely in schools",
+        "Homework should be doubled in every subject"
       ],
-      "answer": "The kind and amount of homework matter more than whether it exists"
+      "answer": "The kind and amount of homework matter most"
     }
   ],
   "prompts": [

@@ -55,16 +55,16 @@
       "question": "Why does Reem need new clothes?",
       "options": [
         "For a wedding",
-        "For her new job",
-        "For a holiday"
+        "For a holiday",
+        "For her new job"
       ],
       "answer": "For her new job"
     },
     {
       "question": "What is the problem with the first dress?",
       "options": [
-        "It is too small",
         "It is too big",
+        "It is too small",
         "It is the wrong color"
       ],
       "answer": "It is too big"
@@ -82,8 +82,8 @@
       "question": "Which dress does Reem buy?",
       "options": [
         "The grey dress",
-        "The blue dress",
-        "No dress"
+        "No dress",
+        "The blue dress"
       ],
       "answer": "The blue dress"
     }

@@ -54,8 +54,8 @@
     {
       "question": "What is the father's job?",
       "options": [
-        "A driver",
         "A doctor",
+        "A driver",
         "A nurse"
       ],
       "answer": "A doctor"
@@ -64,8 +64,8 @@
       "question": "Where does the mother work?",
       "options": [
         "In a school",
-        "In a bank",
-        "In a hospital"
+        "In a hospital",
+        "In a bank"
       ],
       "answer": "In a hospital"
     },
@@ -73,8 +73,8 @@
       "question": "What does Majed drive?",
       "options": [
         "A taxi",
-        "A bus",
-        "A car"
+        "A car",
+        "A bus"
       ],
       "answer": "A bus"
     },

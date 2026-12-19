@@ -53,8 +53,8 @@
     {
       "question": "When did Saudi Arabia begin offering tourist visas?",
       "options": [
-        "2010",
         "2019",
+        "2010",
         "2030"
       ],
       "answer": "2019"
@@ -62,27 +62,27 @@
     {
       "question": "How have authorities tried to preserve Hegra?",
       "options": [
-        "By closing it completely",
+        "By closing the tombs to visitors for ten years",
         "By limiting visitor numbers and training local guides",
-        "By building hotels inside the site"
+        "By building large hotels right next to the tombs"
       ],
       "answer": "By limiting visitor numbers and training local guides"
     },
     {
       "question": "What has happened in parts of Marrakech's old medina?",
       "options": [
-        "It has been rebuilt as a modern city",
-        "Traditional houses have become hotels, and many families have moved out",
-        "Tourists have stopped visiting"
+        "It has been completely rebuilt as a modern city",
+        "Tourists have stopped visiting the old city",
+        "Old houses became hotels, and many families left"
       ],
-      "answer": "Traditional houses have become hotels, and many families have moved out"
+      "answer": "Old houses became hotels, and many families left"
     },
     {
       "question": "What does responsible tourism include, according to the text?",
       "options": [
-        "Staying in international chains",
         "Buying handicrafts directly from the people who make them",
-        "Visiting as many places as possible"
+        "Staying only in international hotel chains to be safe",
+        "Visiting as many famous places as possible in one trip"
       ],
       "answer": "Buying handicrafts directly from the people who make them"
     }

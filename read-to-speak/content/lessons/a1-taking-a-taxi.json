@@ -50,8 +50,8 @@
     {
       "question": "Why is Ahmed in Dubai?",
       "options": [
-        "For a holiday",
         "For work",
+        "For a holiday",
         "To visit family"
       ],
       "answer": "For work"
@@ -68,17 +68,17 @@
     {
       "question": "How is the traffic?",
       "options": [
-        "Bad",
         "Good",
-        "There is no traffic"
+        "There is no traffic",
+        "Bad"
       ],
       "answer": "Bad"
     },
     {
       "question": "How much does Ahmed give the driver?",
       "options": [
-        "Thirty-five dirhams",
         "Forty dirhams",
+        "Thirty-five dirhams",
         "Fifty dirhams"
       ],
       "answer": "Forty dirhams"

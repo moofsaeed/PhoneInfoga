@@ -64,16 +64,16 @@
       "question": "How much money was left in his account last month?",
       "options": [
         "400 riyals",
-        "40 riyals",
-        "1,000 riyals"
+        "1,000 riyals",
+        "40 riyals"
       ],
       "answer": "40 riyals"
     },
     {
       "question": "How many coffees did he buy in one week?",
       "options": [
-        "Five",
         "Nine",
+        "Five",
         "Twelve"
       ],
       "answer": "Nine"
@@ -82,8 +82,8 @@
       "question": "What does Sultan want to save money for?",
       "options": [
         "A phone",
-        "New shoes",
-        "A car"
+        "A car",
+        "New shoes"
       ],
       "answer": "A car"
     }

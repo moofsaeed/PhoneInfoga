@@ -54,35 +54,35 @@
     {
       "question": "How much of their food do the Gulf states import?",
       "options": [
-        "About half",
         "Around eighty-five percent",
-        "About ten percent"
+        "About half of their food",
+        "About fifteen percent"
       ],
       "answer": "Around eighty-five percent"
     },
     {
       "question": "What happened to Qatar in 2017?",
       "options": [
-        "It had a drought",
+        "It had a long drought and lost its crops",
         "Its land border with Saudi Arabia was closed",
-        "It stopped importing food"
+        "It decided to stop importing any food at all"
       ],
       "answer": "Its land border with Saudi Arabia was closed"
     },
     {
       "question": "What is special about vertical farms?",
       "options": [
-        "They are built in the desert",
-        "They use up to ninety-five percent less water than traditional irrigation",
-        "They grow only rice"
+        "They are built outside in the open desert",
+        "They grow only rice and wheat for export",
+        "They use up to ninety-five percent less water"
       ],
-      "answer": "They use up to ninety-five percent less water than traditional irrigation"
+      "answer": "They use up to ninety-five percent less water"
     },
     {
       "question": "What do analysts say about complete self-sufficiency?",
       "options": [
-        "It will happen by 2030",
         "It is probably not realistic",
+        "It will happen by 2030",
         "It is already achieved"
       ],
       "answer": "It is probably not realistic"

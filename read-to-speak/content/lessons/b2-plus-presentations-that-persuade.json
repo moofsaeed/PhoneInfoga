@@ -59,38 +59,38 @@
     {
       "question": "What should effective speakers think about before preparing slides?",
       "options": [
-        "The color of the slides",
         "What the audience knows, cares about and should do",
-        "How long the talk should be"
+        "The colors and design of every single slide",
+        "How many minutes the whole talk should last"
       ],
       "answer": "What the audience knows, cares about and should do"
     },
     {
       "question": "Why are stories powerful, according to the text?",
       "options": [
-        "They are shorter than statistics",
-        "People remember stories far better than statistics",
-        "Audiences prefer jokes"
+        "They are shorter than lists of statistics",
+        "People remember them far better than statistics",
+        "Audiences always prefer jokes to facts"
       ],
-      "answer": "People remember stories far better than statistics"
+      "answer": "People remember them far better than statistics"
     },
     {
       "question": "What do many experts recommend for slides?",
       "options": [
-        "As much text as possible",
-        "One idea per slide, large images and very little text",
-        "No slides at all"
+        "As much text as possible, so nothing is missed",
+        "No slides at all, only the speaker's voice",
+        "One idea per slide, large images and very little text"
       ],
       "answer": "One idea per slide, large images and very little text"
     },
     {
       "question": "Why should speakers rehearse out loud?",
       "options": [
-        "To memorize every word",
-        "It reveals awkward transitions and helps them speak without reading",
-        "To make the talk longer"
+        "It reveals awkward transitions",
+        "It helps them memorize every word",
+        "It makes the talk longer and fuller"
       ],
-      "answer": "It reveals awkward transitions and helps them speak without reading"
+      "answer": "It reveals awkward transitions"
     }
   ],
   "prompts": [

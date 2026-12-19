@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useTransition } from "react";
-import { deleteDbLessonAction } from "@/app/admin/actions";
+import { deleteDbLessonAction } from "@/app/(app)/admin/actions";
 
 export function DeleteDbLessonButton({ id, hasFile }: { id: string; hasFile: boolean }) {
   const router = useRouter();

@@ -50,38 +50,38 @@
     {
       "question": "How many calories can a typical fast food meal have?",
       "options": [
-        "About 500",
-        "About 800",
-        "More than 1,200"
+        "More than 1,200",
+        "Less than 500",
+        "Between 600 and 800"
       ],
       "answer": "More than 1,200"
     },
     {
       "question": "What has happened to the size of drinks?",
       "options": [
-        "They are smaller than before",
+        "Drinks are much smaller than thirty years ago",
         "A large drink is twice as big as thirty years ago",
-        "They have stayed the same"
+        "Drinks have stayed the same size for years"
       ],
       "answer": "A large drink is twice as big as thirty years ago"
     },
     {
       "question": "Why is homemade food usually healthier?",
       "options": [
-        "It is more expensive",
-        "You control what goes into it",
-        "It is cooked faster"
+        "It is more expensive to make",
+        "It is cooked more quickly",
+        "You control what goes into it"
       ],
       "answer": "You control what goes into it"
     },
     {
       "question": "What is Dr. Amal's advice for busy people?",
       "options": [
-        "Order smaller meals",
-        "Cook large amounts at the weekend and keep portions for weekdays",
+        "Cook a lot at the weekend for weekdays",
+        "Order smaller meals on weekdays",
         "Stop eating fast food completely"
       ],
-      "answer": "Cook large amounts at the weekend and keep portions for weekdays"
+      "answer": "Cook a lot at the weekend for weekdays"
     }
   ],
   "prompts": [

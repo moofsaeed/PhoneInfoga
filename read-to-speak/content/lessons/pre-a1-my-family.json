@@ -52,17 +52,17 @@
     {
       "question": "Where does Noura's family live?",
       "options": [
-        "Dammam",
         "Riyadh",
-        "Abha"
+        "Abha",
+        "Dammam"
       ],
       "answer": "Dammam"
     },
     {
       "question": "What is her father's name?",
       "options": [
-        "Yousef",
         "Saleh",
+        "Yousef",
         "Faisal"
       ],
       "answer": "Saleh"
@@ -79,8 +79,8 @@
     {
       "question": "Where does the family eat lunch on Friday?",
       "options": [
-        "At a restaurant",
-        "At home",
+        "At her aunt's house",
+        "At a big restaurant",
         "At the grandmother's house"
       ],
       "answer": "At the grandmother's house"

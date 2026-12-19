@@ -54,36 +54,36 @@
     {
       "question": "What is the central idea of the sharing economy?",
       "options": [
-        "Buying more things online",
-        "Renting unused things from each other instead of owning them",
-        "Giving things away for free"
+        "Buying more things online at low prices",
+        "Renting things instead of owning them",
+        "Giving things away to people for free"
       ],
-      "answer": "Renting unused things from each other instead of owning them"
+      "answer": "Renting things instead of owning them"
     },
     {
       "question": "How much of the day is an average private car parked?",
       "options": [
-        "About half",
-        "More than ninety percent",
-        "About ten percent"
+        "About half of the day",
+        "About ten percent of it",
+        "More than ninety percent"
       ],
       "answer": "More than ninety percent"
     },
     {
       "question": "What problem have short-term rentals caused in some cities?",
       "options": [
-        "Hotels have become cheaper",
         "Local residents can no longer afford to live there",
-        "Tourists have stopped visiting"
+        "Hotels have become much cheaper for everyone",
+        "Tourists have stopped visiting those cities"
       ],
       "answer": "Local residents can no longer afford to live there"
     },
     {
       "question": "What does Dubai require of holiday-home owners?",
       "options": [
-        "To pay no taxes",
+        "To pay no taxes on their income",
         "To register with the tourism authority",
-        "To rent only to families"
+        "To rent their homes only to families"
       ],
       "answer": "To register with the tourism authority"
     }

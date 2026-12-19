@@ -49,16 +49,16 @@
       "question": "What day is it?",
       "options": [
         "Friday",
-        "Sunday",
-        "Monday"
+        "Monday",
+        "Sunday"
       ],
       "answer": "Sunday"
     },
     {
       "question": "Why is Faisal tired?",
       "options": [
-        "He worked late",
         "He didn't sleep well",
+        "He worked late",
         "He played football"
       ],
       "answer": "He didn't sleep well"
@@ -66,8 +66,8 @@
     {
       "question": "What does the manager say?",
       "options": [
-        "Go home",
         "Drink coffee",
+        "Go home",
         "Work hard"
       ],
       "answer": "Go home"
@@ -75,9 +75,9 @@
     {
       "question": "How does Faisal feel in the evening?",
       "options": [
-        "Much better",
         "Very sick",
-        "Tired"
+        "Tired",
+        "Much better"
       ],
       "answer": "Much better"
     }

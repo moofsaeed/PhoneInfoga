@@ -64,16 +64,16 @@
       "question": "What was the main problem in his first year?",
       "options": [
         "He had no clients",
-        "His income was very unpredictable",
-        "He didn't like working from home"
+        "He didn't like working from home",
+        "His income was very unpredictable"
       ],
       "answer": "His income was very unpredictable"
     },
     {
       "question": "Why couldn't Omar do anything when a client refused to pay?",
       "options": [
-        "The client lived abroad",
         "He didn't have a written contract",
+        "The client lived abroad",
         "He had already spent the money"
       ],
       "answer": "He didn't have a written contract"
@@ -81,11 +81,11 @@
     {
       "question": "What does Omar ask clients to do now?",
       "options": [
-        "Pay the full price first",
-        "Sign a contract and pay thirty percent before he begins",
-        "Meet him in person"
+        "Pay the full price before he starts",
+        "Sign a contract and pay thirty percent first",
+        "Meet him in person before every project"
       ],
-      "answer": "Sign a contract and pay thirty percent before he begins"
+      "answer": "Sign a contract and pay thirty percent first"
     }
   ],
   "prompts": [

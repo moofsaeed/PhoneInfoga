@@ -54,17 +54,17 @@
       "question": "Why did Abdullah feel tired when he played football?",
       "options": [
         "He was sick",
-        "He was not fit",
-        "He played for hours"
+        "He played for hours",
+        "He was not fit"
       ],
       "answer": "He was not fit"
     },
     {
       "question": "What was special about the gym?",
       "options": [
-        "It was the cheapest",
         "It was the biggest in the area",
-        "It was the newest"
+        "It was the cheapest in the city",
+        "It was the newest in the area"
       ],
       "answer": "It was the biggest in the area"
     },
@@ -81,8 +81,8 @@
       "question": "How long was Abdullah's first race?",
       "options": [
         "Two kilometers",
-        "Five kilometers",
-        "Ten kilometers"
+        "Ten kilometers",
+        "Five kilometers"
       ],
       "answer": "Five kilometers"
     }

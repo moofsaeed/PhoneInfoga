@@ -53,38 +53,38 @@
     {
       "question": "What was the traditional division of labor in many Arab households?",
       "options": [
-        "Both partners worked outside",
-        "The husband was the breadwinner, and the wife took care of the home",
-        "Children did most of the housework"
+        "The husband earned money; the wife ran the home",
+        "Both partners worked full-time outside",
+        "The children did most of the housework"
       ],
-      "answer": "The husband was the breadwinner, and the wife took care of the home"
+      "answer": "The husband earned money; the wife ran the home"
     },
     {
       "question": "What is the \"second shift\"?",
       "options": [
-        "A night job",
+        "A night job that many women take for money",
         "Housework women do after a full day at work",
-        "A second job outside the home"
+        "A second paid job outside the home"
       ],
       "answer": "Housework women do after a full day at work"
     },
     {
       "question": "What still often falls on women, even with domestic workers?",
       "options": [
-        "All the cleaning",
-        "The mental load of planning and managing the household",
-        "Paying the bills"
+        "All the cleaning, cooking and shopping",
+        "Paying all the family's bills and rent",
+        "The mental load of managing the household"
       ],
-      "answer": "The mental load of planning and managing the household"
+      "answer": "The mental load of managing the household"
     },
     {
       "question": "What do sociologists suggest couples do?",
       "options": [
-        "Hire more domestic workers",
-        "Discuss the division of tasks openly before problems arise",
-        "Let one partner do everything"
+        "Discuss how to divide tasks before problems start",
+        "Hire more domestic workers to help them",
+        "Let one partner take care of everything"
       ],
-      "answer": "Discuss the division of tasks openly before problems arise"
+      "answer": "Discuss how to divide tasks before problems start"
     }
   ],
   "prompts": [

@@ -54,38 +54,38 @@
     {
       "question": "How did Aristotle view happiness?",
       "options": [
-        "As a pleasant feeling",
-        "As an activity: a life lived in accordance with virtue",
-        "As wealth and status"
+        "As a pleasant feeling that comes and goes",
+        "As an activity: living in line with virtue",
+        "As wealth, status and a comfortable home"
       ],
-      "answer": "As an activity: a life lived in accordance with virtue"
+      "answer": "As an activity: living in line with virtue"
     },
     {
       "question": "What did the Harvard Study of Adult Development conclude?",
       "options": [
-        "Wealth predicts happiness best",
-        "The quality of close relationships was among the strongest predictors",
-        "Fame brings long life"
+        "Wealth predicts happiness better than anything",
+        "Fame and success bring a longer life",
+        "Close relationships strongly predict happiness"
       ],
-      "answer": "The quality of close relationships was among the strongest predictors"
+      "answer": "Close relationships strongly predict happiness"
     },
     {
       "question": "What do hospice workers report about dying patients' regrets?",
       "options": [
-        "They wished they had worked more",
-        "They regretted not living by their values or working at the expense of family",
-        "They had no regrets"
+        "Not living by their values, or putting work first",
+        "Not working more and earning more money",
+        "Not having travelled to more countries"
       ],
-      "answer": "They regretted not living by their values or working at the expense of family"
+      "answer": "Not living by their values, or putting work first"
     },
     {
       "question": "What does the writer suggest wisdom lies in?",
       "options": [
-        "Finding one final answer",
-        "Continuing to ask the question honestly and letting it shape how we live",
-        "Following other people's advice"
+        "Finding one final answer for everyone",
+        "Continuing to ask the question honestly",
+        "Following other people's advice closely"
       ],
-      "answer": "Continuing to ask the question honestly and letting it shape how we live"
+      "answer": "Continuing to ask the question honestly"
     }
   ],
   "prompts": [

@@ -66,26 +66,26 @@
       "question": "What could they see from their hotel room?",
       "options": [
         "The mountains",
-        "The sea",
-        "A park"
+        "A park",
+        "The sea"
       ],
       "answer": "The sea"
     },
     {
       "question": "What did Salem do in the afternoon?",
       "options": [
-        "He went fishing",
         "He read a book under an umbrella",
-        "He slept in the room"
+        "He went fishing with his son",
+        "He slept in the hotel room"
       ],
       "answer": "He read a book under an umbrella"
     },
     {
       "question": "What colors did the sky turn at sunset?",
       "options": [
-        "Blue and white",
+        "Blue, grey and white",
         "Orange, pink and purple",
-        "Red and gold"
+        "Red, gold and yellow"
       ],
       "answer": "Orange, pink and purple"
     }

@@ -53,26 +53,26 @@
     {
       "question": "Why was Majed suspicious of the first car?",
       "options": [
-        "It was too old",
+        "It was far too old for the price they asked",
         "It was much cheaper than similar cars",
-        "The dealer was rude"
+        "The dealer was rude and in a hurry"
       ],
       "answer": "It was much cheaper than similar cars"
     },
     {
       "question": "What made Majed think the mileage was wrong?",
       "options": [
-        "The engine was noisy",
-        "The seats and steering wheel were badly worn",
-        "The dashboard was broken"
+        "The engine made a strange, very loud noise",
+        "The dashboard lights looked broken",
+        "The seats and steering wheel were badly worn"
       ],
       "answer": "The seats and steering wheel were badly worn"
     },
     {
       "question": "What did the different paint on one door suggest?",
       "options": [
-        "The car was new",
         "The car had been in an accident",
+        "The car was new",
         "The dealer had repainted it for sale"
       ],
       "answer": "The car had been in an accident"
@@ -80,9 +80,9 @@
     {
       "question": "What came with the second car?",
       "options": [
-        "A free service",
+        "A free service and new tires",
         "A history report and a two-year warranty",
-        "A lower price"
+        "A lower price and free insurance"
       ],
       "answer": "A history report and a two-year warranty"
     }

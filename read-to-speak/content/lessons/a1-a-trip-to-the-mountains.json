@@ -52,8 +52,8 @@
     {
       "question": "Where did Hassan and Amira go?",
       "options": [
-        "To Oman",
         "To Switzerland",
+        "To Oman",
         "To Abha"
       ],
       "answer": "To Switzerland"
@@ -70,9 +70,9 @@
     {
       "question": "What did they do on the second day?",
       "options": [
-        "They walked for three hours",
         "They visited a museum",
-        "They stayed at the hotel"
+        "They stayed at the hotel",
+        "They walked for three hours"
       ],
       "answer": "They walked for three hours"
     },

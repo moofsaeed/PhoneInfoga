@@ -54,8 +54,8 @@
     {
       "question": "What does Asma wish?",
       "options": [
-        "That she had bought a better tablet",
         "That she had never given her son a tablet",
+        "That she had bought a better tablet",
         "That she had more children"
       ],
       "answer": "That she had never given her son a tablet"
@@ -63,9 +63,9 @@
     {
       "question": "What do doctors recommend for children under two?",
       "options": [
-        "One hour a day",
+        "No more than one hour of screen time a day",
         "No screen time, apart from video calls with family",
-        "Only educational apps"
+        "Only educational apps with a parent nearby"
       ],
       "answer": "No screen time, apart from video calls with family"
     },
@@ -73,17 +73,17 @@
       "question": "What do experts say about banning technology completely?",
       "options": [
         "It is the best solution",
-        "It is unrealistic",
-        "It is required by law"
+        "It is required by law",
+        "It is unrealistic"
       ],
       "answer": "It is unrealistic"
     },
     {
       "question": "What is Asma's family rule now?",
       "options": [
-        "No screens at all",
         "One hour on school days and none after seven",
-        "Screens only at weekends"
+        "No screens at all, even at the weekend",
+        "Screens only at weekends, for two hours"
       ],
       "answer": "One hour on school days and none after seven"
     }

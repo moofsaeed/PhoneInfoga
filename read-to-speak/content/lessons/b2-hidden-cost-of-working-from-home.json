@@ -54,17 +54,17 @@
     {
       "question": "According to the text, why do remote workers often work longer hours?",
       "options": [
-        "Their managers ask them to",
-        "There is no commute to mark the start and end of the day",
-        "They are paid by the hour"
+        "Their companies give them more tasks than office staff",
+        "They are paid by the hour, so they choose to work more",
+        "There is no commute to mark the start and end of the day"
       ],
       "answer": "There is no commute to mark the start and end of the day"
     },
     {
       "question": "How does the passage describe burnout?",
       "options": [
-        "A short holiday from work",
         "Physical and emotional exhaustion",
+        "A short holiday from work",
         "A problem with your laptop"
       ],
       "answer": "Physical and emotional exhaustion"
@@ -72,9 +72,9 @@
     {
       "question": "Why are small office conversations important?",
       "options": [
+        "They make meetings shorter and more focused",
         "They build trust and help new employees learn",
-        "They make meetings shorter",
-        "They replace video calls"
+        "They give managers time to check people's work"
       ],
       "answer": "They build trust and help new employees learn"
     },
@@ -82,8 +82,8 @@
       "question": "What do experts recommend?",
       "options": [
         "Returning to the office full-time",
-        "Designing the working day deliberately",
-        "Working only at night"
+        "Working only at night",
+        "Designing the working day deliberately"
       ],
       "answer": "Designing the working day deliberately"
     }

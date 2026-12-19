@@ -56,8 +56,8 @@
     {
       "question": "Why did Noura go to the pharmacy, not to a doctor?",
       "options": [
-        "The doctor was closed",
         "She only had a cold",
+        "The doctor was closed",
         "The pharmacy was cheaper"
       ],
       "answer": "She only had a cold"
@@ -66,26 +66,26 @@
       "question": "How often should she take the medicine?",
       "options": [
         "Once a day",
-        "Twice a day",
-        "Three times a day"
+        "Three times a day",
+        "Twice a day"
       ],
       "answer": "Three times a day"
     },
     {
       "question": "What did the pharmacist say about going to work?",
       "options": [
-        "She can go to work",
-        "She shouldn't go to work with a fever",
-        "She should work at night"
+        "She can go to work in the morning",
+        "She should go to work after lunch",
+        "She shouldn't go to work with a fever"
       ],
       "answer": "She shouldn't go to work with a fever"
     },
     {
       "question": "When was the fever gone?",
       "options": [
+        "On Thursday",
         "On Tuesday",
-        "On Wednesday",
-        "On Thursday"
+        "On Wednesday"
       ],
       "answer": "On Thursday"
     }

@@ -53,38 +53,38 @@
     {
       "question": "What are tracking cookies used for?",
       "options": [
-        "Making the website faster",
-        "Tracking your activity so you can be shown targeted advertising",
-        "Protecting your password"
+        "Making the website load faster",
+        "Tracking you to show you targeted ads",
+        "Protecting your password from hackers"
       ],
-      "answer": "Tracking your activity so you can be shown targeted advertising"
+      "answer": "Tracking you to show you targeted ads"
     },
     {
       "question": "What do most people do when a website asks about cookies?",
       "options": [
-        "Read the policy carefully",
-        "Click \"accept all\" without reading",
-        "Leave the website"
+        "Read the policy carefully first",
+        "Leave the website straight away",
+        "Click \"accept all\" without reading"
       ],
       "answer": "Click \"accept all\" without reading"
     },
     {
       "question": "What have researchers shown about \"anonymous\" data?",
       "options": [
-        "It is completely safe",
         "It can often be linked back to individuals",
-        "It is never sold"
+        "It is completely safe once names are removed",
+        "It is never sold to other companies"
       ],
       "answer": "It can often be linked back to individuals"
     },
     {
       "question": "What step does the text recommend for individuals?",
       "options": [
-        "Stop using the internet",
-        "Use apps that encrypt conversations and turn off location sharing",
-        "Change phones every year"
+        "Stop using social media apps completely",
+        "Use encrypted apps and turn off location sharing",
+        "Change your phone and password every year"
       ],
-      "answer": "Use apps that encrypt conversations and turn off location sharing"
+      "answer": "Use encrypted apps and turn off location sharing"
     }
   ],
   "prompts": [

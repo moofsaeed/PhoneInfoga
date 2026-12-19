@@ -5,7 +5,7 @@
   "order": 10,
   "title": "Are Electric Cars the Answer?",
   "titleAr": "هل السيارات الكهربائية هي الحل؟",
-  "text": "In a region built on oil, electric cars might seem like an unlikely trend. Yet sales are growing quickly across the Gulf. The UAE aims to have electric vehicles make up half of all cars on its roads by 2050, and Saudi Arabia has launched its own electric car brand. By the end of this decade, analysts predict, thousands of new charging stations will have been built across the region.\n\nThe main argument for electric cars is environmental. Transport is a major source of carbon emissions, and electric cars produce no emissions from the exhaust. They are also cheaper to run: charging a car at home costs far less than filling a tank with fuel, and there are fewer parts that need maintenance.\n\nBut there are challenges. The first is range. Many buyers worry that the battery will run out on a long desert drive between cities, where charging stations are still rare. Extreme heat can also reduce battery performance. Second, electric cars are still more expensive to buy, which is why several governments offer a subsidy or free parking to encourage buyers.\n\nCritics also point out that an electric car is only as clean as the electricity it uses. If that electricity comes from burning fossil fuels, the environmental benefit is much smaller. Producing batteries also requires mining metals such as lithium, which has its own environmental and human costs.\n\nMost experts agree that electric cars are part of the answer, not the whole answer. By 2040, they argue, cities will have needed to invest just as much in public transport, cycling and walking. The cleanest journey, after all, is the one that doesn't need a car.",
+  "text": "In a region built on oil, electric cars might seem like an unlikely trend. Yet sales are growing quickly across the Gulf. The UAE aims to have electric vehicles make up half of all cars on its roads by 2050, and Saudi Arabia has launched its own electric car brand. By the end of this decade, analysts predict, thousands of new charging stations will have been built across the region.\n\nThe main argument for electric cars is environmental. Transport is a major source of carbon emissions, and electric cars produce no emissions from the exhaust. They are also cheaper to run: charging a car at home costs far less than filling a tank with fuel, and there are fewer parts that need maintenance.\n\nBut there are challenges. The first is range. Many buyers worry that the battery will run out on a long desert drive between cities, where charging stations are still rare. Extreme heat can also reduce battery performance. Second, electric cars are still more expensive to buy, which is why several governments offer a subsidy or free parking to encourage buyers.\n\nCritics also point out that an electric car is only as clean as the electricity it uses. If that electricity comes from burning fossil fuels, the environmental benefit is much smaller. Producing batteries also requires mining metals such as lithium, which has its own environmental and human costs.\n\nMost experts agree that electric cars are part of the answer, not the whole answer. By 2040, they argue, cities will need to have invested just as much in public transport, cycling and walking. The cleanest journey, after all, is the one that doesn't need a car.",
   "words": [
     {
       "word": "battery",
@@ -51,36 +51,36 @@
     {
       "question": "What does the UAE aim to achieve by 2050?",
       "options": [
-        "To stop selling petrol",
-        "To have electric vehicles make up half of all cars",
-        "To build an electric car factory"
+        "To stop selling all petrol and diesel cars",
+        "To build the region's largest electric car factory",
+        "To have electric vehicles make up half of all cars"
       ],
       "answer": "To have electric vehicles make up half of all cars"
     },
     {
       "question": "Why are electric cars cheaper to run?",
       "options": [
-        "They are smaller",
-        "Charging costs less than fuel, and they need less maintenance",
-        "The government pays for repairs"
+        "Charging costs less, and they need less maintenance",
+        "They are smaller and lighter than other cars",
+        "The government pays for all their repairs"
       ],
-      "answer": "Charging costs less than fuel, and they need less maintenance"
+      "answer": "Charging costs less, and they need less maintenance"
     },
     {
       "question": "What worries many buyers about range?",
       "options": [
-        "The car is too slow",
+        "The car may be too slow on long highways",
         "The battery may run out on long desert drives",
-        "The car is too heavy"
+        "The car may be too heavy for desert roads"
       ],
       "answer": "The battery may run out on long desert drives"
     },
     {
       "question": "What point do critics make?",
       "options": [
-        "Electric cars are dangerous",
-        "An electric car is only as clean as the electricity it uses",
-        "Batteries last forever"
+        "Electric cars are more dangerous in accidents than others",
+        "Batteries last forever, so they never need replacing",
+        "An electric car is only as clean as the electricity it uses"
       ],
       "answer": "An electric car is only as clean as the electricity it uses"
     }

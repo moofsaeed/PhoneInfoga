@@ -49,27 +49,27 @@
     {
       "question": "On average, is a degree financially worth it, according to the text?",
       "options": [
-        "No",
-        "Yes, graduates earn more over their lifetimes",
-        "Only in medicine"
+        "No, graduates now earn less than others",
+        "Only in medicine and engineering, not elsewhere",
+        "Yes, graduates earn more over their lifetimes"
       ],
       "answer": "Yes, graduates earn more over their lifetimes"
     },
     {
       "question": "What paradox exists in several Arab countries?",
       "options": [
-        "Degrees are free",
-        "Graduate unemployment is higher than among less educated people",
-        "There are too few universities"
+        "Graduates are more often unemployed than others",
+        "University degrees there are completely free",
+        "There are too few universities for students"
       ],
-      "answer": "Graduate unemployment is higher than among less educated people"
+      "answer": "Graduates are more often unemployed than others"
     },
     {
       "question": "What do Germany and Switzerland have, according to the text?",
       "options": [
-        "Free degrees for all",
+        "Free degrees for all students",
         "A respected apprenticeship system",
-        "No vocational training"
+        "No vocational training at all"
       ],
       "answer": "A respected apprenticeship system"
     },
@@ -77,10 +77,10 @@
       "question": "What does the writer suggest?",
       "options": [
         "Everyone should go to university",
-        "Evaluate education like an investment: costs, outcomes and aptitude",
-        "Nobody needs a degree"
+        "Nobody really needs a degree any more",
+        "Judge education like any big investment"
       ],
-      "answer": "Evaluate education like an investment: costs, outcomes and aptitude"
+      "answer": "Judge education like any big investment"
     }
   ],
   "prompts": [

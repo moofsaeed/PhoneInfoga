@@ -51,27 +51,27 @@
     {
       "question": "What does the UN expect to happen to the number of people aged 65 and over?",
       "options": [
-        "It will fall",
-        "It will roughly double over the next three decades",
-        "It will stay the same"
+        "It will fall slowly in most countries",
+        "It will stay about the same as today",
+        "It will roughly double in thirty years"
       ],
-      "answer": "It will roughly double over the next three decades"
+      "answer": "It will roughly double in thirty years"
     },
     {
       "question": "What does the \"old-age dependency ratio\" measure?",
       "options": [
-        "The number of hospitals per city",
-        "The number of people over 65 for every hundred people of working age",
-        "The average pension"
+        "People over 65 for every hundred of working age",
+        "The number of hospitals for every hundred people",
+        "The average pension paid in each country"
       ],
-      "answer": "The number of people over 65 for every hundred people of working age"
+      "answer": "People over 65 for every hundred of working age"
     },
     {
       "question": "How have many governments responded?",
       "options": [
-        "By lowering taxes",
+        "By lowering taxes for workers",
         "By raising the retirement age",
-        "By closing hospitals"
+        "By closing small hospitals"
       ],
       "answer": "By raising the retirement age"
     },
@@ -79,8 +79,8 @@
       "question": "What do researchers increasingly argue is the key question?",
       "options": [
         "How rich we are",
-        "How long we stay healthy",
-        "How many children we have"
+        "How many children we have",
+        "How long we stay healthy"
       ],
       "answer": "How long we stay healthy"
     }

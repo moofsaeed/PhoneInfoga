@@ -46,38 +46,38 @@
     {
       "question": "Which workers are now affected by automation, according to the text?",
       "options": [
-        "Only factory workers",
-        "Accountants, translators, paralegals and customer service agents",
-        "Only farmers"
+        "Office workers such as accountants and translators",
+        "Only factory workers and drivers in big cities",
+        "Only farmers and fishermen in rural areas"
       ],
-      "answer": "Accountants, translators, paralegals and customer service agents"
+      "answer": "Office workers such as accountants and translators"
     },
     {
       "question": "What do optimists point out?",
       "options": [
-        "No jobs will be lost",
-        "Previous revolutions eliminated some occupations but created others",
-        "Machines will never replace people"
+        "No jobs at all will be lost to automation this time",
+        "Past revolutions ended some jobs but created others",
+        "Machines will never be able to replace people"
       ],
-      "answer": "Previous revolutions eliminated some occupations but created others"
+      "answer": "Past revolutions ended some jobs but created others"
     },
     {
       "question": "What does research show about long-term unemployment?",
       "options": [
-        "It mainly affects income",
-        "It damages self-esteem and dignity far beyond income",
-        "It improves wellbeing"
+        "It mainly affects people's income",
+        "It improves wellbeing over time",
+        "It damages self-esteem and dignity"
       ],
-      "answer": "It damages self-esteem and dignity far beyond income"
+      "answer": "It damages self-esteem and dignity"
     },
     {
       "question": "What did Keynes predict in 1930?",
       "options": [
-        "The end of all work",
-        "People would eventually work fifteen hours a week",
-        "Machines would cause a war"
+        "People would work fifteen hours a week",
+        "All work would end within a century",
+        "Machines would cause a world war"
       ],
-      "answer": "People would eventually work fifteen hours a week"
+      "answer": "People would work fifteen hours a week"
     }
   ],
   "prompts": [

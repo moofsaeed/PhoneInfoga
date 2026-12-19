@@ -58,18 +58,18 @@
     {
       "question": "Why did Rakan want to learn to cook?",
       "options": [
-        "His mother asked him to",
         "He wanted to stop ordering food every night",
-        "He started a cooking class"
+        "His mother told him to cook every night",
+        "He started a cooking class near his home"
       ],
       "answer": "He wanted to stop ordering food every night"
     },
     {
       "question": "How did he get the recipe?",
       "options": [
-        "From a cookbook",
+        "He found it in a cookbook",
         "His mother sent it by message",
-        "From a video"
+        "He watched a video online"
       ],
       "answer": "His mother sent it by message"
     },
@@ -77,17 +77,17 @@
       "question": "How long did he cook the soup after the water boiled?",
       "options": [
         "Five minutes",
-        "Twenty minutes",
-        "One hour"
+        "One hour",
+        "Twenty minutes"
       ],
       "answer": "Twenty minutes"
     },
     {
       "question": "What was missing from the soup?",
       "options": [
+        "Lemon",
         "Salt",
-        "Cumin",
-        "Lemon"
+        "Cumin"
       ],
       "answer": "Lemon"
     }

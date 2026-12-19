@@ -58,8 +58,8 @@
     {
       "question": "Where is Fatima's painting of the family home now?",
       "options": [
-        "On the balcony",
         "In the living room",
+        "On the balcony",
         "In Ziyad's room"
       ],
       "answer": "In the living room"
@@ -67,9 +67,9 @@
     {
       "question": "What does Hamad grow in the garden?",
       "options": [
-        "Roses and dates",
+        "Roses, dates and mint",
         "Tomatoes, mint and lemons",
-        "Oranges and apples"
+        "Oranges, apples and dates"
       ],
       "answer": "Tomatoes, mint and lemons"
     },
@@ -77,17 +77,17 @@
       "question": "Where is Ziyad's favorite coin from?",
       "options": [
         "China",
-        "Japan",
-        "Egypt"
+        "Egypt",
+        "Japan"
       ],
       "answer": "Japan"
     },
     {
       "question": "What is Dana's hobby?",
       "options": [
+        "Horse riding",
         "Painting",
-        "Collecting coins",
-        "Horse riding"
+        "Collecting coins"
       ],
       "answer": "Horse riding"
     }

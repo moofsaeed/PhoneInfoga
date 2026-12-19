@@ -9,7 +9,7 @@ import { createUserSupabase } from "@/lib/supabase/server";
  */
 export async function GET(request: NextRequest) {
   const url = request.nextUrl;
-  const next = safeNextPath(url.searchParams.get("next"));
+  const next = safeNextPath(url.searchParams.get("next"), "/dashboard");
   const failed = new URL(`/signin?error=1&next=${encodeURIComponent(next)}`, url.origin);
 
   const supabase = await createUserSupabase();

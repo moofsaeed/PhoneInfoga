@@ -54,27 +54,27 @@
     {
       "question": "What does the food bank do?",
       "options": [
-        "It sells cheap food",
-        "It collects food and gives it to people who need it",
-        "It cooks meals for restaurants"
+        "It sells food at low prices to poor families",
+        "It cooks meals for local restaurants and hotels",
+        "It collects food and gives it to people who need it"
       ],
       "answer": "It collects food and gives it to people who need it"
     },
     {
       "question": "What is Salim's job at the food bank?",
       "options": [
-        "Driving the vans",
         "Sorting the food people donate",
-        "Collecting money"
+        "Driving the vans to families",
+        "Collecting money for the charity"
       ],
       "answer": "Sorting the food people donate"
     },
     {
       "question": "What did Salim do when his friends didn't understand?",
       "options": [
-        "He stopped telling them",
+        "He stopped telling them about it",
         "He invited two of them to come along",
-        "He gave them a long speech"
+        "He gave them a long speech about it"
       ],
       "answer": "He invited two of them to come along"
     },
@@ -82,8 +82,8 @@
       "question": "How much money did the fun run raise last year?",
       "options": [
         "4,000 riyals",
-        "40,000 riyals",
-        "400,000 riyals"
+        "400,000 riyals",
+        "40,000 riyals"
       ],
       "answer": "40,000 riyals"
     }

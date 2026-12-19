@@ -67,8 +67,8 @@
       "question": "When did Omar usually feel homesick at first?",
       "options": [
         "In the morning",
-        "In the evening",
-        "At work"
+        "At work",
+        "In the evening"
       ],
       "answer": "In the evening"
     },
@@ -84,9 +84,9 @@
     {
       "question": "What did Omar learn from moving?",
       "options": [
-        "Home is only a place",
+        "Home is only the place you grew up",
         "Home is also the people you spend time with",
-        "It is better not to move"
+        "It is better not to move abroad"
       ],
       "answer": "Home is also the people you spend time with"
     }

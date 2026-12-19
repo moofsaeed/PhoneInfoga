@@ -77,16 +77,16 @@
       "question": "Where does he go after lunch?",
       "options": [
         "Home",
-        "The library",
-        "The park"
+        "The park",
+        "The library"
       ],
       "answer": "The library"
     },
     {
       "question": "What time does he go home?",
       "options": [
-        "At one",
         "At five",
+        "At one",
         "At ten"
       ],
       "answer": "At five"

@@ -55,38 +55,38 @@
     {
       "question": "How does the text open its discussion?",
       "options": [
-        "By condemning all borrowing",
-        "By showing that cultures have always borrowed from each other",
-        "By defining fashion"
+        "By showing cultures have always borrowed",
+        "By condemning every kind of borrowing",
+        "By defining fashion and its history"
       ],
-      "answer": "By showing that cultures have always borrowed from each other"
+      "answer": "By showing cultures have always borrowed"
     },
     {
       "question": "According to critics, how can appropriation exploit communities?",
       "options": [
-        "By teaching their languages",
-        "Designers profit from traditional patterns without credit or payment to artisans",
-        "By building museums"
+        "By teaching their languages to people from outside",
+        "Designers profit while artisans get no credit or pay",
+        "By building museums to show their traditions"
       ],
-      "answer": "Designers profit from traditional patterns without credit or payment to artisans"
+      "answer": "Designers profit while artisans get no credit or pay"
     },
     {
       "question": "What objection do some raise against the concept?",
       "options": [
-        "It is too narrow",
-        "It is applied too broadly and may discourage curiosity and creativity",
-        "It is only about food"
+        "It is defined too narrowly to be useful",
+        "It only applies to food, music and fashion",
+        "It is applied too broadly and limits creativity"
       ],
-      "answer": "It is applied too broadly and may discourage curiosity and creativity"
+      "answer": "It is applied too broadly and limits creativity"
     },
     {
       "question": "What does the nuanced approach focus on?",
       "options": [
-        "Banning all borrowing",
-        "How borrowing occurs: acknowledgment, benefit and significance",
-        "Which culture is older"
+        "How borrowing happens, not whether it does",
+        "Banning every form of cultural borrowing",
+        "Which culture is older and more important"
       ],
-      "answer": "How borrowing occurs: acknowledgment, benefit and significance"
+      "answer": "How borrowing happens, not whether it does"
     }
   ],
   "prompts": [

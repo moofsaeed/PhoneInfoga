@@ -54,36 +54,36 @@
     {
       "question": "What did the voice message claim?",
       "options": [
-        "A supermarket was closing",
         "A brand of bottled water had been contaminated",
-        "The ministry had banned water"
+        "A big supermarket chain was closing down",
+        "The ministry had banned a brand of juice"
       ],
       "answer": "A brand of bottled water had been contaminated"
     },
     {
       "question": "According to the researcher, why do people share false stories?",
       "options": [
-        "To make money",
-        "Because they want to protect their friends and family",
-        "Because they are bored"
+        "To earn money from more views",
+        "To protect their friends and family",
+        "Because they are bored at work"
       ],
-      "answer": "Because they want to protect their friends and family"
+      "answer": "To protect their friends and family"
     },
     {
       "question": "Why did most survey respondents share stories without reading them?",
       "options": [
-        "They didn't have time",
-        "They trusted the person who sent them",
-        "They thought it was a joke"
+        "They didn't have time to read them",
+        "They thought the stories were jokes",
+        "They trusted the person who sent them"
       ],
       "answer": "They trusted the person who sent them"
     },
     {
       "question": "What did the man who recorded the message say later?",
       "options": [
-        "He wanted to harm the company",
         "He had only repeated what a friend told him",
-        "He was paid to do it"
+        "He had been paid by a rival company to do it",
+        "He had made the whole story up as a joke"
       ],
       "answer": "He had only repeated what a friend told him"
     }

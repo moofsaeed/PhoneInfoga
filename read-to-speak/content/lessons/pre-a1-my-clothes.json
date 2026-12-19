@@ -64,25 +64,25 @@
       "question": "What color is his jacket at work?",
       "options": [
         "White",
-        "Blue",
-        "Black"
+        "Black",
+        "Blue"
       ],
       "answer": "Black"
     },
     {
       "question": "What does Sara wear at school?",
       "options": [
-        "A T-shirt and jeans",
-        "A long blue dress and a black abaya",
-        "A white shirt"
+        "A white shirt and a black jacket",
+        "A T-shirt, jeans and a black abaya",
+        "A long blue dress and a black abaya"
       ],
       "answer": "A long blue dress and a black abaya"
     },
     {
       "question": "When do they wear warm jackets?",
       "options": [
-        "In summer",
         "In winter",
+        "In summer",
         "At work"
       ],
       "answer": "In winter"

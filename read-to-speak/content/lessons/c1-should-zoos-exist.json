@@ -57,29 +57,29 @@
     {
       "question": "Which animals show stress-related behaviors, according to studies?",
       "options": [
-        "Small birds",
-        "Elephants, large carnivores and orcas",
-        "Insects"
+        "Small birds kept in large cages",
+        "Insects and other small animals",
+        "Elephants, large carnivores and orcas"
       ],
       "answer": "Elephants, large carnivores and orcas"
     },
     {
       "question": "How was the Arabian oryx saved?",
       "options": [
-        "By banning tourism",
         "Through captive breeding and reintroduction",
-        "By moving it to Africa"
+        "By banning hunting and tourism in the desert",
+        "By moving the last herds to Africa"
       ],
       "answer": "Through captive breeding and reintroduction"
     },
     {
       "question": "What do many experts call for?",
       "options": [
-        "Closing all zoos",
-        "Reform, including phasing out species that suffer most",
-        "Building more zoos"
+        "Closing every zoo as soon as possible",
+        "Reform, including phasing out some species",
+        "Building more zoos in every big city"
       ],
-      "answer": "Reform, including phasing out species that suffer most"
+      "answer": "Reform, including phasing out some species"
     }
   ],
   "prompts": [

@@ -44,9 +44,9 @@
     {
       "question": "What did Majed use to eat when he felt tired?",
       "options": [
-        "Fruit",
         "Chocolate bars",
-        "Nothing"
+        "Nuts and fruit",
+        "Sandwiches"
       ],
       "answer": "Chocolate bars"
     },
@@ -62,17 +62,17 @@
     {
       "question": "What reminds Majed to get up every hour?",
       "options": [
-        "A colleague",
-        "An alarm on his watch",
-        "His doctor"
+        "A colleague at the next desk",
+        "A message from his doctor",
+        "An alarm on his watch"
       ],
       "answer": "An alarm on his watch"
     },
     {
       "question": "What does Majed keep on his desk now?",
       "options": [
-        "Coffee and chocolate",
         "Nuts, fruit and water",
+        "Coffee and chocolate",
         "A second screen"
       ],
       "answer": "Nuts, fruit and water"

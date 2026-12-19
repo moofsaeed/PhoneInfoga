@@ -191,7 +191,7 @@ export default function MethodPage() {
         </ul>
       </section>
 
-      <section aria-labelledby="sources-title" className="card p-5 sm:p-8">
+      <section id="sources" aria-labelledby="sources-title" className="card scroll-mt-24 p-5 sm:p-8">
         <h2 id="sources-title" className="text-xl font-bold">
           المصادر
         </h2>

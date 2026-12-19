@@ -66,18 +66,18 @@
     {
       "question": "What do people do in winter?",
       "options": [
-        "They stay inside",
-        "They have picnics in the desert",
-        "They travel"
+        "They stay inside the malls",
+        "They travel to cooler countries",
+        "They have picnics in the desert"
       ],
       "answer": "They have picnics in the desert"
     },
     {
       "question": "What is Yaqoub doing today?",
       "options": [
-        "Swimming",
         "Sitting outside at a café",
-        "Working"
+        "Swimming in a pool with friends",
+        "Working inside his cool office"
       ],
       "answer": "Sitting outside at a café"
     }

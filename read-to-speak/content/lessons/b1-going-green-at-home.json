@@ -56,26 +56,26 @@
     {
       "question": "How much rubbish does the average person in the Gulf produce every day?",
       "options": [
-        "Half a kilogram",
+        "About half a kilogram a day",
         "More than a kilogram and a half",
-        "Five kilograms"
+        "About five kilograms a day"
       ],
       "answer": "More than a kilogram and a half"
     },
     {
       "question": "How many plastic bottles did one family use in a year before they changed?",
       "options": [
-        "Two hundred",
-        "More than two thousand",
-        "Twenty thousand"
+        "About two hundred",
+        "About twenty thousand",
+        "More than two thousand"
       ],
       "answer": "More than two thousand"
     },
     {
       "question": "What should you do if your building has no recycling bins?",
       "options": [
-        "Take the rubbish to the supermarket",
         "Ask the building manager for them",
+        "Take the rubbish to the supermarket",
         "Stop recycling"
       ],
       "answer": "Ask the building manager for them"
@@ -84,8 +84,8 @@
       "question": "What temperature does the text suggest for the air conditioner?",
       "options": [
         "18 degrees",
-        "20 degrees",
-        "24 degrees"
+        "24 degrees",
+        "20 degrees"
       ],
       "answer": "24 degrees"
     }

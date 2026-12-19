@@ -53,17 +53,17 @@
     {
       "question": "What did the shop tell Fatima at first?",
       "options": [
-        "The machine would be replaced",
-        "Repairs were not covered because she had not registered the warranty",
-        "She had broken it herself"
+        "The machine would be replaced at once",
+        "She had broken the machine herself",
+        "She had not registered the warranty online"
       ],
-      "answer": "Repairs were not covered because she had not registered the warranty"
+      "answer": "She had not registered the warranty online"
     },
     {
       "question": "What are consumers entitled to when goods are defective?",
       "options": [
-        "Only a repair",
         "A repair, replacement or refund",
+        "Only a repair",
         "Nothing, if the receipt says \"no refunds\""
       ],
       "answer": "A repair, replacement or refund"
@@ -71,18 +71,18 @@
     {
       "question": "What loophole do some online sellers use?",
       "options": [
-        "Very low prices",
+        "Offering prices that seem very low",
         "Registering their businesses abroad",
-        "Selling without photos"
+        "Selling products without any photos"
       ],
       "answer": "Registering their businesses abroad"
     },
     {
       "question": "What is the first step experts recommend if a problem arises?",
       "options": [
-        "Go to court",
-        "Keep all receipts, emails and photographs",
-        "Post a review online"
+        "Take the seller straight to court",
+        "Post an angry review on social media",
+        "Keep all receipts, emails and photographs"
       ],
       "answer": "Keep all receipts, emails and photographs"
     }

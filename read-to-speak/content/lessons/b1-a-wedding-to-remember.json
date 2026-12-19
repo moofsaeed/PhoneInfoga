@@ -52,8 +52,8 @@
     {
       "question": "How many invitations were printed?",
       "options": [
-        "About two hundred",
         "More than four hundred",
+        "About two hundred",
         "One thousand"
       ],
       "answer": "More than four hundred"
@@ -71,17 +71,17 @@
       "question": "How did the crowd react when the bride entered?",
       "options": [
         "They cheered loudly",
-        "They went quiet",
-        "They took photos"
+        "They took photos",
+        "They went quiet"
       ],
       "answer": "They went quiet"
     },
     {
       "question": "What happened when the electricity went off?",
       "options": [
-        "Everybody went home",
         "People turned on their phone lights and sang",
-        "The ceremony was stopped"
+        "Everybody left the hall and went home",
+        "The ceremony stopped until the morning"
       ],
       "answer": "People turned on their phone lights and sang"
     }

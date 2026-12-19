@@ -51,26 +51,26 @@
     {
       "question": "What have some Dubai hotels done with their roofs?",
       "options": [
-        "Built swimming pools",
+        "Built swimming pools on them",
         "Had kitchen gardens built on them",
-        "Installed solar panels"
+        "Installed solar panels on them"
       ],
       "answer": "Had kitchen gardens built on them"
     },
     {
       "question": "How do rooftop plants help buildings?",
       "options": [
-        "They make them taller",
-        "They absorb heat and can cut air conditioning costs",
-        "They block the internet signal"
+        "They make buildings look taller and more modern",
+        "They protect the roof from strong desert winds",
+        "They absorb heat and can cut air conditioning costs"
       ],
       "answer": "They absorb heat and can cut air conditioning costs"
     },
     {
       "question": "Why do many rooftop gardeners use hydroponic systems?",
       "options": [
-        "Soil is too expensive",
         "Most rooftops can't support heavy soil",
+        "Soil is too expensive",
         "Plants grow faster without water"
       ],
       "answer": "Most rooftops can't support heavy soil"

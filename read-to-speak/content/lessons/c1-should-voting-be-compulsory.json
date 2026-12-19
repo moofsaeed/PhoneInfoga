@@ -5,7 +5,7 @@
   "order": 3,
   "title": "Should Voting Be Compulsory?",
   "titleAr": "هل يجب أن يكون التصويت إلزاميًّا؟",
-  "text": "In Australia, failing to vote in a federal election can result in a fine. As a consequence, turnout routinely exceeds ninety percent, compared with figures closer to sixty percent in many other democracies. Around twenty countries have some form of compulsory voting, though enforcement varies considerably. Should others follow their example?\n\nProponents advance several arguments. First, high turnout arguably enhances the legitimacy of governments: an administration elected by the majority of citizens carries a stronger mandate than one chosen by a motivated minority. Second, compulsory voting may produce outcomes that better reflect the population as a whole. Where voting is voluntary, the young, the poor and minority groups tend to participate less, which may lead politicians to neglect their interests. Third, supporters frame voting as a civic duty comparable to paying taxes or serving on a jury.\n\nOpponents, on the other hand, raise principled and practical objections. Many regard the freedom not to vote as an essential part of democratic liberty; compelling citizens to participate, they argue, is incompatible with a free society. Some also question whether forcing apathy to the ballot box genuinely improves decisions. Voters with little interest or knowledge may choose randomly, or simply select the first name on the list.\n\nThe evidence offers a nuanced picture. Studies of compulsory systems suggest that they do reduce inequalities in participation, and may encourage parties to appeal to a broader electorate. However, they do not necessarily increase political knowledge or engagement beyond election day.\n\nA middle ground has been proposed: compulsory attendance at the polling station, with the option to submit a blank ballot. This preserves the right to abstain while emphasizing the expectation of participation.\n\nOn balance, the debate reveals a deeper disagreement about the nature of democracy itself: is voting primarily an individual right, or a collective responsibility?",
+  "text": "In Australia, failing to vote in a federal election can result in a fine. As a consequence, turnout routinely exceeds ninety percent, compared with figures closer to sixty percent in many other democracies. Around twenty countries have some form of compulsory voting, though enforcement varies considerably. Should others follow their example?\n\nProponents advance several arguments. First, high turnout arguably enhances the legitimacy of governments: an administration elected by the majority of citizens carries a stronger mandate than one chosen by a motivated minority. Second, compulsory voting may produce outcomes that better reflect the population as a whole. Where voting is voluntary, the young, the poor and minority groups tend to participate less, which may lead politicians to neglect their interests. Third, supporters frame voting as a civic duty comparable to paying taxes or serving on a jury.\n\nOpponents, on the other hand, raise principled and practical objections. Many regard the freedom not to vote as an essential part of democratic liberty; compelling citizens to participate, they argue, is incompatible with a free society. Some also question whether forcing apathetic citizens to the ballot box genuinely improves decisions. Voters with little interest or knowledge may choose randomly, or simply select the first name on the list.\n\nThe evidence offers a nuanced picture. Studies of compulsory systems suggest that they do reduce inequalities in participation, and may encourage parties to appeal to a broader electorate. However, they do not necessarily increase political knowledge or engagement beyond election day.\n\nA middle ground has been proposed: compulsory attendance at the polling station, with the option to submit a blank ballot. This preserves the right to abstain while emphasizing the expectation of participation.\n\nOn balance, the debate reveals a deeper disagreement about the nature of democracy itself: is voting primarily an individual right, or a collective responsibility?",
   "words": [
     {
       "word": "compulsory",
@@ -46,38 +46,38 @@
     {
       "question": "What is turnout like in Australia?",
       "options": [
-        "About sixty percent",
-        "Routinely over ninety percent",
-        "Below fifty percent"
+        "Usually about sixty percent",
+        "Usually below fifty percent",
+        "Routinely over ninety percent"
       ],
       "answer": "Routinely over ninety percent"
     },
     {
       "question": "Which argument do proponents make about representation?",
       "options": [
-        "Only educated people should vote",
-        "Compulsory voting may better reflect the whole population",
-        "It reduces the cost of elections"
+        "It may better reflect the whole population",
+        "Only educated people should be allowed to vote",
+        "It reduces the cost of running elections"
       ],
-      "answer": "Compulsory voting may better reflect the whole population"
+      "answer": "It may better reflect the whole population"
     },
     {
       "question": "What principled objection do opponents raise?",
       "options": [
-        "Voting is too expensive",
-        "The freedom not to vote is part of democratic liberty",
-        "Elections should be online"
+        "Voting costs the government too much",
+        "Not voting is part of democratic freedom",
+        "Elections should all be held online"
       ],
-      "answer": "The freedom not to vote is part of democratic liberty"
+      "answer": "Not voting is part of democratic freedom"
     },
     {
       "question": "What middle ground has been proposed?",
       "options": [
-        "Voting only for adults over thirty",
-        "Compulsory attendance with the option of a blank ballot",
-        "Abolishing fines"
+        "Allowing only adults over thirty to vote",
+        "Abolishing fines and making voting optional",
+        "Attending the polls, with a blank ballot allowed"
       ],
-      "answer": "Compulsory attendance with the option of a blank ballot"
+      "answer": "Attending the polls, with a blank ballot allowed"
     }
   ],
   "prompts": [

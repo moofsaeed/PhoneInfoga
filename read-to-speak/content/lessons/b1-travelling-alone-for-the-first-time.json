@@ -52,17 +52,17 @@
     {
       "question": "Why did Razan choose Istanbul?",
       "options": [
-        "She had family there",
-        "It was not too far and people were friendly",
-        "It was the cheapest city"
+        "She had family and old friends living there",
+        "It was the cheapest city she could visit",
+        "It was not too far and people were friendly"
       ],
       "answer": "It was not too far and people were friendly"
     },
     {
       "question": "What happened when she got lost?",
       "options": [
-        "A police officer helped her",
         "An old man gave her tea and drew a map",
+        "A police officer helped her",
         "She took a taxi back to the hotel"
       ],
       "answer": "An old man gave her tea and drew a map"
@@ -72,7 +72,7 @@
       "options": [
         "He drove her around the city",
         "He told stories about the city's history",
-        "He taught her Turkish"
+        "He taught her some Turkish words"
       ],
       "answer": "He told stories about the city's history"
     },

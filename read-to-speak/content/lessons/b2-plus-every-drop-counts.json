@@ -63,27 +63,27 @@
     {
       "question": "What is a problem with brine from desalination?",
       "options": [
-        "It is used for drinking",
-        "It may harm marine life when discharged into the sea",
-        "It increases rainfall"
+        "It is used for drinking water",
+        "It increases rainfall nearby",
+        "It may harm marine life"
       ],
-      "answer": "It may harm marine life when discharged into the sea"
+      "answer": "It may harm marine life"
     },
     {
       "question": "Why did Saudi Arabia phase out large-scale wheat production?",
       "options": [
-        "Wheat prices were too low",
-        "To protect fossil water in aquifers that cannot be replaced",
-        "Farmers preferred dates"
+        "To protect fossil water that can't be replaced",
+        "Wheat prices had fallen too low to farm",
+        "Farmers preferred to grow dates instead"
       ],
-      "answer": "To protect fossil water in aquifers that cannot be replaced"
+      "answer": "To protect fossil water that can't be replaced"
     },
     {
       "question": "What is tiered pricing?",
       "options": [
-        "Everyone pays the same price",
+        "Everyone pays exactly the same price",
         "Higher consumption is charged at higher rates",
-        "Water is free for families"
+        "Water is free for families with children"
       ],
       "answer": "Higher consumption is charged at higher rates"
     }

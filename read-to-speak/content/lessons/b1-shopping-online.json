@@ -59,8 +59,8 @@
     {
       "question": "Why did Ruba feel safe buying the shoes?",
       "options": [
-        "They were cheap",
         "Most reviews gave them five stars",
+        "They were cheap",
         "Her friend had the same shoes"
       ],
       "answer": "Most reviews gave them five stars"
@@ -68,9 +68,9 @@
     {
       "question": "What was wrong with the shoes?",
       "options": [
-        "They were damaged",
+        "One shoe was damaged in the box",
         "They were too big, and one was a different color",
-        "They were the wrong model"
+        "They were a different model completely"
       ],
       "answer": "They were too big, and one was a different color"
     },
@@ -78,17 +78,17 @@
       "question": "How was the package collected?",
       "options": [
         "She took it to the post office",
-        "A driver collected it from her door",
-        "She took it back to a shop"
+        "She took it back to a shop",
+        "A driver collected it from her door"
       ],
       "answer": "A driver collected it from her door"
     },
     {
       "question": "How many stars did she give the customer service?",
       "options": [
+        "Five",
         "Three",
-        "Four",
-        "Five"
+        "Four"
       ],
       "answer": "Five"
     }

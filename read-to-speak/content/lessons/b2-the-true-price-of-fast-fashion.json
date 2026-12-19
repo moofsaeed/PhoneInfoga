@@ -51,35 +51,35 @@
     {
       "question": "How much water can one cotton T-shirt use?",
       "options": [
+        "About 2,700 liters",
         "About 27 liters",
-        "About 270 liters",
-        "About 2,700 liters"
+        "About 270 liters"
       ],
       "answer": "About 2,700 liters"
     },
     {
       "question": "Why are cheap garments treated as disposable?",
       "options": [
-        "They are made from paper",
-        "They are so cheap that people throw them away after a few uses",
-        "They cannot be washed"
+        "They are made from paper and tear easily",
+        "They cost so little that people throw them away",
+        "They cannot be washed more than once"
       ],
-      "answer": "They are so cheap that people throw them away after a few uses"
+      "answer": "They cost so little that people throw them away"
     },
     {
       "question": "What does the text say about the factory collapse near Dhaka?",
       "options": [
-        "It was caused by an earthquake",
-        "It would not have happened if safety inspections had been taken seriously",
-        "Nobody was hurt"
+        "It was caused by a sudden earthquake at night",
+        "Nobody was hurt because the building was empty",
+        "Better safety inspections could have prevented it"
       ],
-      "answer": "It would not have happened if safety inspections had been taken seriously"
+      "answer": "Better safety inspections could have prevented it"
     },
     {
       "question": "What warning do critics give about \"sustainable\" labels?",
       "options": [
-        "They make clothes too expensive",
         "They are not always backed by evidence",
+        "They make clothes too expensive",
         "They are illegal"
       ],
       "answer": "They are not always backed by evidence"

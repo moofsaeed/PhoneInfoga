@@ -55,8 +55,8 @@
     {
       "question": "How long does Abdullah's commute take?",
       "options": [
-        "Twenty-five minutes",
         "More than an hour",
+        "Twenty-five minutes",
         "Two hours"
       ],
       "answer": "More than an hour"
@@ -64,26 +64,26 @@
     {
       "question": "Why has traffic congestion grown in Gulf cities?",
       "options": [
-        "Roads are too narrow",
+        "The roads are too narrow and very old",
         "Populations have grown, and most people drive",
-        "Fuel is very cheap"
+        "Many main roads are closed for repairs"
       ],
       "answer": "Populations have grown, and most people drive"
     },
     {
       "question": "How does carpooling help Abdullah?",
       "options": [
-        "He doesn't need a car anymore",
-        "He drives only two days a week and saves fuel",
-        "He gets to work earlier"
+        "He doesn't need to own a car anymore",
+        "He always gets to work much earlier",
+        "He drives only two days a week and saves fuel"
       ],
       "answer": "He drives only two days a week and saves fuel"
     },
     {
       "question": "What does Abdullah wish?",
       "options": [
-        "That he had a faster car",
         "That the metro went to his neighborhood",
+        "That he had a faster car",
         "That he could work from home every day"
       ],
       "answer": "That the metro went to his neighborhood"

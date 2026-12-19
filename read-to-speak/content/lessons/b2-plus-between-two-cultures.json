@@ -62,17 +62,17 @@
     {
       "question": "What are \"third culture kids\"?",
       "options": [
-        "Children who speak three languages",
-        "Children who create an identity that belongs fully to neither culture",
-        "Children of diplomats only"
+        "Children who speak three different languages at home",
+        "Children of diplomats who move to a new country every year",
+        "Children whose identity belongs fully to neither culture"
       ],
-      "answer": "Children who create an identity that belongs fully to neither culture"
+      "answer": "Children whose identity belongs fully to neither culture"
     },
     {
       "question": "What advantage does research associate with being bilingual?",
       "options": [
-        "Higher salaries",
         "Greater mental flexibility",
+        "Higher salaries",
         "Better memory for numbers"
       ],
       "answer": "Greater mental flexibility"

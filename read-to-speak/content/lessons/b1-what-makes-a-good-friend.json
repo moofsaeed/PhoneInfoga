@@ -57,17 +57,17 @@
     {
       "question": "What did Yaqoub's friend do when his father was in hospital?",
       "options": [
-        "He sent flowers",
-        "He drove three hours to sit with him",
-        "He called every day"
+        "He sent flowers and a card every day",
+        "He called the hospital every day",
+        "He drove three hours to sit with him"
       ],
       "answer": "He drove three hours to sit with him"
     },
     {
       "question": "Why was Shaikha hurt by her friend Nour?",
       "options": [
-        "Nour didn't come to her wedding",
         "Nour said her business plan was weak",
+        "Nour didn't come to her wedding",
         "Nour told her secret to others"
       ],
       "answer": "Nour said her business plan was weak"
@@ -84,9 +84,9 @@
     {
       "question": "How did Dalal show she was loyal?",
       "options": [
-        "She lent Maryam money",
-        "She defended Maryam when people said bad things",
-        "She moved to the same city"
+        "She lent Maryam money after the divorce",
+        "She moved to the same city as Maryam",
+        "She defended Maryam when people said bad things"
       ],
       "answer": "She defended Maryam when people said bad things"
     }

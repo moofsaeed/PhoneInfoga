@@ -54,17 +54,17 @@
     {
       "question": "Why did it take an hour to put up the tent?",
       "options": [
-        "The wind was strong",
-        "Nobody had read the instructions",
-        "The tent was broken"
+        "The wind was very strong",
+        "The tent was broken in one place",
+        "Nobody had read the instructions"
       ],
       "answer": "Nobody had read the instructions"
     },
     {
       "question": "Why could they see so many stars?",
       "options": [
-        "It was a special night",
         "There were no city lights",
+        "It was a special night",
         "They had a telescope"
       ],
       "answer": "There were no city lights"
@@ -72,9 +72,9 @@
     {
       "question": "What did they do on the dune in the morning?",
       "options": [
-        "They watched the sunrise",
+        "They watched the sun come up",
         "They slid down it on a sandboard",
-        "They had breakfast"
+        "They ate breakfast at the top"
       ],
       "answer": "They slid down it on a sandboard"
     },

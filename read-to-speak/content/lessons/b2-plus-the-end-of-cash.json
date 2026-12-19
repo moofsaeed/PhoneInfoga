@@ -49,36 +49,36 @@
     {
       "question": "What did Abdulrahman originally plan for his café?",
       "options": [
-        "A contactless reader",
         "A simple cash register and a drawer of coins",
-        "Only online orders"
+        "A contactless reader for every table",
+        "Only online orders and home delivery"
       ],
       "answer": "A simple cash register and a drawer of coins"
     },
     {
       "question": "What happened in Saudi Arabia, according to the text?",
       "options": [
-        "Cash was banned",
-        "Electronic payments overtook cash in retail transactions",
-        "Banks stopped issuing cards"
+        "Cash was banned in most of the big shops",
+        "Electronic payments overtook cash in shops",
+        "Banks stopped issuing new payment cards"
       ],
-      "answer": "Electronic payments overtook cash in retail transactions"
+      "answer": "Electronic payments overtook cash in shops"
     },
     {
       "question": "Why have authorities in Sweden asked banks to keep handling cash?",
       "options": [
-        "To reduce fraud",
-        "So that people without digital access are not excluded",
-        "To help tourists"
+        "To reduce the fraud linked to payment cards",
+        "To help tourists who carry foreign cash",
+        "So people without digital access aren't excluded"
       ],
-      "answer": "So that people without digital access are not excluded"
+      "answer": "So people without digital access aren't excluded"
     },
     {
       "question": "Why does Abdulrahman still keep a box of coins?",
       "options": [
-        "For emergencies",
         "One old customer always pays in cash",
-        "For tips"
+        "For emergencies like power cuts",
+        "For tips he gives to his staff"
       ],
       "answer": "One old customer always pays in cash"
     }

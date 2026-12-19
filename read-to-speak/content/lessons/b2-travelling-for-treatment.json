@@ -53,18 +53,18 @@
     {
       "question": "Where did Gulf patients traditionally travel for complex operations?",
       "options": [
-        "Jordan and Turkey",
-        "Germany, the UK or the US",
-        "India"
+        "Jordan, Turkey or the UAE",
+        "India, Thailand or Malaysia",
+        "Germany, the UK or the US"
       ],
       "answer": "Germany, the UK or the US"
     },
     {
       "question": "What is Turkey popular for, according to the text?",
       "options": [
-        "Heart surgery",
         "Hair transplants, dental work and eye surgery",
-        "Cancer treatment"
+        "Heart surgery, cancer care and organ transplants",
+        "Cheap holidays and traditional medicine"
       ],
       "answer": "Hair transplants, dental work and eye surgery"
     },
@@ -80,9 +80,9 @@
     {
       "question": "What do experts advise?",
       "options": [
-        "Choose the cheapest clinic",
-        "Choose accredited hospitals and plan time to recover",
-        "Fly home immediately after surgery"
+        "Choose the cheapest clinic they can find online",
+        "Fly home as soon as possible after surgery",
+        "Choose accredited hospitals and plan time to recover"
       ],
       "answer": "Choose accredited hospitals and plan time to recover"
     }

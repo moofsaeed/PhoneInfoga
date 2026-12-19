@@ -52,8 +52,8 @@
     {
       "question": "Why are heatwaves getting worse in the region?",
       "options": [
-        "Because of more cars in cities",
         "Due to climate change",
+        "Because of more cars in cities",
         "Because of fewer trees"
       ],
       "answer": "Due to climate change"
@@ -61,29 +61,29 @@
     {
       "question": "How quickly can dehydration develop during hard outdoor work?",
       "options": [
+        "In two or three days",
         "In less than an hour",
-        "In about a day",
-        "In a week"
+        "In about a whole week"
       ],
       "answer": "In less than an hour"
     },
     {
       "question": "What has happened as a result of afternoon work bans?",
       "options": [
-        "Construction has stopped completely",
-        "Construction sites often start at dawn and stop at midday",
-        "Workers work at night only"
+        "Construction has stopped for the summer",
+        "Workers now build only at night",
+        "Sites start at dawn and stop at midday"
       ],
-      "answer": "Construction sites often start at dawn and stop at midday"
+      "answer": "Sites start at dawn and stop at midday"
     },
     {
       "question": "What long-term solution do many experts suggest?",
       "options": [
-        "More air conditioning",
-        "Better building design, like traditional Gulf architecture",
-        "Moving cities to the mountains"
+        "Building design like traditional Gulf architecture",
+        "More and stronger air conditioning in homes",
+        "Moving new cities up into the mountains"
       ],
-      "answer": "Better building design, like traditional Gulf architecture"
+      "answer": "Building design like traditional Gulf architecture"
     }
   ],
   "prompts": [

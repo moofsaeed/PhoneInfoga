@@ -20,7 +20,7 @@
       "forms": [
         "clocks"
       ],
-      "meaningAr": "ساعة حائط",
+      "meaningAr": "ساعة (حائط أو منبّه)",
       "example": "The clock in my kitchen is big."
     },
     {
@@ -52,8 +52,8 @@
     {
       "question": "What time does Mona wake up?",
       "options": [
-        "Six o'clock",
         "Seven o'clock",
+        "Six o'clock",
         "Eight o'clock"
       ],
       "answer": "Six o'clock"
@@ -62,16 +62,16 @@
       "question": "When does her work start?",
       "options": [
         "At seven o'clock",
-        "At eight o'clock",
-        "At four o'clock"
+        "At four o'clock",
+        "At eight o'clock"
       ],
       "answer": "At eight o'clock"
     },
     {
       "question": "How many hours does she work?",
       "options": [
-        "Four",
         "Eight",
+        "Four",
         "Ten"
       ],
       "answer": "Eight"

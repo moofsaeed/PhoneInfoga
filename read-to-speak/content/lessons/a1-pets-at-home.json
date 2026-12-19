@@ -55,16 +55,16 @@
       "question": "What color is Lulu?",
       "options": [
         "Black",
-        "White",
-        "Orange"
+        "Orange",
+        "White"
       ],
       "answer": "White"
     },
     {
       "question": "How often does the writer feed Lulu?",
       "options": [
-        "Once a day",
         "Twice a day",
+        "Once a day",
         "Every week"
       ],
       "answer": "Twice a day"
@@ -81,9 +81,9 @@
     {
       "question": "What can the neighbor's bird say?",
       "options": [
-        "Hello and Good morning",
-        "Its name",
-        "Goodbye"
+        "Its name and Goodbye",
+        "Thank you and Good night",
+        "Hello and Good morning"
       ],
       "answer": "Hello and Good morning"
     }

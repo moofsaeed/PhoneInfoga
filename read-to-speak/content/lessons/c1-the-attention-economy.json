@@ -56,17 +56,17 @@
       "question": "What is the business model of most free apps, according to the text?",
       "options": [
         "Selling user data to governments",
-        "Keeping users engaged longer to sell more advertising",
-        "Charging monthly fees"
+        "Charging users a small monthly fee",
+        "Keeping users engaged to sell more ads"
       ],
-      "answer": "Keeping users engaged longer to sell more advertising"
+      "answer": "Keeping users engaged to sell more ads"
     },
     {
       "question": "Which design technique is compared to gambling?",
       "options": [
-        "Infinite scroll",
-        "Autoplay",
-        "Unpredictable notifications"
+        "Unpredictable notifications",
+        "Infinite scroll on every page",
+        "Autoplay of the next video"
       ],
       "answer": "Unpredictable notifications"
     },
@@ -82,11 +82,11 @@
     {
       "question": "What do some people argue about individual willpower?",
       "options": [
-        "It is enough to solve the problem",
-        "It cannot reasonably compete with teams of engineers",
-        "It is increasing"
+        "It is enough to solve the whole problem",
+        "It is growing stronger every year",
+        "It can't compete with teams of engineers"
       ],
-      "answer": "It cannot reasonably compete with teams of engineers"
+      "answer": "It can't compete with teams of engineers"
     }
   ],
   "prompts": [

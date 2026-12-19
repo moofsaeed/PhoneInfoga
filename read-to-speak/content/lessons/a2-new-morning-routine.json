@@ -55,8 +55,8 @@
     {
       "question": "What time does Sara's alarm ring now?",
       "options": [
-        "At six o'clock",
         "At six thirty",
+        "At six o'clock",
         "At seven thirty"
       ],
       "answer": "At six thirty"
@@ -64,9 +64,9 @@
     {
       "question": "What does Sara do first in the morning?",
       "options": [
-        "She checks her phone",
+        "She checks her phone in bed",
         "She drinks a glass of water",
-        "She eats eggs"
+        "She eats eggs and bread"
       ],
       "answer": "She drinks a glass of water"
     },

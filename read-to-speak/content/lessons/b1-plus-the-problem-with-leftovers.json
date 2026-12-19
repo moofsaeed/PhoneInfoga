@@ -52,27 +52,27 @@
     {
       "question": "When do Gulf homes waste a lot of food, according to the text?",
       "options": [
-        "During school holidays",
+        "During the school holidays",
         "During Ramadan and celebrations",
-        "In summer only"
+        "Only in the summer months"
       ],
       "answer": "During Ramadan and celebrations"
     },
     {
       "question": "Why did Maryam feel guilty?",
       "options": [
-        "Her food tasted bad",
-        "She knew there is real hunger in the world",
-        "She spent too much money"
+        "Her food didn't taste good to the guests",
+        "She had spent too much money on the food",
+        "She knew there is real hunger in the world"
       ],
       "answer": "She knew there is real hunger in the world"
     },
     {
       "question": "What does she do with leftovers now?",
       "options": [
-        "She gives them to neighbors",
         "She keeps them for the next day's lunch",
-        "She throws them away"
+        "She gives them to her neighbors",
+        "She throws them away at night"
       ],
       "answer": "She keeps them for the next day's lunch"
     },

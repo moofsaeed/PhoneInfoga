@@ -65,8 +65,8 @@
     {
       "question": "How much was food delivery costing her each month?",
       "options": [
-        "Four hundred dirhams",
-        "Six hundred dirhams",
+        "About four hundred dirhams",
+        "About six hundred dirhams",
         "Nearly two thousand dirhams"
       ],
       "answer": "Nearly two thousand dirhams"
@@ -74,18 +74,18 @@
     {
       "question": "What surprised her most?",
       "options": [
-        "Her rent",
         "How many subscriptions she was paying for",
-        "Her coffee spending"
+        "How much she was paying for her rent",
+        "How much she spent on coffee every week"
       ],
       "answer": "How many subscriptions she was paying for"
     },
     {
       "question": "What does the app do when she gets close to her limit?",
       "options": [
-        "It blocks her card",
+        "It blocks her bank card",
         "It sends her a notification",
-        "It calls her bank"
+        "It calls her bank for her"
       ],
       "answer": "It sends her a notification"
     }

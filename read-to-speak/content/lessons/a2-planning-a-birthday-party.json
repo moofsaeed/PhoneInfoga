@@ -68,18 +68,18 @@
     {
       "question": "How did Tariq send the invitations?",
       "options": [
-        "By email",
-        "In a secret group chat",
-        "On paper cards"
+        "In emails to every guest",
+        "On paper invitation cards",
+        "In a secret group chat"
       ],
       "answer": "In a secret group chat"
     },
     {
       "question": "What is Sara going to do on Friday afternoon?",
       "options": [
+        "Take Mona shopping",
         "Make a cake",
-        "Decorate the room",
-        "Take Mona shopping"
+        "Decorate the room"
       ],
       "answer": "Take Mona shopping"
     },

@@ -53,16 +53,16 @@
       "question": "Where did the waiter find a table for them?",
       "options": [
         "Near the kitchen",
-        "By the window",
-        "Outside"
+        "Outside",
+        "By the window"
       ],
       "answer": "By the window"
     },
     {
       "question": "What did Faisal order to drink?",
       "options": [
-        "Lemon and mint",
         "Mango juice",
+        "Lemon and mint",
         "Water"
       ],
       "answer": "Mango juice"
@@ -80,8 +80,8 @@
       "question": "How much was the bill?",
       "options": [
         "140 riyals",
-        "240 riyals",
-        "340 riyals"
+        "340 riyals",
+        "240 riyals"
       ],
       "answer": "240 riyals"
     }

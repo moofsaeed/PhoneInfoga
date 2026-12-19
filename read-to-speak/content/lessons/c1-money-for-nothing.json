@@ -51,18 +51,18 @@
     {
       "question": "Why would UBI simplify welfare, according to supporters?",
       "options": [
-        "It is cheaper to print money",
-        "Payments are unconditional, so no one has to prove poverty",
-        "Only workers would receive it"
+        "No one has to prove they are poor",
+        "It is cheaper to print more money",
+        "Only workers would receive the payment"
       ],
-      "answer": "Payments are unconditional, so no one has to prove poverty"
+      "answer": "No one has to prove they are poor"
     },
     {
       "question": "What are the two principal objections?",
       "options": [
-        "Inflation and crime",
+        "Inflation and higher crime",
         "Cost and the incentive to work",
-        "Privacy and fraud"
+        "Privacy and the risk of fraud"
       ],
       "answer": "Cost and the incentive to work"
     },
@@ -70,19 +70,19 @@
       "question": "What did the Finnish trial find?",
       "options": [
         "Many participants stopped working",
-        "Small employment effects but lower stress and greater trust",
-        "Participants spent money unwisely"
+        "Participants spent the money unwisely",
+        "Little change in work, but lower stress"
       ],
-      "answer": "Small employment effects but lower stress and greater trust"
+      "answer": "Little change in work, but lower stress"
     },
     {
       "question": "What alternative do some propose?",
       "options": [
-        "Paying everyone more",
-        "A targeted payment only for those below a certain income",
-        "Abolishing welfare"
+        "A payment only for people below an income level",
+        "Paying every adult a much larger amount",
+        "Abolishing welfare payments altogether"
       ],
-      "answer": "A targeted payment only for those below a certain income"
+      "answer": "A payment only for people below an income level"
     }
   ],
   "prompts": [

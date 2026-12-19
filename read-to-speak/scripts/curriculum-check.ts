@@ -94,6 +94,35 @@ function main() {
   owner.clear();
   for (const l of lessons) for (const w of l.words) for (const f of formsOf(w)) claim(f, l.id);
 
+  // 2b. Quiz answers must not be guessable from their position: the lesson quiz shows options in file order.
+  const positions = new Map<number, number>();
+  let questions = 0;
+  for (const l of lessons) {
+    const used = new Set(l.quiz.map((q) => q.options.indexOf(q.answer)));
+    if (l.quiz.length > 2 && used.size === 1) errors.push(`${l.id}: every quiz answer is option ${[...used][0] + 1}; vary the positions`);
+    for (const q of l.quiz) {
+      const p = q.options.indexOf(q.answer);
+      positions.set(p, (positions.get(p) ?? 0) + 1);
+      questions++;
+    }
+  }
+  for (const [p, n] of positions) {
+    if (n / questions > 0.45) errors.push(`quiz answer is option ${p + 1} in ${n} of ${questions} questions; spread the positions`);
+  }
+
+  // 2c. Nor from its length: an answer far longer than the other options gives itself away.
+  let longest = 0;
+  for (const l of lessons) {
+    for (const q of l.quiz) {
+      const others = q.options.filter((o) => o !== q.answer).map((o) => o.length);
+      const mean = others.reduce((a, b) => a + b, 0) / Math.max(others.length, 1);
+      if (others.every((n) => n < q.answer.length) && q.answer.length > 1.4 * mean) longest++;
+    }
+  }
+  if (longest / questions > 0.1) {
+    errors.push(`in ${longest} of ${questions} questions the answer is clearly the longest option; write distractors of similar length`);
+  }
+
   // 3. Progress table.
   const written = new Set(lessons.map((l: Lesson) => key(l.level, l.book, l.order)));
   console.log("| Level | Book | Written | Missing |");

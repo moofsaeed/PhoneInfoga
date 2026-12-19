@@ -52,16 +52,16 @@
       "question": "What are Grace's working hours?",
       "options": [
         "Eight in the morning to eight in the evening",
-        "Eight in the evening to eight in the morning",
-        "Midnight to noon"
+        "Midnight to noon",
+        "Eight in the evening to eight in the morning"
       ],
       "answer": "Eight in the evening to eight in the morning"
     },
     {
       "question": "Why couldn't she sleep during the day at first?",
       "options": [
-        "She drank too much coffee",
         "Because of the noise and the light",
+        "She drank too much coffee",
         "She had to look after her children"
       ],
       "answer": "Because of the noise and the light"
@@ -78,11 +78,11 @@
     {
       "question": "How has her family adapted?",
       "options": [
-        "Her husband also works nights",
-        "She and her husband have breakfast together instead of dinner",
-        "They moved closer to the hospital"
+        "Her husband now works night shifts too",
+        "They moved to a flat closer to the hospital",
+        "They have breakfast together instead of dinner"
       ],
-      "answer": "She and her husband have breakfast together instead of dinner"
+      "answer": "They have breakfast together instead of dinner"
     }
   ],
   "prompts": [

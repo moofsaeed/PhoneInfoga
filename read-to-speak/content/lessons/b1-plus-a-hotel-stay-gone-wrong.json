@@ -53,18 +53,18 @@
     {
       "question": "Why did Ahmed and his wife go to Salalah?",
       "options": [
-        "For a business meeting",
         "For their tenth wedding anniversary",
-        "To visit family"
+        "For a business meeting there",
+        "To visit family in Salalah"
       ],
       "answer": "For their tenth wedding anniversary"
     },
     {
       "question": "What problems did they find at the hotel?",
       "options": [
-        "The room was dirty, and the food was bad",
+        "The room was dirty, and the food was cold and bad",
         "Their reservation was missing, and some facilities were closed",
-        "The hotel was too far from the beach"
+        "The hotel was far from the beach and very noisy"
       ],
       "answer": "Their reservation was missing, and some facilities were closed"
     },
@@ -72,19 +72,19 @@
       "question": "How did Ahmed complain?",
       "options": [
         "He shouted at the receptionist",
-        "He stayed calm and asked politely",
-        "He wrote a bad review online"
+        "He wrote a bad review online",
+        "He stayed calm and asked politely"
       ],
       "answer": "He stayed calm and asked politely"
     },
     {
       "question": "What compensation did the hotel offer?",
       "options": [
+        "An upgrade, a free dinner and a night refunded",
         "A full refund for the whole stay",
-        "An upgrade, a free dinner and a refund for the first night",
-        "A free future holiday"
+        "A free holiday at the hotel next year"
       ],
-      "answer": "An upgrade, a free dinner and a refund for the first night"
+      "answer": "An upgrade, a free dinner and a night refunded"
     }
   ],
   "prompts": [

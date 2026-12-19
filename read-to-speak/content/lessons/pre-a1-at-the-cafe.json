@@ -58,16 +58,16 @@
       "question": "How does Huda like her coffee?",
       "options": [
         "With milk and sugar",
-        "With milk, no sugar",
-        "With no milk"
+        "With no milk",
+        "With milk, no sugar"
       ],
       "answer": "With milk, no sugar"
     },
     {
       "question": "How many sugars does Rana want?",
       "options": [
-        "One",
         "Two",
+        "One",
         "Three"
       ],
       "answer": "Two"
@@ -76,8 +76,8 @@
       "question": "How much is it?",
       "options": [
         "Fifteen riyals",
-        "Forty riyals",
-        "Forty-five riyals"
+        "Forty-five riyals",
+        "Forty riyals"
       ],
       "answer": "Forty-five riyals"
     }

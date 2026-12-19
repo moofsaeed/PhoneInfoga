@@ -51,35 +51,35 @@
     {
       "question": "What made Rami finally see a doctor?",
       "options": [
-        "His manager told him to",
         "He had a panic attack in a client meeting",
-        "His wife insisted"
+        "His manager noticed and told him to go",
+        "His wife insisted after a bad week"
       ],
       "answer": "He had a panic attack in a client meeting"
     },
     {
       "question": "What does Rami believe he should have done?",
       "options": [
-        "Changed jobs",
-        "Asked for help and talked to his manager much earlier",
-        "Worked harder"
+        "Changed to a less stressful job",
+        "Talked to his manager much earlier",
+        "Worked harder to finish his tasks"
       ],
-      "answer": "Asked for help and talked to his manager much earlier"
+      "answer": "Talked to his manager much earlier"
     },
     {
       "question": "Why do many employees not mention stress, according to the text?",
       "options": [
-        "They don't have stress",
-        "Because of stigma: it is seen as weakness",
-        "Because counseling is expensive"
+        "Because they rarely feel any stress",
+        "Because counseling is too expensive",
+        "Because of stigma: it is seen as weakness"
       ],
       "answer": "Because of stigma: it is seen as weakness"
     },
     {
       "question": "What policy did Rami's company introduce?",
       "options": [
-        "Four-day weeks",
         "No emails after eight",
+        "Four-day weeks",
         "Free gym membership"
       ],
       "answer": "No emails after eight"
