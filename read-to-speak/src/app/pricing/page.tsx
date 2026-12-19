@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BuyButton } from "@/components/payments/BuyButton";
 import { Icon } from "@/components/ui/Icon";
+import { accessControlEnabled } from "@/lib/access";
 import { LEVELS } from "@/lib/lesson-schema";
 import { formatSAR, priceHalalas, vatIncluded, vatPercent, type ProductId } from "@/lib/payments/products";
 import { whatsappNumber, whatsappOrderLink } from "@/lib/payments/manual";
@@ -34,10 +35,18 @@ function Price({ product }: { product: ProductId }) {
   );
 }
 
+/**
+ * The WhatsApp number to order through, or null. Manual sales need accounts: the owner opens a level
+ * on the buyer's account, so without Supabase there is nothing to sell (everything is already open).
+ */
+function orderNumber(): string | null {
+  return accessControlEnabled() ? whatsappNumber() : null;
+}
+
 /** Online checkout when Moyasar is on; else a WhatsApp order link when a number is set; else a disabled button. */
 function Buy({ product, label, primary = false }: { product: ProductId; label: string; primary?: boolean }) {
   if (paymentsEnabled()) return <BuyButton product={product} label={label} primary={primary} />;
-  const number = whatsappNumber();
+  const number = orderNumber();
   if (number) {
     return (
       <a
@@ -55,7 +64,7 @@ function Buy({ product, label, primary = false }: { product: ProductId; label: s
 
 export default function PricingPage() {
   const enabled = paymentsEnabled();
-  const manual = !enabled && whatsappNumber() !== null;
+  const manual = !enabled && orderNumber() !== null;
   return (
     <div className="mx-auto max-w-4xl space-y-8 pt-4">
       <div>
