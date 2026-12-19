@@ -1,0 +1,90 @@
+{
+  "id": "a1-summer-and-winter",
+  "level": "A1",
+  "book": 2,
+  "order": 4,
+  "title": "Summer and Winter",
+  "titleAr": "الصيف والشتاء",
+  "text": "In Kuwait, there are two main seasons: a long, hot summer and a short, warm winter.\n\nIn summer, it is very hot outside, sometimes fifty degrees. People don't walk outside in the afternoon. They stay inside, in their cool homes, offices and malls. Children swim in pools in the evening. Many families travel to cooler countries in summer.\n\nWinter is different. It is warm in the day and cool at night. People love being outside. They have picnics in the desert and walk by the sea. Some families go camping.\n\nRight now, it is January, and it is winter. Today, Yaqoub is sitting outside at a café with his friends. They are drinking tea and talking. \"I love winter,\" he says. \"Summer is too hot. I am always inside!\"",
+  "words": [
+    {
+      "word": "summer",
+      "forms": [
+        "summers"
+      ],
+      "meaningAr": "الصيف",
+      "example": "Summer is very hot here."
+    },
+    {
+      "word": "winter",
+      "forms": [
+        "winters"
+      ],
+      "meaningAr": "الشتاء",
+      "example": "I like winter in the desert."
+    },
+    {
+      "word": "warm",
+      "forms": [
+        "warmer"
+      ],
+      "meaningAr": "دافئ",
+      "example": "The water is warm today."
+    },
+    {
+      "word": "outside",
+      "forms": [],
+      "meaningAr": "في الخارج",
+      "example": "The children are playing outside."
+    },
+    {
+      "word": "inside",
+      "forms": [],
+      "meaningAr": "في الداخل",
+      "example": "It is cool inside the mall."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many main seasons are there in Kuwait?",
+      "options": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "Where do people stay in summer afternoons?",
+      "options": [
+        "Outside",
+        "Inside",
+        "At the beach"
+      ],
+      "answer": "Inside"
+    },
+    {
+      "question": "What do people do in winter?",
+      "options": [
+        "They stay inside",
+        "They have picnics in the desert",
+        "They travel"
+      ],
+      "answer": "They have picnics in the desert"
+    },
+    {
+      "question": "What is Yaqoub doing today?",
+      "options": [
+        "Swimming",
+        "Sitting outside at a café",
+        "Working"
+      ],
+      "answer": "Sitting outside at a café"
+    }
+  ],
+  "prompts": [
+    "Do you like summer or winter more? Why?",
+    "What do you do in summer in your country?",
+    "Do you like to be inside or outside in the evening?"
+  ]
+}

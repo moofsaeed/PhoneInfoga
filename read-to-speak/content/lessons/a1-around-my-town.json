@@ -1,0 +1,88 @@
+{
+  "id": "a1-around-my-town",
+  "level": "A1",
+  "book": 2,
+  "order": 1,
+  "title": "Around My Town",
+  "titleAr": "في أنحاء مدينتي",
+  "text": "Welcome to my town! Let me show you the important places.\n\nThe hospital is on Palm Street. It is a big white building. Next to the hospital, there is a pharmacy. It is open all night.\n\nThe library is in the center of town, behind the mosque. It is quiet, and it has many books in Arabic and English. I go there every Saturday.\n\nThe post office is between the bank and the supermarket. The bus station is behind the supermarket.\n\nThere is a new café opposite the library. It is small, but the coffee is excellent.\n\nExcuse me, where is the hospital? It's easy. Go straight down this street, and it's on your left, next to the pharmacy.",
+  "words": [
+    {
+      "word": "hospital",
+      "forms": [
+        "hospitals"
+      ],
+      "meaningAr": "مستشفى",
+      "example": "The hospital is near my house."
+    },
+    {
+      "word": "library",
+      "forms": [
+        "libraries"
+      ],
+      "meaningAr": "مكتبة عامة",
+      "example": "I read books at the library."
+    },
+    {
+      "word": "next to",
+      "forms": [],
+      "meaningAr": "بجانب",
+      "example": "The bank is next to the mosque."
+    },
+    {
+      "word": "between",
+      "forms": [],
+      "meaningAr": "بين",
+      "example": "My house is between two shops."
+    },
+    {
+      "word": "behind",
+      "forms": [],
+      "meaningAr": "خلف؛ وراء",
+      "example": "The car park is behind the mall."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is next to the hospital?",
+      "options": [
+        "A library",
+        "A pharmacy",
+        "A café"
+      ],
+      "answer": "A pharmacy"
+    },
+    {
+      "question": "Where is the library?",
+      "options": [
+        "Behind the mosque",
+        "Next to the bank",
+        "On Palm Street"
+      ],
+      "answer": "Behind the mosque"
+    },
+    {
+      "question": "What is between the bank and the supermarket?",
+      "options": [
+        "The bus station",
+        "The post office",
+        "The café"
+      ],
+      "answer": "The post office"
+    },
+    {
+      "question": "When does the writer go to the library?",
+      "options": [
+        "Every Friday",
+        "Every Saturday",
+        "Every day"
+      ],
+      "answer": "Every Saturday"
+    }
+  ],
+  "prompts": [
+    "What is next to your home?",
+    "Is there a library or a hospital near you? Where is it?",
+    "Describe your street. What is between your home and the nearest shop?"
+  ]
+}

@@ -16,7 +16,7 @@ export default async function HomePage() {
     <section className="hero-band px-5 py-10 sm:px-10 sm:py-16">
       <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm font-medium text-muted">
         <span aria-hidden="true" className="h-2 w-2 rounded-full bg-accent" />
-        دورة تحدّث إنجليزي من <span className="en font-semibold text-ink">A2</span> إلى <span className="en font-semibold text-ink">C1</span>
+        دورة تحدّث إنجليزي من الصفر حتى <span className="en font-semibold text-ink">C1</span>
       </p>
       <h1 className="max-w-3xl text-4xl font-bold sm:text-6xl">
         اللي تتعلمه اليوم،
@@ -27,7 +27,7 @@ export default async function HomePage() {
         </span>
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-muted">
-        دورة منظّمة للبالغين الناطقين بالعربية: ستة مستويات، وكل درس نص قصير وخمس كلمات جديدة تقولها بصوتك في نفس الجلسة، ثم تراجعها في الأيام التالية حتى
+        دورة منظّمة للبالغين الناطقين بالعربية: ثمانية مستويات من التمهيدي حتى المتقدّم، وكل درس نص قصير وخمس كلمات جديدة تقولها بصوتك في نفس الجلسة، ثم تراجعها في الأيام التالية حتى
         تثبت.
       </p>
       {first && (
@@ -36,16 +36,21 @@ export default async function HomePage() {
             ابدأ الدرس الأول مجانًا
             <Icon name="next" />
           </Link>
-          <Link href="/lessons" className="btn btn-secondary text-lg">
+          <Link href="/placement" className="btn btn-secondary text-lg">
+            <Icon name="target" />
+            حدّد مستواك
+          </Link>
+          <Link href="/lessons" className="btn btn-ghost text-lg">
             تصفّح الدروس
           </Link>
         </div>
       )}
+      <p className="mt-3 text-sm text-muted">اختبار تحديد المستوى اختياري (نحو ١٠ دقائق)، أو ابدأ من المستوى التمهيدي إن كنت مبتدئًا تمامًا.</p>
       <ul className="mt-10 grid max-w-2xl grid-cols-3 gap-3 text-center">
         {[
-          { n: "120", t: "درسًا" },
-          { n: "600", t: "كلمة تقولها" },
-          { n: "6", t: "مستويات" },
+          { n: String(lessons.length), t: "درسًا" },
+          { n: String(lessons.length * 5), t: "كلمة تقولها" },
+          { n: String(LEVELS.length), t: "مستويات" },
         ].map((s) => (
           <li key={s.t} className="rounded-2xl border border-line bg-surface/70 p-3">
             <span className="en block font-display text-2xl font-bold sm:text-3xl">{s.n}</span>
@@ -107,7 +112,7 @@ export default async function HomePage() {
             <Icon name="next" />
           </Link>
         </div>
-        <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
           {LEVELS.map((level, i) => {
             const count = lessons.filter((l) => l.level === level).length;
             return (

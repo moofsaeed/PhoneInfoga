@@ -1,0 +1,94 @@
+{
+  "id": "a1-a-trip-to-the-mountains",
+  "level": "A1",
+  "book": 2,
+  "order": 10,
+  "title": "A Trip to the Mountains",
+  "titleAr": "رحلة إلى الجبال",
+  "text": "Last spring, Hassan and his wife, Amira, went on a trip to Switzerland.\n\nThey stayed in a small hotel in a village. Every morning, they took a red train up the mountain. The views were beautiful: green hills, white snow and blue lakes.\n\nOn the second day, they walked for three hours. The air was cold and fresh. They stopped at a small café and had hot chocolate. Amira took a hundred photos!\n\nOn the last day, it rained, so they visited a museum and walked in the old town. Hassan bought a watch for his father.\n\n\"It was a beautiful trip,\" says Amira. \"Next year, we want to see the mountains in Oman.\"",
+  "words": [
+    {
+      "word": "trip",
+      "forms": [
+        "trips"
+      ],
+      "meaningAr": "رحلة",
+      "example": "Our trip to Abha was great."
+    },
+    {
+      "word": "mountain",
+      "forms": [
+        "mountains"
+      ],
+      "meaningAr": "جبل",
+      "example": "The mountains are green in summer."
+    },
+    {
+      "word": "train",
+      "forms": [
+        "trains"
+      ],
+      "meaningAr": "قطار",
+      "example": "I go to Dammam by train."
+    },
+    {
+      "word": "walk",
+      "forms": [
+        "walks",
+        "walked",
+        "walking"
+      ],
+      "meaningAr": "يمشي",
+      "example": "I walk in the park every evening."
+    },
+    {
+      "word": "beautiful",
+      "forms": [],
+      "meaningAr": "جميل",
+      "example": "The beach is beautiful."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where did Hassan and Amira go?",
+      "options": [
+        "To Oman",
+        "To Switzerland",
+        "To Abha"
+      ],
+      "answer": "To Switzerland"
+    },
+    {
+      "question": "How did they go up the mountain?",
+      "options": [
+        "By car",
+        "By train",
+        "On foot"
+      ],
+      "answer": "By train"
+    },
+    {
+      "question": "What did they do on the second day?",
+      "options": [
+        "They walked for three hours",
+        "They visited a museum",
+        "They stayed at the hotel"
+      ],
+      "answer": "They walked for three hours"
+    },
+    {
+      "question": "What did Hassan buy for his father?",
+      "options": [
+        "A watch",
+        "A photo",
+        "Some chocolate"
+      ],
+      "answer": "A watch"
+    }
+  ],
+  "prompts": [
+    "Tell me about a trip you took. Where did you go?",
+    "Do you like walking in the mountains or by the sea?",
+    "Where do you want to go on your next trip?"
+  ]
+}

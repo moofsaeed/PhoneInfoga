@@ -1,0 +1,94 @@
+{
+  "id": "pre-a1-my-family",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 3,
+  "title": "My Family",
+  "titleAr": "عائلتي",
+  "text": "My name is Noura. This is my family. We live in Dammam.\n\nThis is my mother. Her name is Aisha. She is kind. This is my father. His name is Saleh. He is tall.\n\nI have one brother and two sisters. My brother is Yousef. He is ten. My sisters are Maha and Dana. They are twins!\n\nOn Friday, my family eats lunch at my grandmother's house. My grandmother is old, but she is very happy. I love my family.",
+  "words": [
+    {
+      "word": "mother",
+      "forms": [
+        "mothers"
+      ],
+      "meaningAr": "أم",
+      "example": "My mother is a teacher."
+    },
+    {
+      "word": "father",
+      "forms": [
+        "fathers"
+      ],
+      "meaningAr": "أب",
+      "example": "My father works in a bank."
+    },
+    {
+      "word": "brother",
+      "forms": [
+        "brothers"
+      ],
+      "meaningAr": "أخ",
+      "example": "I have two brothers."
+    },
+    {
+      "word": "sister",
+      "forms": [
+        "sisters"
+      ],
+      "meaningAr": "أخت",
+      "example": "My sister lives in Jeddah."
+    },
+    {
+      "word": "family",
+      "forms": [
+        "families"
+      ],
+      "meaningAr": "عائلة؛ أسرة",
+      "example": "My family is big."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where does Noura's family live?",
+      "options": [
+        "Dammam",
+        "Riyadh",
+        "Abha"
+      ],
+      "answer": "Dammam"
+    },
+    {
+      "question": "What is her father's name?",
+      "options": [
+        "Yousef",
+        "Saleh",
+        "Faisal"
+      ],
+      "answer": "Saleh"
+    },
+    {
+      "question": "How many sisters does Noura have?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "Where does the family eat lunch on Friday?",
+      "options": [
+        "At a restaurant",
+        "At home",
+        "At the grandmother's house"
+      ],
+      "answer": "At the grandmother's house"
+    }
+  ],
+  "prompts": [
+    "Tell me about your family. How many brothers and sisters do you have?",
+    "What is your mother's name? What is your father's name?",
+    "Who is your favorite person in your family? Why?"
+  ]
+}

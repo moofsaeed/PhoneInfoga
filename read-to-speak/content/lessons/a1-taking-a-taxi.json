@@ -1,0 +1,92 @@
+{
+  "id": "a1-taking-a-taxi",
+  "level": "A1",
+  "book": 2,
+  "order": 2,
+  "title": "Taking a Taxi",
+  "titleAr": "ركوب سيارة الأجرة",
+  "text": "Ahmed is in Dubai for work. He is at his hotel, and he needs to go to a meeting. He takes a taxi.\n\n\"Good morning. Where to?\" the driver asks.\n\"The City Tower, please. It's on Sheikh Zayed Road.\"\n\"No problem.\"\n\nThe taxi is clean and cool. The driver turns right, then left. The traffic is bad, and there are many cars on the road.\n\n\"Is it far?\" Ahmed asks.\n\"No, about ten minutes.\"\n\nAfter fifteen minutes, Ahmed sees the tower. \"Please stop here, on the right,\" he says. \"Next to that blue car.\"\nThe driver stops. \"That's thirty-five dirhams.\"\nAhmed gives him forty. \"Keep the change. Thank you!\"\n\nHe is at his meeting on time.",
+  "words": [
+    {
+      "word": "taxi",
+      "forms": [
+        "taxis"
+      ],
+      "meaningAr": "سيارة أجرة",
+      "example": "I take a taxi to the airport."
+    },
+    {
+      "word": "car",
+      "forms": [
+        "cars"
+      ],
+      "meaningAr": "سيارة",
+      "example": "My car is white."
+    },
+    {
+      "word": "left",
+      "forms": [],
+      "meaningAr": "يسار؛ يسارًا",
+      "example": "Turn left at the mosque."
+    },
+    {
+      "word": "right",
+      "forms": [],
+      "meaningAr": "يمين؛ يمينًا",
+      "example": "The bank is on the right."
+    },
+    {
+      "word": "stop",
+      "forms": [
+        "stops",
+        "stopped",
+        "stopping"
+      ],
+      "meaningAr": "يتوقّف؛ قف",
+      "example": "Please stop here."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why is Ahmed in Dubai?",
+      "options": [
+        "For a holiday",
+        "For work",
+        "To visit family"
+      ],
+      "answer": "For work"
+    },
+    {
+      "question": "Where does he want to go?",
+      "options": [
+        "The airport",
+        "The City Tower",
+        "A hotel"
+      ],
+      "answer": "The City Tower"
+    },
+    {
+      "question": "How is the traffic?",
+      "options": [
+        "Bad",
+        "Good",
+        "There is no traffic"
+      ],
+      "answer": "Bad"
+    },
+    {
+      "question": "How much does Ahmed give the driver?",
+      "options": [
+        "Thirty-five dirhams",
+        "Forty dirhams",
+        "Fifty dirhams"
+      ],
+      "answer": "Forty dirhams"
+    }
+  ],
+  "prompts": [
+    "Do you often take a taxi? Where do you go?",
+    "Do you have a car? What color is it?",
+    "Give directions from your home to a shop near you: turn left, turn right, stop."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "pre-a1-the-weather-today",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 4,
+  "title": "The Weather Today",
+  "titleAr": "الطقس اليوم",
+  "text": "What is the weather like today?\n\nIn Riyadh, it is very hot. The sun is strong. It is forty-five degrees! People stay at home.\n\nIn London, it is cold. There is rain, and there is a lot of wind. People wear jackets and carry umbrellas.\n\nIn Abha, it is not hot and not cold. It is nice. There is a little wind, and there is no rain today.\n\nIn Dubai, it is hot and sunny. Children swim in the sea.\n\nDo you like hot weather or cold weather?",
+  "words": [
+    {
+      "word": "hot",
+      "forms": [],
+      "meaningAr": "حارّ",
+      "example": "It is hot in summer."
+    },
+    {
+      "word": "cold",
+      "forms": [],
+      "meaningAr": "بارد",
+      "example": "The water is cold."
+    },
+    {
+      "word": "sun",
+      "forms": [
+        "sunny"
+      ],
+      "meaningAr": "شمس؛ مشمس",
+      "example": "The sun is strong today."
+    },
+    {
+      "word": "rain",
+      "forms": [
+        "rains",
+        "rainy"
+      ],
+      "meaningAr": "مطر؛ تمطر",
+      "example": "I like the rain."
+    },
+    {
+      "word": "wind",
+      "forms": [
+        "windy"
+      ],
+      "meaningAr": "ريح؛ رياح",
+      "example": "There is a lot of wind today."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the weather like in Riyadh?",
+      "options": [
+        "Cold and rainy",
+        "Very hot",
+        "Nice"
+      ],
+      "answer": "Very hot"
+    },
+    {
+      "question": "What do people carry in London?",
+      "options": [
+        "Umbrellas",
+        "Bags",
+        "Phones"
+      ],
+      "answer": "Umbrellas"
+    },
+    {
+      "question": "Where is the weather nice?",
+      "options": [
+        "Abha",
+        "London",
+        "Riyadh"
+      ],
+      "answer": "Abha"
+    },
+    {
+      "question": "What do children do in Dubai?",
+      "options": [
+        "They wear jackets",
+        "They swim in the sea",
+        "They stay at home"
+      ],
+      "answer": "They swim in the sea"
+    }
+  ],
+  "prompts": [
+    "What is the weather like today where you are?",
+    "Do you like hot weather or cold weather?",
+    "Do you like rain? What do you do on a rainy day?"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "pre-a1-days-of-the-week",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 7,
+  "title": "Days of the Week",
+  "titleAr": "أيام الأسبوع",
+  "text": "There are seven days in a week: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday and Saturday.\n\nKhalid works from Sunday to Thursday. Friday and Saturday are his weekend.\n\nToday is Thursday. Khalid is happy. Tomorrow is Friday! On Friday, he goes to the mosque, and he eats lunch with his family. On Saturday, he plays football with his friends.\n\nOn Sunday, Khalid goes to work again. Sunday is a busy day for him.\n\nWhat day is it today? What do you do on the weekend?",
+  "words": [
+    {
+      "word": "day",
+      "forms": [
+        "days"
+      ],
+      "meaningAr": "يوم",
+      "example": "Today is a good day."
+    },
+    {
+      "word": "week",
+      "forms": [
+        "weeks"
+      ],
+      "meaningAr": "أسبوع",
+      "example": "I go to the gym three times a week."
+    },
+    {
+      "word": "today",
+      "forms": [],
+      "meaningAr": "اليوم",
+      "example": "Today is Monday."
+    },
+    {
+      "word": "tomorrow",
+      "forms": [],
+      "meaningAr": "غدًا",
+      "example": "Tomorrow is my day off."
+    },
+    {
+      "word": "weekend",
+      "forms": [
+        "weekends"
+      ],
+      "meaningAr": "عطلة نهاية الأسبوع",
+      "example": "I see my family on the weekend."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many days are in a week?",
+      "options": [
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "answer": "Seven"
+    },
+    {
+      "question": "What day is it today in the story?",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Sunday"
+      ],
+      "answer": "Thursday"
+    },
+    {
+      "question": "What does Khalid do on Saturday?",
+      "options": [
+        "He goes to work",
+        "He plays football",
+        "He goes to the mosque"
+      ],
+      "answer": "He plays football"
+    },
+    {
+      "question": "Which day is busy for Khalid?",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "answer": "Sunday"
+    }
+  ],
+  "prompts": [
+    "What day is it today? What day is it tomorrow?",
+    "What do you do on the weekend?",
+    "What is your favorite day of the week? Why?"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "pre-a1-in-my-bag",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 6,
+  "title": "In My Bag",
+  "titleAr": "في حقيبتي",
+  "text": "This is my bag. It is black and small. What is in my bag?\n\nThere is a book. It is an English book. There are two pens: a blue pen and a red pen. There is a phone, and there are three keys. One key is for my house, one key is for my car, and one key is for my office.\n\nThere is a wallet too. My wallet is brown. In my wallet, there is money and a photo of my children.\n\nWhat is in your bag?",
+  "words": [
+    {
+      "word": "bag",
+      "forms": [
+        "bags"
+      ],
+      "meaningAr": "حقيبة",
+      "example": "My bag is on the table."
+    },
+    {
+      "word": "key",
+      "forms": [
+        "keys"
+      ],
+      "meaningAr": "مفتاح",
+      "example": "Where are my car keys?"
+    },
+    {
+      "word": "book",
+      "forms": [
+        "books"
+      ],
+      "meaningAr": "كتاب",
+      "example": "This is my English book."
+    },
+    {
+      "word": "pen",
+      "forms": [
+        "pens"
+      ],
+      "meaningAr": "قلم",
+      "example": "Can I have a pen, please?"
+    },
+    {
+      "word": "wallet",
+      "forms": [
+        "wallets"
+      ],
+      "meaningAr": "محفظة",
+      "example": "My wallet is in my bag."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What color is the bag?",
+      "options": [
+        "Black",
+        "Brown",
+        "Red"
+      ],
+      "answer": "Black"
+    },
+    {
+      "question": "How many pens are in the bag?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "How many keys are there?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Three"
+    },
+    {
+      "question": "What is in the wallet?",
+      "options": [
+        "A pen and a key",
+        "Money and a photo",
+        "A book"
+      ],
+      "answer": "Money and a photo"
+    }
+  ],
+  "prompts": [
+    "What is in your bag today?",
+    "What color is your wallet? Is it big or small?",
+    "How many keys do you have? What are they for?"
+  ]
+}

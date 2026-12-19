@@ -1,0 +1,86 @@
+{
+  "id": "pre-a1-colors-all-around",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 4,
+  "title": "Colors All Around",
+  "titleAr": "الألوان حولنا",
+  "text": "Look around you. Colors are everywhere!\n\nThe sky is blue. The sea is blue too. The grass is green, and the trees are green. My car is white. My house is white too.\n\nWhat is your favorite color? My favorite color is red. I have a red bag and a red pen. My brother likes green. He has a green shirt.\n\nThe flag of Saudi Arabia is green and white. The flag of Egypt is red, white and black.\n\nWhat color is your phone?",
+  "words": [
+    {
+      "word": "color",
+      "forms": [
+        "colors"
+      ],
+      "meaningAr": "لون",
+      "example": "Blue is my favorite color."
+    },
+    {
+      "word": "red",
+      "forms": [],
+      "meaningAr": "أحمر",
+      "example": "I have a red car."
+    },
+    {
+      "word": "blue",
+      "forms": [],
+      "meaningAr": "أزرق",
+      "example": "The sky is blue today."
+    },
+    {
+      "word": "green",
+      "forms": [],
+      "meaningAr": "أخضر",
+      "example": "My bag is green."
+    },
+    {
+      "word": "white",
+      "forms": [],
+      "meaningAr": "أبيض",
+      "example": "My shirt is white."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What color is the sky?",
+      "options": [
+        "Green",
+        "Blue",
+        "Red"
+      ],
+      "answer": "Blue"
+    },
+    {
+      "question": "What color is the writer's car?",
+      "options": [
+        "White",
+        "Red",
+        "Black"
+      ],
+      "answer": "White"
+    },
+    {
+      "question": "What is the writer's favorite color?",
+      "options": [
+        "Blue",
+        "Green",
+        "Red"
+      ],
+      "answer": "Red"
+    },
+    {
+      "question": "What colors are on the flag of Saudi Arabia?",
+      "options": [
+        "Red and white",
+        "Green and white",
+        "Blue and white"
+      ],
+      "answer": "Green and white"
+    }
+  ],
+  "prompts": [
+    "What is your favorite color?",
+    "What color is your car? What color is your house?",
+    "Look around you now. Say three things and their colors."
+  ]
+}

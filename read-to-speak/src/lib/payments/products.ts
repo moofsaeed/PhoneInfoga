@@ -57,7 +57,7 @@ export function formatSAR(halalas: number): string {
 
 export function productLabel(product: ProductId): string {
   const level = productLevel(product);
-  return level ? `المستوى ${level} (كتابان)` : "السلسلة كاملة (12 كتابًا)";
+  return level ? `المستوى ${level} (كتابان)` : "السلسلة كاملة (16 كتابًا)";
 }
 
 /** profiles.plan after buying `product`, never lower than what the learner already has. */

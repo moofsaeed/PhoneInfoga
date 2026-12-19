@@ -1,0 +1,88 @@
+{
+  "id": "a1-last-weekend",
+  "level": "A1",
+  "book": 1,
+  "order": 9,
+  "title": "Last Weekend",
+  "titleAr": "عطلة الأسبوع الماضي",
+  "text": "Last weekend was great for Nasser and his friends.\n\nOn Thursday evening, they were at the cinema. The film was an action film, and it was very exciting. The cinema was full, and the popcorn was delicious. The film was long, almost three hours! They were home very late, at one o'clock in the morning.\n\nYesterday was Friday. Nasser was tired in the morning, so he was in bed until ten. In the afternoon, he was at his parents' house. His brothers and sisters were there too. Lunch was big and delicious. Everyone was happy.\n\nIn the evening, Nasser and his cousins were at a café. It was a lot of fun.\n\n\"Was your weekend good?\" Nasser's colleague asks him today.\n\"Yes, it was fun, but too short!\"",
+  "words": [
+    {
+      "word": "yesterday",
+      "forms": [],
+      "meaningAr": "أمس",
+      "example": "Yesterday was Friday."
+    },
+    {
+      "word": "cinema",
+      "forms": [
+        "cinemas"
+      ],
+      "meaningAr": "سينما",
+      "example": "We were at the cinema last night."
+    },
+    {
+      "word": "film",
+      "forms": [
+        "films"
+      ],
+      "meaningAr": "فيلم",
+      "example": "The film was very good."
+    },
+    {
+      "word": "fun",
+      "forms": [],
+      "meaningAr": "متعة؛ ممتع",
+      "example": "The party was fun."
+    },
+    {
+      "word": "late",
+      "forms": [],
+      "meaningAr": "متأخّر؛ متأخّرًا",
+      "example": "I was late for work."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where were Nasser and his friends on Thursday evening?",
+      "options": [
+        "At a café",
+        "At the cinema",
+        "At home"
+      ],
+      "answer": "At the cinema"
+    },
+    {
+      "question": "How long was the film?",
+      "options": [
+        "One hour",
+        "Almost three hours",
+        "Two hours"
+      ],
+      "answer": "Almost three hours"
+    },
+    {
+      "question": "Where was Nasser yesterday afternoon?",
+      "options": [
+        "At work",
+        "At his parents' house",
+        "At the cinema"
+      ],
+      "answer": "At his parents' house"
+    },
+    {
+      "question": "What does Nasser say about his weekend?",
+      "options": [
+        "It was boring",
+        "It was fun, but too short",
+        "It was long"
+      ],
+      "answer": "It was fun, but too short"
+    }
+  ],
+  "prompts": [
+    "Where were you yesterday?",
+    "When were you at the cinema last? What was the film?",
+    "Was your last weekend fun? Where were you?"
+  ]
+}

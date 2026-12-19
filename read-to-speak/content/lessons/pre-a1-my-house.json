@@ -1,0 +1,94 @@
+{
+  "id": "pre-a1-my-house",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 1,
+  "title": "My House",
+  "titleAr": "بيتي",
+  "text": "This is my house. It is big and white. There are five rooms in my house.\n\nThere is a living room. There is a TV and a big sofa in it. There is a kitchen. My mother cooks in the kitchen. There are two bedrooms. There is a big bed in my bedroom. There is a small table near my bed.\n\nThere is a garden behind the house. My children play there.\n\nThe front door is brown. Next to the door, there is a small lamp.\n\nDo you live in a house or a flat?",
+  "words": [
+    {
+      "word": "house",
+      "forms": [
+        "houses"
+      ],
+      "meaningAr": "بيت؛ منزل",
+      "example": "My house is near the park."
+    },
+    {
+      "word": "room",
+      "forms": [
+        "rooms"
+      ],
+      "meaningAr": "غرفة",
+      "example": "My room is small."
+    },
+    {
+      "word": "kitchen",
+      "forms": [
+        "kitchens"
+      ],
+      "meaningAr": "مطبخ",
+      "example": "The kitchen is clean."
+    },
+    {
+      "word": "bed",
+      "forms": [
+        "beds"
+      ],
+      "meaningAr": "سرير",
+      "example": "My bed is big."
+    },
+    {
+      "word": "door",
+      "forms": [
+        "doors"
+      ],
+      "meaningAr": "باب",
+      "example": "Please close the door."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many rooms are in the house?",
+      "options": [
+        "Three",
+        "Five",
+        "Seven"
+      ],
+      "answer": "Five"
+    },
+    {
+      "question": "Who cooks in the kitchen?",
+      "options": [
+        "The father",
+        "The mother",
+        "The children"
+      ],
+      "answer": "The mother"
+    },
+    {
+      "question": "What is near the bed?",
+      "options": [
+        "A small table",
+        "A TV",
+        "A sofa"
+      ],
+      "answer": "A small table"
+    },
+    {
+      "question": "What color is the front door?",
+      "options": [
+        "White",
+        "Brown",
+        "Black"
+      ],
+      "answer": "Brown"
+    }
+  ],
+  "prompts": [
+    "Do you live in a house or a flat? How many rooms are there?",
+    "What is in your kitchen?",
+    "What is your favorite room in your home? Why?"
+  ]
+}

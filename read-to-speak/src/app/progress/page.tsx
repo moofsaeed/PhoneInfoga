@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BookTestSummary } from "@/components/booktest/BookTest";
 import { BadgeGrid } from "@/components/practice/BadgeGrid";
 import { PracticeDashboard } from "@/components/practice/PracticeDashboard";
 import { ProgressSummary } from "@/components/practice/ProgressSummary";
@@ -30,6 +31,12 @@ export default async function ProgressPage() {
       </div>
       <ProgressSummary />
       <PracticeDashboard lessons={lessons} />
+      <section aria-labelledby="tests-title" className="space-y-4">
+        <h2 id="tests-title" className="text-2xl font-bold sm:text-3xl">
+          اختبارات نهاية الكتب
+        </h2>
+        <BookTestSummary />
+      </section>
       <section aria-labelledby="badges-title" className="space-y-4">
         <h2 id="badges-title" className="text-2xl font-bold sm:text-3xl">
           الأوسمة

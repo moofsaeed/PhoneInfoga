@@ -1,0 +1,94 @@
+{
+  "id": "pre-a1-animals",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 3,
+  "title": "Animals",
+  "titleAr": "الحيوانات",
+  "text": "Today, Salem and his children are at a farm. There are many animals.\n\nThere is a big brown horse. The horse can run fast. There are three camels. Camels can walk in the desert for many days without water.\n\nThere is a black cat on the wall. The cat can climb, but it can't swim. There is a dog too. The dog is friendly. It can run and play with the children.\n\nThere are birds in the trees. Birds can fly. \"I want a bird!\" says Salem's daughter.\n\nDo you like animals?",
+  "words": [
+    {
+      "word": "cat",
+      "forms": [
+        "cats"
+      ],
+      "meaningAr": "قطة",
+      "example": "My cat is white."
+    },
+    {
+      "word": "dog",
+      "forms": [
+        "dogs"
+      ],
+      "meaningAr": "كلب",
+      "example": "The dog can run fast."
+    },
+    {
+      "word": "bird",
+      "forms": [
+        "birds"
+      ],
+      "meaningAr": "طائر",
+      "example": "I see a bird in the tree."
+    },
+    {
+      "word": "horse",
+      "forms": [
+        "horses"
+      ],
+      "meaningAr": "حصان",
+      "example": "My uncle has a horse."
+    },
+    {
+      "word": "camel",
+      "forms": [
+        "camels"
+      ],
+      "meaningAr": "جمل",
+      "example": "Camels can walk in the desert."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where are Salem and his children?",
+      "options": [
+        "At a zoo",
+        "At a farm",
+        "At a park"
+      ],
+      "answer": "At a farm"
+    },
+    {
+      "question": "How many camels are there?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Three"
+    },
+    {
+      "question": "What can't the cat do?",
+      "options": [
+        "Climb",
+        "Swim",
+        "Run"
+      ],
+      "answer": "Swim"
+    },
+    {
+      "question": "What does Salem's daughter want?",
+      "options": [
+        "A dog",
+        "A cat",
+        "A bird"
+      ],
+      "answer": "A bird"
+    }
+  ],
+  "prompts": [
+    "Do you like cats or dogs?",
+    "Can you ride a horse or a camel?",
+    "What animals are there in your country?"
+  ]
+}

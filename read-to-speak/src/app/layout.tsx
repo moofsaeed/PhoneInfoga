@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Sans_Arabic, Inter, Space_Grotesk } from "next/font/google";
 import Link from "next/link";
+import { Icon } from "@/components/ui/Icon";
 import { Suspense } from "react";
 import { AccountLink } from "@/components/account/AccountLink";
 import { ProgressSync } from "@/components/account/ProgressSync";
@@ -20,7 +21,7 @@ const space = Space_Grotesk({ subsets: ["latin"], variable: "--font-space", disp
 
 export const metadata: Metadata = {
   title: { default: "اقرأ لتتكلم | Read to Speak", template: "%s | اقرأ لتتكلم" },
-  description: "دورة منظّمة للتحدّث بالإنجليزية للبالغين الناطقين بالعربية، من المستوى A2 إلى C1. كل كلمة جديدة تتعلّمها تستخدمها في الكلام في الجلسة نفسها.",
+  description: "دورة منظّمة للتحدّث بالإنجليزية للبالغين الناطقين بالعربية، من المستوى التمهيدي إلى C1. كل كلمة جديدة تتعلّمها تستخدمها في الكلام في الجلسة نفسها.",
   applicationName: "اقرأ لتتكلم",
 };
 
@@ -58,6 +59,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Suspense fallback={<HeaderTabsFallback />}>
                 <HeaderTabs />
               </Suspense>
+              <Link
+                href="/placement"
+                title="اختبار تحديد المستوى (اختياري)"
+                className="flex min-h-11 min-w-11 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-2 text-sm font-semibold hover:bg-surface-2"
+              >
+                <Icon name="target" className="h-5 w-5 text-accent" />
+                <span className="sr-only lg:not-sr-only">حدّد مستواك</span>
+              </Link>
               <Link href="/pricing" className="flex min-h-11 items-center whitespace-nowrap rounded-xl px-2 text-sm font-medium hover:bg-surface-2 sm:px-3">
                 الأسعار
               </Link>
@@ -79,6 +88,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <p className="mt-2 flex flex-wrap justify-center gap-x-4">
             <Link href="/method" className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
               المنهج العلمي
+            </Link>
+            <Link href="/placement" className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
+              اختبار تحديد المستوى
             </Link>
             <Link href="/pricing" className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
               الأسعار

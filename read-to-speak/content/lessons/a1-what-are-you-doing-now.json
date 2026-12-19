@@ -1,0 +1,96 @@
+{
+  "id": "a1-what-are-you-doing-now",
+  "level": "A1",
+  "book": 2,
+  "order": 9,
+  "title": "What Are You Doing Now?",
+  "titleAr": "ماذا تفعل الآن؟",
+  "text": "It is Saturday evening in Oman. Salma is a student in Canada, where it is morning. She is making a video call to her family.\n\n\"Hi, Mom! What are you doing now?\"\n\"Hi, dear! I'm cooking dinner. Your father is helping me.\"\nSalma laughs. \"Dad is helping in the kitchen? Really?\"\n\"Yes, he is washing the vegetables,\" says her mother. Her father waves. \"I'm a good cook now!\"\n\n\"Where are Omar and Laila?\"\n\"They are in the garden. They are playing with the cat.\"\n\n\"What are you doing, Salma?\"\n\"I'm sitting in my room. It's snowing outside! My friends and I are going to the library later.\"\n\nSalma's mother smiles. \"We miss you. Next summer, we can all eat together again.\"\n\"I miss you too,\" says Salma, and they all laugh together.",
+  "words": [
+    {
+      "word": "now",
+      "forms": [],
+      "meaningAr": "الآن",
+      "example": "I am at home now."
+    },
+    {
+      "word": "cook",
+      "forms": [
+        "cooks",
+        "cooked",
+        "cooking"
+      ],
+      "meaningAr": "يطبخ؛ طبّاخ",
+      "example": "My father can cook rice."
+    },
+    {
+      "word": "wash",
+      "forms": [
+        "washes",
+        "washed",
+        "washing"
+      ],
+      "meaningAr": "يغسل",
+      "example": "I wash my car on Friday."
+    },
+    {
+      "word": "laugh",
+      "forms": [
+        "laughs",
+        "laughed",
+        "laughing"
+      ],
+      "meaningAr": "يضحك",
+      "example": "We laugh a lot at dinner."
+    },
+    {
+      "word": "together",
+      "forms": [],
+      "meaningAr": "معًا",
+      "example": "My family eats lunch together."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where is Salma studying?",
+      "options": [
+        "In Oman",
+        "In Canada",
+        "In England"
+      ],
+      "answer": "In Canada"
+    },
+    {
+      "question": "What is her father doing?",
+      "options": [
+        "Washing the vegetables",
+        "Cooking rice",
+        "Watching TV"
+      ],
+      "answer": "Washing the vegetables"
+    },
+    {
+      "question": "Where are Omar and Laila?",
+      "options": [
+        "In the kitchen",
+        "In the garden",
+        "At the library"
+      ],
+      "answer": "In the garden"
+    },
+    {
+      "question": "What is the weather like in Canada?",
+      "options": [
+        "It is hot",
+        "It is raining",
+        "It is snowing"
+      ],
+      "answer": "It is snowing"
+    }
+  ],
+  "prompts": [
+    "What are you doing now? What is your family doing now?",
+    "Who cooks in your home? Do you help?",
+    "What do you and your family like to do together?"
+  ]
+}

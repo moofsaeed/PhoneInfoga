@@ -1,0 +1,96 @@
+{
+  "id": "a1-in-the-classroom",
+  "level": "A1",
+  "book": 1,
+  "order": 8,
+  "title": "In the Classroom",
+  "titleAr": "في الصف",
+  "text": "It is eight o'clock, and the English class is starting. There are twelve students in the class. Their teacher is Mr. Adam.\n\n\"Good morning, everyone!\" he says. \"Please open your books to page twenty. Look at the picture. Listen and repeat.\"\n\nThe students repeat the new words. Then Mr. Adam asks a question: \"Salem, what is your favorite food?\"\nSalem thinks. \"My favorite food is kabsa,\" he answers.\n\"Very good! Now ask your partner the same question.\"\n\nThe students work in pairs. They ask and answer questions. Some students are shy, but Mr. Adam helps them.\n\nAt the end of the class, the teacher says, \"Please write five sentences about your favorite food for homework. Don't forget!\"\n\nSalem likes this class. The teacher is patient, and the students are friendly.",
+  "words": [
+    {
+      "word": "teacher",
+      "forms": [
+        "teachers"
+      ],
+      "meaningAr": "معلّم؛ مدرّس",
+      "example": "My teacher is from Canada."
+    },
+    {
+      "word": "student",
+      "forms": [
+        "students"
+      ],
+      "meaningAr": "طالب",
+      "example": "I am a student at the university."
+    },
+    {
+      "word": "question",
+      "forms": [
+        "questions"
+      ],
+      "meaningAr": "سؤال",
+      "example": "Can I ask a question?"
+    },
+    {
+      "word": "answer",
+      "forms": [
+        "answers",
+        "answered",
+        "answering"
+      ],
+      "meaningAr": "إجابة؛ يجيب",
+      "example": "I know the answer."
+    },
+    {
+      "word": "class",
+      "forms": [
+        "classes"
+      ],
+      "meaningAr": "صف؛ حصة دراسية",
+      "example": "My English class is on Monday."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many students are in the class?",
+      "options": [
+        "Ten",
+        "Twelve",
+        "Twenty"
+      ],
+      "answer": "Twelve"
+    },
+    {
+      "question": "What page do the students open?",
+      "options": [
+        "Page twelve",
+        "Page twenty",
+        "Page eight"
+      ],
+      "answer": "Page twenty"
+    },
+    {
+      "question": "What is Salem's favorite food?",
+      "options": [
+        "Kabsa",
+        "Chicken",
+        "Rice"
+      ],
+      "answer": "Kabsa"
+    },
+    {
+      "question": "What is the homework?",
+      "options": [
+        "Read a story",
+        "Write five sentences",
+        "Learn new words"
+      ],
+      "answer": "Write five sentences"
+    }
+  ],
+  "prompts": [
+    "Who was your favorite teacher? Why?",
+    "Do you like to ask questions in class?",
+    "How many students were in your class at school?"
+  ]
+}

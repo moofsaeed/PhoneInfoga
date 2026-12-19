@@ -1,0 +1,92 @@
+{
+  "id": "a1-jobs-in-my-family",
+  "level": "A1",
+  "book": 2,
+  "order": 8,
+  "title": "Jobs in My Family",
+  "titleAr": "المهن في عائلتي",
+  "text": "There are many different jobs in my family.\n\nMy father is a farmer. He has a date farm near Al-Ahsa. He gets up before the sun and works outside all day. He is always busy, but he loves his trees.\n\nMy older brother, Hamad, is an engineer. He works for a big company in Riyadh. He builds roads and bridges. He wears a helmet and a uniform at work.\n\nMy sister, Asma, is a chef in a hotel restaurant. She cooks Arabic and Italian food. She wears a white uniform and a tall chef's hat. Her kitchen is hot and busy.\n\nAnd me? I am a teacher. I teach math to children.\n\n\"Do you like your job?\" people ask us. We all say yes. What jobs do people in your family do?",
+  "words": [
+    {
+      "word": "engineer",
+      "forms": [
+        "engineers"
+      ],
+      "meaningAr": "مهندس",
+      "example": "My cousin is an engineer."
+    },
+    {
+      "word": "farmer",
+      "forms": [
+        "farmers"
+      ],
+      "meaningAr": "مزارع",
+      "example": "The farmer works outside all day."
+    },
+    {
+      "word": "chef",
+      "forms": [
+        "chefs"
+      ],
+      "meaningAr": "طاهٍ؛ شيف",
+      "example": "The chef cooks great food."
+    },
+    {
+      "word": "uniform",
+      "forms": [
+        "uniforms"
+      ],
+      "meaningAr": "زيّ رسمي",
+      "example": "Nurses wear a uniform."
+    },
+    {
+      "word": "busy",
+      "forms": [],
+      "meaningAr": "مشغول",
+      "example": "I am busy on Monday."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the father grow?",
+      "options": [
+        "Vegetables",
+        "Dates",
+        "Apples"
+      ],
+      "answer": "Dates"
+    },
+    {
+      "question": "What is Hamad's job?",
+      "options": [
+        "A teacher",
+        "An engineer",
+        "A farmer"
+      ],
+      "answer": "An engineer"
+    },
+    {
+      "question": "Where does Asma work?",
+      "options": [
+        "In a hotel restaurant",
+        "In a hospital",
+        "On a farm"
+      ],
+      "answer": "In a hotel restaurant"
+    },
+    {
+      "question": "What does the writer teach?",
+      "options": [
+        "English",
+        "Math",
+        "Science"
+      ],
+      "answer": "Math"
+    }
+  ],
+  "prompts": [
+    "What do people in your family do? Do they wear a uniform at work?",
+    "Are you busy at work or at home? What do you do?",
+    "Would you like to be a chef, an engineer or a farmer? Why?"
+  ]
+}

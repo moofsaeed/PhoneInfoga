@@ -1,0 +1,93 @@
+{
+  "id": "pre-a1-my-best-friend",
+  "level": "Pre-A1",
+  "book": 2,
+  "order": 9,
+  "title": "My Best Friend",
+  "titleAr": "صديقي المفضّل",
+  "text": "My best friend is Fahad. We are friends from school.\n\nFahad is tall. He is one meter ninety! I am short. We look funny together.\n\nFahad is thirty, but he looks young. He has short black hair and brown eyes.\n\nFahad is kind. He helps his old neighbors with their shopping. He is funny too. His jokes are very good, and we laugh a lot.\n\nOn Thursday night, we drink tea and talk for hours. I am happy he is my friend.\n\nWho is your best friend?",
+  "words": [
+    {
+      "word": "tall",
+      "forms": [
+        "taller",
+        "tallest"
+      ],
+      "meaningAr": "طويل",
+      "example": "My brother is very tall."
+    },
+    {
+      "word": "short",
+      "forms": [
+        "shorter",
+        "shortest"
+      ],
+      "meaningAr": "قصير",
+      "example": "My sister is short."
+    },
+    {
+      "word": "kind",
+      "forms": [],
+      "meaningAr": "لطيف؛ طيّب",
+      "example": "My teacher is kind."
+    },
+    {
+      "word": "funny",
+      "forms": [],
+      "meaningAr": "مضحك؛ ظريف",
+      "example": "My friend is very funny."
+    },
+    {
+      "word": "young",
+      "forms": [
+        "younger",
+        "youngest"
+      ],
+      "meaningAr": "صغير في السن؛ شاب",
+      "example": "My father looks young."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where are the two friends from?",
+      "options": [
+        "From work",
+        "From school",
+        "From the gym"
+      ],
+      "answer": "From school"
+    },
+    {
+      "question": "How tall is Fahad?",
+      "options": [
+        "One meter sixty",
+        "One meter ninety",
+        "Two meters"
+      ],
+      "answer": "One meter ninety"
+    },
+    {
+      "question": "What color is Fahad's hair?",
+      "options": [
+        "Brown",
+        "Black",
+        "White"
+      ],
+      "answer": "Black"
+    },
+    {
+      "question": "Who does Fahad help?",
+      "options": [
+        "His old neighbors",
+        "His teacher",
+        "His brother"
+      ],
+      "answer": "His old neighbors"
+    }
+  ],
+  "prompts": [
+    "Who is your best friend? Is he or she tall or short?",
+    "Is your friend funny? Is he or she kind?",
+    "What do you and your friend do together?"
+  ]
+}

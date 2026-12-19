@@ -1,0 +1,92 @@
+{
+  "id": "a1-a-picnic-in-the-park",
+  "level": "A1",
+  "book": 2,
+  "order": 5,
+  "title": "A Picnic in the Park",
+  "titleAr": "نزهة في الحديقة",
+  "text": "It is a sunny Friday afternoon, and the Al-Ali family is having a picnic in the park.\n\nThey are sitting on a big blanket on the grass under a tall tree. Mrs. Al-Ali is making sandwiches with cheese and chicken. Her husband is pouring cold orange juice into cups.\n\nThe two boys are not eating. They are playing football near the trees. Their little sister is drawing a picture of a bird. Grandma is sitting on a chair and drinking tea.\n\nSome other families are having picnics too. A man is cooking meat on a barbecue, and the smell is wonderful.\n\n\"Come and eat!\" Mrs. Al-Ali calls. The boys run back. \"These sandwiches are delicious!\" says the older boy. Everyone is happy.",
+  "words": [
+    {
+      "word": "picnic",
+      "forms": [
+        "picnics"
+      ],
+      "meaningAr": "نزهة (مع طعام في الهواء الطلق)",
+      "example": "We have a picnic every Friday."
+    },
+    {
+      "word": "grass",
+      "forms": [],
+      "meaningAr": "عشب",
+      "example": "The children are sitting on the grass."
+    },
+    {
+      "word": "tree",
+      "forms": [
+        "trees"
+      ],
+      "meaningAr": "شجرة",
+      "example": "There is a big tree in my garden."
+    },
+    {
+      "word": "sandwich",
+      "forms": [
+        "sandwiches"
+      ],
+      "meaningAr": "شطيرة؛ سندويتش",
+      "example": "I have a sandwich for lunch."
+    },
+    {
+      "word": "juice",
+      "forms": [
+        "juices"
+      ],
+      "meaningAr": "عصير",
+      "example": "Can I have orange juice, please?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where is the family sitting?",
+      "options": [
+        "On chairs",
+        "On a blanket on the grass",
+        "At a table"
+      ],
+      "answer": "On a blanket on the grass"
+    },
+    {
+      "question": "What is Mrs. Al-Ali making?",
+      "options": [
+        "Juice",
+        "Sandwiches",
+        "Tea"
+      ],
+      "answer": "Sandwiches"
+    },
+    {
+      "question": "What are the boys doing?",
+      "options": [
+        "Eating",
+        "Drawing",
+        "Playing football"
+      ],
+      "answer": "Playing football"
+    },
+    {
+      "question": "What is Grandma doing?",
+      "options": [
+        "Sitting and drinking tea",
+        "Cooking meat",
+        "Making sandwiches"
+      ],
+      "answer": "Sitting and drinking tea"
+    }
+  ],
+  "prompts": [
+    "Do you like picnics? Where do you go for a picnic?",
+    "What food do you take on a picnic?",
+    "Imagine you are in a park now. What are the people around you doing?"
+  ]
+}

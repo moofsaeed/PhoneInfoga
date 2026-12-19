@@ -115,3 +115,25 @@ export function matchPercent(sentence: string, spoken: string): number {
   }
   return Math.round((hits / target.length) * 100);
 }
+
+const normalizeAnswer = (s: string) =>
+  normalizeApostrophes(s)
+    .toLowerCase()
+    .replace(/[^a-z' -]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+/** True when a typed or spoken answer contains the word or one of its forms as a whole word. */
+export function answerMatches(answer: string, info: WordLike): boolean {
+  const said = ` ${normalizeAnswer(answer)} `;
+  return [info.word, ...info.forms].some((f) => f && said.includes(` ${normalizeAnswer(f)} `));
+}
+
+/** Where the first form of `w` appears in `text` (whole word), or null. Longer forms win. */
+export function findForm(text: string, w: WordLike): { index: number; length: number } | null {
+  const forms = formsOf(w).sort((a, b) => b.length - a.length);
+  if (forms.length === 0) return null;
+  const re = new RegExp(`${BEFORE}(?:${forms.map(formPattern).join("|")})${AFTER}`, "iu");
+  const m = re.exec(normalizeApostrophes(text));
+  return m ? { index: m.index, length: m[0].length } : null;
+}

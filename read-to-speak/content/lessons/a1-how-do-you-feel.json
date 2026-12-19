@@ -1,0 +1,90 @@
+{
+  "id": "a1-how-do-you-feel",
+  "level": "A1",
+  "book": 1,
+  "order": 5,
+  "title": "How Do You Feel?",
+  "titleAr": "كيف تشعر؟",
+  "text": "It is Sunday morning. Faisal is at work, but he doesn't feel well.\n\nHis colleague, Huda, looks at him. \"Are you OK, Faisal? You look tired.\"\n\"I am tired,\" he says. \"I didn't sleep well last night. And I have a headache.\"\n\"Do you feel sick?\"\n\"A little. My head hurts, and I'm cold.\"\n\"Drink some water and eat something,\" says Huda. \"Maybe you need to go home.\"\n\nFaisal talks to his manager. \"Go home,\" says the manager. \"Feel better!\"\n\nAt home, Faisal takes some medicine and sleeps for four hours. In the evening, he feels much better. He calls Huda. \"Thank you! My headache is gone, and I feel better now. See you tomorrow!\"",
+  "words": [
+    {
+      "word": "feel",
+      "forms": [
+        "feels",
+        "felt",
+        "feeling"
+      ],
+      "meaningAr": "يشعر",
+      "example": "I feel happy today."
+    },
+    {
+      "word": "tired",
+      "forms": [],
+      "meaningAr": "متعب",
+      "example": "I am tired after work."
+    },
+    {
+      "word": "sick",
+      "forms": [],
+      "meaningAr": "مريض",
+      "example": "My son is sick today."
+    },
+    {
+      "word": "headache",
+      "forms": [
+        "headaches"
+      ],
+      "meaningAr": "صداع",
+      "example": "I have a headache."
+    },
+    {
+      "word": "better",
+      "forms": [],
+      "meaningAr": "أفضل؛ أحسن",
+      "example": "I feel better now."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What day is it?",
+      "options": [
+        "Friday",
+        "Sunday",
+        "Monday"
+      ],
+      "answer": "Sunday"
+    },
+    {
+      "question": "Why is Faisal tired?",
+      "options": [
+        "He worked late",
+        "He didn't sleep well",
+        "He played football"
+      ],
+      "answer": "He didn't sleep well"
+    },
+    {
+      "question": "What does the manager say?",
+      "options": [
+        "Go home",
+        "Drink coffee",
+        "Work hard"
+      ],
+      "answer": "Go home"
+    },
+    {
+      "question": "How does Faisal feel in the evening?",
+      "options": [
+        "Much better",
+        "Very sick",
+        "Tired"
+      ],
+      "answer": "Much better"
+    }
+  ],
+  "prompts": [
+    "How do you feel today? Are you tired?",
+    "What do you do when you have a headache?",
+    "What do you do to feel better when you are sick?"
+  ]
+}

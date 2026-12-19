@@ -1,0 +1,96 @@
+{
+  "id": "a1-at-the-market",
+  "level": "A1",
+  "book": 2,
+  "order": 7,
+  "title": "At the Market",
+  "titleAr": "في السوق",
+  "text": "Every Saturday morning, Umm Khalid goes to the vegetable market in the old part of town. The market is busy, noisy and colorful.\n\nThe sellers shout, \"Fresh tomatoes! Cheap potatoes!\" Umm Khalid walks slowly and looks at everything. She always buys from Abu Saad. He sells the best vegetables, and his prices are good.\n\n\"Good morning, Abu Saad! Do you have any good tomatoes today?\"\n\"Of course! These tomatoes are from my farm. Eight riyals a kilo.\"\n\"Two kilos, please. And some potatoes, cucumbers and onions.\"\n\"Do you want any carrots? They are very fresh.\"\n\"No, thank you. I have some carrots at home.\"\n\nAbu Saad puts the vegetables in a bag. Umm Khalid pays fifty riyals. With these vegetables, she can cook for her family all week.",
+  "words": [
+    {
+      "word": "market",
+      "forms": [
+        "markets"
+      ],
+      "meaningAr": "سوق",
+      "example": "The market is open on Saturday."
+    },
+    {
+      "word": "vegetable",
+      "forms": [
+        "vegetables"
+      ],
+      "meaningAr": "خضار؛ خضروات",
+      "example": "I eat vegetables every day."
+    },
+    {
+      "word": "tomato",
+      "forms": [
+        "tomatoes"
+      ],
+      "meaningAr": "طماطم",
+      "example": "I need two kilos of tomatoes."
+    },
+    {
+      "word": "potato",
+      "forms": [
+        "potatoes"
+      ],
+      "meaningAr": "بطاطس",
+      "example": "My children love potatoes."
+    },
+    {
+      "word": "sell",
+      "forms": [
+        "sells",
+        "sold",
+        "selling"
+      ],
+      "meaningAr": "يبيع",
+      "example": "This shop sells fresh bread."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "When does Umm Khalid go to the market?",
+      "options": [
+        "Every Friday evening",
+        "Every Saturday morning",
+        "Every day"
+      ],
+      "answer": "Every Saturday morning"
+    },
+    {
+      "question": "Why does she buy from Abu Saad?",
+      "options": [
+        "He is her brother",
+        "He sells the best vegetables",
+        "He is very cheap"
+      ],
+      "answer": "He sells the best vegetables"
+    },
+    {
+      "question": "How much are the tomatoes?",
+      "options": [
+        "Two riyals a kilo",
+        "Eight riyals a kilo",
+        "Fifty riyals a kilo"
+      ],
+      "answer": "Eight riyals a kilo"
+    },
+    {
+      "question": "Why doesn't she buy carrots?",
+      "options": [
+        "They are expensive",
+        "She has some at home",
+        "They are not fresh"
+      ],
+      "answer": "She has some at home"
+    }
+  ],
+  "prompts": [
+    "Where do you buy vegetables? At a market or a supermarket?",
+    "What vegetables do you like? What vegetables don't you like?",
+    "Imagine you are at a market. Ask the seller for some tomatoes and potatoes."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "pre-a1-food-i-like",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 8,
+  "title": "Food I Like",
+  "titleAr": "طعام أحبّه",
+  "text": "My name is Hassan. I like food!\n\nFor breakfast, I like bread with cheese and tea. For lunch, I like rice and chicken. Rice and chicken is my favorite meal. My mother cooks it every Friday.\n\nI like fruit. I like apples and bananas, but I don't like oranges. I don't like fish.\n\nI drink water every day. I drink six or seven glasses of water. Water is good for you.\n\nWhat food do you like? What food don't you like?",
+  "words": [
+    {
+      "word": "rice",
+      "forms": [],
+      "meaningAr": "أرز",
+      "example": "I eat rice every day."
+    },
+    {
+      "word": "bread",
+      "forms": [],
+      "meaningAr": "خبز",
+      "example": "I like bread with cheese."
+    },
+    {
+      "word": "chicken",
+      "forms": [],
+      "meaningAr": "دجاج",
+      "example": "Chicken is my favorite food."
+    },
+    {
+      "word": "fruit",
+      "forms": [
+        "fruits"
+      ],
+      "meaningAr": "فاكهة",
+      "example": "I eat fruit after lunch."
+    },
+    {
+      "word": "water",
+      "forms": [],
+      "meaningAr": "ماء",
+      "example": "I drink water in the morning."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does Hassan like for lunch?",
+      "options": [
+        "Bread and cheese",
+        "Rice and chicken",
+        "Fish"
+      ],
+      "answer": "Rice and chicken"
+    },
+    {
+      "question": "Who cooks his favorite meal?",
+      "options": [
+        "His mother",
+        "His father",
+        "Hassan"
+      ],
+      "answer": "His mother"
+    },
+    {
+      "question": "What fruit doesn't he like?",
+      "options": [
+        "Apples",
+        "Bananas",
+        "Oranges"
+      ],
+      "answer": "Oranges"
+    },
+    {
+      "question": "How many glasses of water does he drink every day?",
+      "options": [
+        "Two or three",
+        "Six or seven",
+        "Ten"
+      ],
+      "answer": "Six or seven"
+    }
+  ],
+  "prompts": [
+    "What do you like for breakfast?",
+    "Do you like rice and chicken? What is your favorite meal?",
+    "What fruit do you like? What food don't you like?"
+  ]
+}

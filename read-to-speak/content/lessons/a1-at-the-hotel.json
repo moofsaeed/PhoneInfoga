@@ -1,0 +1,92 @@
+{
+  "id": "a1-at-the-hotel",
+  "level": "A1",
+  "book": 2,
+  "order": 3,
+  "title": "At the Hotel",
+  "titleAr": "في الفندق",
+  "text": "Sara and her husband arrive at a hotel in Abha. They go to reception.\n\n\"Good evening. We have a room for three nights. Our name is Al-Qahtani.\"\n\"Welcome!\" says the man at the desk. \"Yes, a double room. Your room is on the sixth floor, room 612. Here is your key card.\"\n\"Thank you. Is there a lift?\"\n\"Yes, the lift is over there, on the left. Breakfast is from six to ten on the first floor.\"\n\nThe room is nice and clean, with a big window. They can see the green mountains.\n\nBut there is a problem: there are no towels in the bathroom. Sara calls reception. \"Excuse me, there are no towels in room 612.\"\n\"I'm sorry! We can bring two towels in five minutes.\"\n\nFive minutes later, a man brings the towels. Everything is perfect now.",
+  "words": [
+    {
+      "word": "hotel",
+      "forms": [
+        "hotels"
+      ],
+      "meaningAr": "فندق",
+      "example": "Our hotel is near the sea."
+    },
+    {
+      "word": "reception",
+      "forms": [],
+      "meaningAr": "مكتب الاستقبال",
+      "example": "Ask at reception, please."
+    },
+    {
+      "word": "floor",
+      "forms": [
+        "floors"
+      ],
+      "meaningAr": "طابق",
+      "example": "My office is on the third floor."
+    },
+    {
+      "word": "lift",
+      "forms": [
+        "lifts"
+      ],
+      "meaningAr": "مصعد",
+      "example": "The lift is not working."
+    },
+    {
+      "word": "towel",
+      "forms": [
+        "towels"
+      ],
+      "meaningAr": "منشفة",
+      "example": "Can I have a clean towel?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How many nights are they staying?",
+      "options": [
+        "Two",
+        "Three",
+        "Six"
+      ],
+      "answer": "Three"
+    },
+    {
+      "question": "What floor is their room on?",
+      "options": [
+        "The first",
+        "The sixth",
+        "The twelfth"
+      ],
+      "answer": "The sixth"
+    },
+    {
+      "question": "What can they see from the window?",
+      "options": [
+        "The sea",
+        "The mountains",
+        "The city"
+      ],
+      "answer": "The mountains"
+    },
+    {
+      "question": "What is the problem?",
+      "options": [
+        "The room is dirty",
+        "There are no towels",
+        "There is no lift"
+      ],
+      "answer": "There are no towels"
+    }
+  ],
+  "prompts": [
+    "Do you like staying in hotels? Which hotel do you remember?",
+    "Imagine you are at reception. Ask for a room and a towel.",
+    "Do you like a room on a high floor or a low floor? Why?"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "pre-a1-my-clothes",
+  "level": "Pre-A1",
+  "book": 1,
+  "order": 9,
+  "title": "My Clothes",
+  "titleAr": "ملابسي",
+  "text": "Ahmed works in a bank. At work, he wears a white shirt, a black jacket and black shoes. At home, he wears a thobe. A thobe is long and white.\n\nHis wife, Sara, is a teacher. At school, she wears a long blue dress and a black abaya. At home, she wears a T-shirt and jeans.\n\nIn winter, Ahmed and Sara wear warm jackets. In summer, they wear light clothes.\n\nWhat do you wear at work? What do you wear at home?",
+  "words": [
+    {
+      "word": "shirt",
+      "forms": [
+        "shirts"
+      ],
+      "meaningAr": "قميص",
+      "example": "I wear a blue shirt to work."
+    },
+    {
+      "word": "shoe",
+      "forms": [
+        "shoes"
+      ],
+      "meaningAr": "حذاء",
+      "example": "My shoes are new."
+    },
+    {
+      "word": "dress",
+      "forms": [
+        "dresses"
+      ],
+      "meaningAr": "فستان",
+      "example": "She has a red dress."
+    },
+    {
+      "word": "jacket",
+      "forms": [
+        "jackets"
+      ],
+      "meaningAr": "سترة؛ جاكيت",
+      "example": "Take your jacket. It is cold."
+    },
+    {
+      "word": "wear",
+      "forms": [
+        "wears",
+        "wore",
+        "wearing"
+      ],
+      "meaningAr": "يرتدي؛ يلبس",
+      "example": "I wear a thobe on Friday."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where does Ahmed work?",
+      "options": [
+        "In a bank",
+        "In a school",
+        "In a hospital"
+      ],
+      "answer": "In a bank"
+    },
+    {
+      "question": "What color is his jacket at work?",
+      "options": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "answer": "Black"
+    },
+    {
+      "question": "What does Sara wear at school?",
+      "options": [
+        "A T-shirt and jeans",
+        "A long blue dress and a black abaya",
+        "A white shirt"
+      ],
+      "answer": "A long blue dress and a black abaya"
+    },
+    {
+      "question": "When do they wear warm jackets?",
+      "options": [
+        "In summer",
+        "In winter",
+        "At work"
+      ],
+      "answer": "In winter"
+    }
+  ],
+  "prompts": [
+    "What are you wearing now?",
+    "What do you wear at work or at school?",
+    "What color are your shoes today?"
+  ]
+}

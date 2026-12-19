@@ -10,10 +10,12 @@ import { isTestMode, paymentsEnabled } from "@/lib/payments/server";
 
 export const metadata: Metadata = {
   title: "الخطط والأسعار",
-  description: "ابدأ مجانًا بالدرس الأول من كل مستوى. اشترِ مستوى كاملًا (كتابين) أو السلسلة كلها (12 كتابًا).",
+  description: "ابدأ مجانًا بالدرس الأول من كل مستوى. اشترِ مستوى كاملًا (كتابين) أو السلسلة كلها (16 كتابًا).",
 };
 
 const LEVEL_NOTES: Record<(typeof LEVELS)[number], string> = {
+  "Pre-A1": "أول الكلمات والجمل لمن يبدأ من الصفر",
+  A1: "التعريف بالنفس والمواقف البسيطة",
   A2: "أساسيات الحديث اليومي",
   B1: "مواقف الحياة والعمل",
   "B1+": "تعبير أطول وأوضح",
@@ -93,7 +95,7 @@ export default function PricingPage() {
           <h2 id="free" className="text-xl font-bold">
             مجانية
           </h2>
-          <p className="flex-1 text-muted">الدرس الأول من كل مستوى من المستويات الستة، بكل خطواته.</p>
+          <p className="flex-1 text-muted">الدرس الأول من كل مستوى من المستويات الثمانية، بكل خطواته.</p>
           <p className="font-display text-2xl font-bold">0 ر.س</p>
           <Link href="/lessons" className="btn btn-secondary w-full">
             ابدأ الآن
@@ -103,7 +105,7 @@ export default function PricingPage() {
           <h2 id="series" className="text-xl font-bold">
             السلسلة كاملة
           </h2>
-          <p className="flex-1 text-muted">كل المستويات الستة من A2 إلى C1، أي اثنا عشر كتابًا بكل دروسها، وكل كتاب بنسخة للطباعة.</p>
+          <p className="flex-1 text-muted">كل المستويات الثمانية من التمهيدي إلى C1، أي ستة عشر كتابًا بكل دروسها، وكل كتاب بنسخة للطباعة.</p>
           <Price product="series" />
           <Buy product="series" label="اشترِ السلسلة" primary />
         </section>
