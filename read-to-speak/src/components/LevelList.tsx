@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { BookTestChip } from "@/components/booktest/BookTest";
 import { BookStatus, LessonStatus } from "@/components/LessonStatus";
 import { SuggestedLevelChip } from "@/components/placement/PlacementTest";
 import { Icon } from "@/components/ui/Icon";
 import { LEVEL_NAMES } from "@/lib/level-names";
 import { LEVELS, type Lesson } from "@/lib/lesson-schema";
 import { accessControlEnabled, isFreeLesson } from "@/lib/access";
+import { testHref } from "@/lib/book-test/links";
 
 export { LEVEL_NAMES };
 
@@ -74,6 +76,18 @@ export function LevelList({ lessons }: { lessons: Lesson[] }) {
                             </Link>
                           </li>
                         ))}
+                        <li>
+                          <Link
+                            href={testHref(level, book)}
+                            className="flex min-h-11 items-center justify-between gap-3 rounded-xl border border-dashed border-accent/60 bg-accent-soft/40 px-3 py-2 hover:border-accent"
+                          >
+                            <span className="flex items-center gap-2 font-semibold">
+                              <Icon name="trophy" className="h-5 w-5 shrink-0 text-accent" />
+                              اختبار نهاية الكتاب
+                            </span>
+                            <BookTestChip level={level} book={book} />
+                          </Link>
+                        </li>
                       </ul>
                     </details>
                   )}

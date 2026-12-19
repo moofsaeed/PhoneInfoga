@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRef } from "react";
 import { Icon } from "@/components/ui/Icon";
 import { useLessonProgress } from "@/hooks/use-progress";
+import { bookName, testHref } from "@/lib/book-test/links";
 import type { Lesson, LessonSummary } from "@/lib/lesson-schema";
 import { METHOD } from "@/lib/method";
 import { STEP_IDS, lessonStats } from "@/lib/progress/store";
@@ -29,6 +30,7 @@ export function LessonPlayer({ lesson, next, chatOpening, preview = false }: Pro
   const p = useLessonProgress(lesson.id);
   const { progress } = p;
   const stats = lessonStats(progress, lesson.words.length);
+  const lastOfBook = !next || next.level !== lesson.level || next.book !== lesson.book;
   const current = progress.currentStep;
   const step = METHOD[current];
   const stepDone = !!progress.steps[step.id];
@@ -120,14 +122,25 @@ export function LessonPlayer({ lesson, next, chatOpening, preview = false }: Pro
                 ? `ملأت ${stats.squares} من ${stats.totalSquares} مربعات. تحدّث أكثر مع شريك الدراسة لتملأ الباقي، فكل كلمة تحتاج أن تقولها.`
                 : "استخدمت كل الكلمات الجديدة في كلامك. هذا هو الهدف بالضبط."}
             </p>
-            <div className="mt-4">
+            {lastOfBook && (
+              <p className="mt-3 rounded-2xl bg-accent-soft p-3">
+                هذا آخر درس في {bookName(lesson.book)}. اختبر نفسك في كل ما تعلّمته فيه قبل أن تنتقل.
+              </p>
+            )}
+            <div className="mt-4 flex flex-wrap gap-3">
+              {lastOfBook && !preview && (
+                <Link href={testHref(lesson.level, lesson.book)} className="btn btn-primary">
+                  <Icon name="trophy" />
+                  اختبار نهاية الكتاب
+                </Link>
+              )}
               {next ? (
-                <Link href={`/lesson/${next.id}`} className="btn btn-primary">
+                <Link href={`/lesson/${next.id}`} className={lastOfBook && !preview ? "btn btn-secondary" : "btn btn-primary"}>
                   الدرس التالي: {next.titleAr}
                   <Icon name="next" />
                 </Link>
               ) : (
-                <Link href="/lessons" className="btn btn-primary">
+                <Link href="/lessons" className={lastOfBook && !preview ? "btn btn-secondary" : "btn btn-primary"}>
                   عُد إلى قائمة الدروس
                   <Icon name="next" />
                 </Link>

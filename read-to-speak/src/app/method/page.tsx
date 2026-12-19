@@ -60,6 +60,30 @@ const SOURCES = [
   "Alderson, J. C. (2005). Diagnosing Foreign Language Proficiency: The Interface between Learning and Assessment. Continuum.",
   "Ross, S. (1998). Self-assessment in second language testing: A meta-analysis. Language Testing, 15(1), 1–20.",
   "Luecht, R. M., & Nungester, R. J. (1998). Some practical examples of computer-adaptive sequential testing. Journal of Educational Measurement, 35(3), 229–249.",
+  "Hughes, A. (2003). Testing for Language Teachers (2nd ed.). Cambridge University Press.",
+  "Nation, I. S. P. (2013). Learning Vocabulary in Another Language (2nd ed.). Cambridge University Press.",
+  "Laufer, B., & Goldstein, Z. (2004). Testing vocabulary knowledge: Size, strength, and computer adaptiveness. Language Learning, 54(3), 399–436.",
+  "Butler, A. C., & Roediger, H. L. (2008). Feedback enhances the positive effects and reduces the negative effects of multiple-choice testing. Memory & Cognition, 36(3), 604–616.",
+  "Guskey, T. R. (2007). Closing achievement gaps: Revisiting Benjamin S. Bloom's \"Learning for Mastery\". Journal of Advanced Academics, 19(1), 8–31.",
+];
+
+const BOOK_TESTS = [
+  {
+    title: "يقيس ما دُرِّس فعلًا",
+    body: "اختبار تحصيلي: كل أسئلته من كلمات الكتاب وأمثلته ونصوصه، ولكل درس سؤال واحد على الأقل. لذلك يقيس ما تعلّمته في هذا الكتاب، لا مستواك العام.",
+  },
+  {
+    title: "من التعرّف إلى التذكّر",
+    body: "يبدأ بمعنى الكلمة، ثم الكلمة في جملتها، ثم سماعها، ثم كتابتها من معناها العربي، وهي أصعب درجة في معرفة الكلمة. ويختم بأسئلة فهم من نصوص الكتاب.",
+  },
+  {
+    title: "الاختبار نفسه يقوّي الذاكرة",
+    body: "استرجاع الكلمات من الذاكرة يثبّتها أكثر من إعادة قراءتها. بعد الاختبار ترى الإجابة الصحيحة لكل خطأ، فهذا ما يجعل الاختبار يعلّم.",
+  },
+  {
+    title: "راجع ثم أعد المحاولة",
+    body: "النجاح من ٧٠٪. إن لم تصل إليه، يقترح الاختبار الدروس التي أخطأت فيها لتراجعها، ثم تعيد بأسئلة جديدة. هذا أسلوب «التعلّم حتى الإتقان».",
+  },
 ];
 
 const PLACEMENT = [
@@ -144,6 +168,21 @@ export default function MethodPage() {
         </div>
         <ul className="mt-6 grid gap-3 sm:grid-cols-2">
           {PLACEMENT.map((p) => (
+            <li key={p.title} className="card p-5">
+              <h3 className="text-lg font-bold">{p.title}</h3>
+              <p className="mt-2 text-muted">{p.body}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section id="book-tests" aria-labelledby="book-tests-title" className="scroll-mt-24">
+        <h2 id="book-tests-title" className="text-2xl font-bold sm:text-3xl">
+          اختبار نهاية كل كتاب
+        </h2>
+        <p className="mt-2 text-muted">في آخر كل كتاب (16 كتابًا من التمهيدي حتى C1) اختبار من ٢٠ سؤالًا يقيس ما تذكّرته من دروسه العشرة.</p>
+        <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+          {BOOK_TESTS.map((p) => (
             <li key={p.title} className="card p-5">
               <h3 className="text-lg font-bold">{p.title}</h3>
               <p className="mt-2 text-muted">{p.body}</p>

@@ -7,24 +7,14 @@ import { Icon } from "@/components/ui/Icon";
 import { SpeakButton } from "@/components/ui/SpeakButton";
 import { recordReview, useHydrated, usePracticeStats } from "@/hooks/use-progress";
 import { XP, type DueWord } from "@/lib/progress/practice";
+import { answerMatches } from "@/lib/words";
+
+export { answerMatches };
 
 export type ReviewWord = { word: string; forms: string[]; meaningAr: string; example: string };
 export type ReviewLessons = Record<string, { level: string; titleAr: string; words: ReviewWord[] }>;
 
 type Card = DueWord & { info: ReviewWord; level: string; lessonTitle: string };
-
-const normalize = (s: string) =>
-  s
-    .toLowerCase()
-    .replace(/[^a-z' -]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-
-/** True when the answer contains the word or one of its forms as a whole word. */
-export function answerMatches(answer: string, info: Pick<ReviewWord, "word" | "forms">): boolean {
-  const said = ` ${normalize(answer)} `;
-  return [info.word, ...info.forms].some((f) => f && said.includes(` ${normalize(f)} `));
-}
 
 /**
  * Spaced retrieval: the learner sees the Arabic meaning, recalls the English word (typed or said),
