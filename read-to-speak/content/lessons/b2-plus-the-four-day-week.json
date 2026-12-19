@@ -50,17 +50,17 @@
     {
       "question": "What did Sharjah introduce in 2022?",
       "options": [
-        "A six-day week",
-        "A four-day week for government employees",
-        "Longer working hours"
+        "A six-day week for private companies",
+        "Longer working hours in the summer",
+        "A four-day week for government employees"
       ],
       "answer": "A four-day week for government employees"
     },
     {
       "question": "What was the condition of the UK pilot?",
       "options": [
-        "Workers had to accept lower pay",
         "Workers had to maintain their output",
+        "Workers had to accept lower pay",
         "Only managers could take part"
       ],
       "answer": "Workers had to maintain their output"
@@ -68,18 +68,18 @@
     {
       "question": "Why are some economists skeptical?",
       "options": [
-        "The trials were too long",
-        "Companies in the trials chose to participate and may be especially suited",
-        "Productivity fell everywhere"
+        "The trials lasted far too long",
+        "The companies chose to take part",
+        "Productivity fell in every company"
       ],
-      "answer": "Companies in the trials chose to participate and may be especially suited"
+      "answer": "The companies chose to take part"
     },
     {
       "question": "What risk does the text mention?",
       "options": [
-        "People will be bored",
-        "The same workload may be squeezed into fewer days",
-        "Companies will close"
+        "People will be bored on their extra day off",
+        "Many companies will close within a year",
+        "The same workload may be squeezed into fewer days"
       ],
       "answer": "The same workload may be squeezed into fewer days"
     }

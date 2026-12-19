@@ -51,18 +51,18 @@
     {
       "question": "How much sleep do many people in the Gulf get, according to surveys?",
       "options": [
+        "Less than six hours",
         "More than nine hours",
-        "Seven to eight hours",
-        "Less than six hours"
+        "Seven to eight hours"
       ],
       "answer": "Less than six hours"
     },
     {
       "question": "How long can caffeine stay in your body?",
       "options": [
-        "One hour",
+        "About one hour",
         "Up to eight hours",
-        "Two days"
+        "Up to two days"
       ],
       "answer": "Up to eight hours"
     },
@@ -70,17 +70,17 @@
       "question": "What happens if you nap for more than an hour?",
       "options": [
         "You feel much better",
-        "You often wake up feeling worse",
-        "You need less sleep at night"
+        "You need less sleep at night",
+        "You often wake up feeling worse"
       ],
       "answer": "You often wake up feeling worse"
     },
     {
       "question": "Why should you put your phone in another room?",
       "options": [
-        "To save the battery",
         "Its light and alerts disturb your sleep",
-        "So you don't miss calls"
+        "To save the phone's battery",
+        "So you don't miss calls at night"
       ],
       "answer": "Its light and alerts disturb your sleep"
     }

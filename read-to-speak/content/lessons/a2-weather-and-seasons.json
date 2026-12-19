@@ -58,16 +58,16 @@
       "question": "What was the temperature when he arrived in Manchester?",
       "options": [
         "Minus 3 degrees",
-        "3 degrees",
-        "13 degrees"
+        "13 degrees",
+        "3 degrees"
       ],
       "answer": "3 degrees"
     },
     {
       "question": "What does Bader say about rain in Jeddah?",
       "options": [
-        "It rains every week",
         "It is a big event",
+        "It rains every week",
         "It is normal"
       ],
       "answer": "It is a big event"

@@ -52,8 +52,8 @@
     {
       "question": "When is Dana's birthday?",
       "options": [
-        "The fifth of March",
         "The fifteenth of March",
+        "The fifth of March",
         "The second of November"
       ],
       "answer": "The fifteenth of March"
@@ -71,16 +71,16 @@
       "question": "What do the children make?",
       "options": [
         "A cake",
-        "A card",
-        "Dinner"
+        "Dinner",
+        "A card"
       ],
       "answer": "A card"
     },
     {
       "question": "When is Ali's birthday?",
       "options": [
-        "The tenth of September",
         "The second of November",
+        "The tenth of September",
         "The fifteenth of March"
       ],
       "answer": "The second of November"

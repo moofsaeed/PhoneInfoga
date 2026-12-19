@@ -58,9 +58,9 @@
     {
       "question": "What was wrong with the laptop?",
       "options": [
-        "The keyboard was broken",
+        "The keyboard was broken, and it was slow",
         "The screen flickered, and the battery was weak",
-        "It was the wrong color"
+        "It was the wrong model and color"
       ],
       "answer": "The screen flickered, and the battery was weak"
     },
@@ -68,17 +68,17 @@
       "question": "What was the father's advice?",
       "options": [
         "Ask for your money back",
-        "Be polite but firm",
-        "Write a bad review online"
+        "Write a bad review online",
+        "Be polite but firm"
       ],
       "answer": "Be polite but firm"
     },
     {
       "question": "What did the assistant offer first?",
       "options": [
-        "A new laptop",
-        "A full refund",
-        "To send it for repair"
+        "To send it for repair",
+        "A new laptop at once",
+        "A full refund at once"
       ],
       "answer": "To send it for repair"
     },

@@ -47,16 +47,16 @@
       "question": "What floor is the writer's flat on?",
       "options": [
         "The second",
-        "The fourth",
-        "The fifth"
+        "The fifth",
+        "The fourth"
       ],
       "answer": "The fourth"
     },
     {
       "question": "What does Mr. Saeed give the children?",
       "options": [
-        "Books",
         "Sweets",
+        "Books",
         "Money"
       ],
       "answer": "Sweets"
@@ -65,8 +65,8 @@
       "question": "Who lives upstairs?",
       "options": [
         "An old man",
-        "A student from Egypt",
-        "A young family"
+        "A young family",
+        "A student from Egypt"
       ],
       "answer": "A young family"
     },
@@ -74,8 +74,8 @@
       "question": "What does Karim study?",
       "options": [
         "Music",
-        "Medicine",
-        "English"
+        "English",
+        "Medicine"
       ],
       "answer": "Medicine"
     }

@@ -50,8 +50,8 @@
     {
       "question": "What is Sara's job?",
       "options": [
-        "A doctor",
         "A teacher",
+        "A doctor",
         "A driver"
       ],
       "answer": "A teacher"
@@ -60,17 +60,17 @@
       "question": "Where is Omar from?",
       "options": [
         "Riyadh",
-        "Cairo",
-        "Jeddah"
+        "Jeddah",
+        "Cairo"
       ],
       "answer": "Jeddah"
     },
     {
       "question": "Who is Sara's new friend?",
       "options": [
-        "Lina",
         "Omar",
-        "Mona"
+        "Mona",
+        "Lina"
       ],
       "answer": "Lina"
     },

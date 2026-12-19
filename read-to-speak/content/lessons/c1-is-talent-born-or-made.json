@@ -53,38 +53,38 @@
     {
       "question": "What did Anders Ericsson's studies indicate?",
       "options": [
-        "Talent is purely genetic",
-        "Top performers had accumulated more hours of deliberate practice",
-        "Practice doesn't matter"
+        "Talent was decided purely by genes",
+        "Practice made no real difference",
+        "Top performers had practiced much more"
       ],
-      "answer": "Top performers had accumulated more hours of deliberate practice"
+      "answer": "Top performers had practiced much more"
     },
     {
       "question": "What did a widely cited meta-analysis find?",
       "options": [
-        "Practice explains everything",
-        "Deliberate practice accounted for only a modest proportion of variation",
-        "Twins have identical skills"
+        "Practice explained only part of the differences",
+        "Practice explained almost all differences",
+        "Twins always developed identical skills"
       ],
-      "answer": "Deliberate practice accounted for only a modest proportion of variation"
+      "answer": "Practice explained only part of the differences"
     },
     {
       "question": "What point does the text make about Mozart?",
       "options": [
-        "He never practiced",
-        "He was trained intensively by his father from early childhood",
-        "He was not talented"
+        "He never needed to practice his music at all",
+        "His father trained him hard from early childhood",
+        "He was not especially talented as a child"
       ],
-      "answer": "He was trained intensively by his father from early childhood"
+      "answer": "His father trained him hard from early childhood"
     },
     {
       "question": "What position does the writer consider most defensible?",
       "options": [
-        "Talent is fixed at birth",
-        "An interactionist view: ability and practice complement each other",
-        "Practice alone creates experts"
+        "Talent is completely fixed at birth",
+        "Practice alone creates experts",
+        "Ability and practice work together"
       ],
-      "answer": "An interactionist view: ability and practice complement each other"
+      "answer": "Ability and practice work together"
     }
   ],
   "prompts": [

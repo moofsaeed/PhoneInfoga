@@ -53,38 +53,38 @@
     {
       "question": "Who helped popularize the term \"carbon footprint,\" according to the text?",
       "options": [
-        "A university",
         "An advertising campaign by the oil company BP",
-        "The United Nations"
+        "A research team at a British university",
+        "A climate report by the United Nations"
       ],
       "answer": "An advertising campaign by the oil company BP"
     },
     {
       "question": "What argument supports individual action?",
       "options": [
-        "Individuals cause all emissions",
-        "Household consumption drives demand, and changes can influence markets and norms",
-        "Governments do nothing"
+        "Individuals cause all of the world's emissions",
+        "Household consumption drives demand for energy",
+        "Governments have done nothing about it"
       ],
-      "answer": "Household consumption drives demand, and changes can influence markets and norms"
+      "answer": "Household consumption drives demand for energy"
     },
     {
       "question": "What do critics say about paying to offset a flight?",
       "options": [
-        "It solves the problem",
-        "It may ease consciences without significantly reducing emissions",
-        "It is too expensive"
+        "It completely solves the problem of flying",
+        "It is far too expensive for most travelers",
+        "It may ease consciences without cutting emissions"
       ],
-      "answer": "It may ease consciences without significantly reducing emissions"
+      "answer": "It may ease consciences without cutting emissions"
     },
     {
       "question": "What is the writer's conclusion?",
       "options": [
-        "Only governments are responsible",
-        "Responsibility is shared but not equal; the powerful bear the greatest obligation",
-        "Only individuals are responsible"
+        "It is shared, but the powerful bear the most",
+        "Only governments are responsible for it",
+        "Only individuals are responsible for it"
       ],
-      "answer": "Responsibility is shared but not equal; the powerful bear the greatest obligation"
+      "answer": "It is shared, but the powerful bear the most"
     }
   ],
   "prompts": [

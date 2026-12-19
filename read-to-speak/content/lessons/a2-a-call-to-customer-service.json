@@ -68,17 +68,17 @@
       "question": "How long did she wait before someone answered?",
       "options": [
         "Five minutes",
-        "Fifteen minutes",
-        "One hour"
+        "One hour",
+        "Fifteen minutes"
       ],
       "answer": "Fifteen minutes"
     },
     {
       "question": "Where is the serial number?",
       "options": [
-        "On the receipt",
         "On the back of the machine",
-        "In the box"
+        "On the front of the receipt",
+        "Inside the box it came in"
       ],
       "answer": "On the back of the machine"
     },

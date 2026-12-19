@@ -53,18 +53,18 @@
     {
       "question": "Who cooks his favorite meal?",
       "options": [
-        "His mother",
         "His father",
-        "Hassan"
+        "Hassan",
+        "His mother"
       ],
       "answer": "His mother"
     },
     {
       "question": "What fruit doesn't he like?",
       "options": [
+        "Oranges",
         "Apples",
-        "Bananas",
-        "Oranges"
+        "Bananas"
       ],
       "answer": "Oranges"
     },

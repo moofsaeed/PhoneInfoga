@@ -60,16 +60,16 @@
       "question": "How many fingers do we have?",
       "options": [
         "Five",
-        "Ten",
-        "Twenty"
+        "Twenty",
+        "Ten"
       ],
       "answer": "Ten"
     },
     {
       "question": "What is the little girl's hair like?",
       "options": [
-        "Short and black",
         "Long and black",
+        "Short and black",
         "Long and red"
       ],
       "answer": "Long and black"
@@ -77,9 +77,9 @@
     {
       "question": "Do the children like Dr. Ali?",
       "options": [
-        "Yes, they do",
         "No, they don't",
-        "They are sad"
+        "Yes, they do",
+        "We don't know"
       ],
       "answer": "Yes, they do"
     }

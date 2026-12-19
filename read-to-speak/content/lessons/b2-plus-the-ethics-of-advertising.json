@@ -61,36 +61,36 @@
     {
       "question": "When do ethical concerns about advertising arise, according to the text?",
       "options": [
-        "When ads are too expensive",
-        "When ads target people less able to recognize the techniques",
-        "When ads use music"
+        "When ads cost too much money to produce",
+        "When ads target people less able to spot them",
+        "When ads use loud music and bright colors"
       ],
-      "answer": "When ads target people less able to recognize the techniques"
+      "answer": "When ads target people less able to spot them"
     },
     {
       "question": "Why are children a particular concern?",
       "options": [
-        "They have money to spend",
-        "Young children cannot reliably distinguish ads from normal content",
-        "They watch too much TV"
+        "They have more money to spend than adults",
+        "They watch too much television every day",
+        "They can't reliably tell ads from normal content"
       ],
-      "answer": "Young children cannot reliably distinguish ads from normal content"
+      "answer": "They can't reliably tell ads from normal content"
     },
     {
       "question": "What can algorithms detect, according to the text?",
       "options": [
-        "Only people's ages",
         "Emotional states such as loneliness or anxiety",
-        "People's passwords"
+        "Only people's exact ages and genders",
+        "People's passwords and their bank details"
       ],
       "answer": "Emotional states such as loneliness or anxiety"
     },
     {
       "question": "What is expected of paid posts in the UAE?",
       "options": [
-        "They must be in Arabic",
+        "They must be written in Arabic",
         "They should be labeled as advertising",
-        "They are banned"
+        "They are banned for all influencers"
       ],
       "answer": "They should be labeled as advertising"
     }

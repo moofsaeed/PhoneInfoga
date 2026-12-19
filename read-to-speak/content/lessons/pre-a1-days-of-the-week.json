@@ -48,17 +48,17 @@
     {
       "question": "How many days are in a week?",
       "options": [
+        "Seven",
         "Five",
-        "Six",
-        "Seven"
+        "Six"
       ],
       "answer": "Seven"
     },
     {
       "question": "What day is it today in the story?",
       "options": [
-        "Thursday",
         "Friday",
+        "Thursday",
         "Sunday"
       ],
       "answer": "Thursday"
@@ -67,17 +67,17 @@
       "question": "What does Khalid do on Saturday?",
       "options": [
         "He goes to work",
-        "He plays football",
-        "He goes to the mosque"
+        "He goes to the mosque",
+        "He plays football"
       ],
       "answer": "He plays football"
     },
     {
       "question": "Which day is busy for Khalid?",
       "options": [
+        "Sunday",
         "Friday",
-        "Saturday",
-        "Sunday"
+        "Saturday"
       ],
       "answer": "Sunday"
     }

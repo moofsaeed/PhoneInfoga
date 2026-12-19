@@ -50,26 +50,26 @@
     {
       "question": "What did the junior employee do that made things worse?",
       "options": [
-        "Apologized too quickly",
-        "Deleted critical comments and claimed the video was fake",
-        "Closed the restaurant"
+        "Apologized too quickly for the video",
+        "Deleted comments and called the video fake",
+        "Closed every branch for a whole week"
       ],
-      "answer": "Deleted critical comments and claimed the video was fake"
+      "answer": "Deleted comments and called the video fake"
     },
     {
       "question": "Who did the company appoint to speak for it?",
       "options": [
         "The junior employee",
-        "Its head of operations",
-        "An external lawyer"
+        "An external lawyer",
+        "Its head of operations"
       ],
       "answer": "Its head of operations"
     },
     {
       "question": "What did the inspection find?",
       "options": [
-        "The video was fake",
         "The branch had indeed had a pest problem",
+        "The video was fake",
         "The customer had brought the insect"
       ],
       "answer": "The branch had indeed had a pest problem"
@@ -77,9 +77,9 @@
     {
       "question": "According to the CEO, what was the real crisis?",
       "options": [
-        "The cockroach",
+        "The cockroach that appeared in the video",
         "The way they reacted in the first twelve hours",
-        "The loss of sales"
+        "The loss of sales in the following months"
       ],
       "answer": "The way they reacted in the first twelve hours"
     }

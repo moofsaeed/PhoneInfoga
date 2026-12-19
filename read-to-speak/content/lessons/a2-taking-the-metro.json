@@ -51,17 +51,17 @@
       "question": "Where did Ibrahim go by metro?",
       "options": [
         "To the airport",
-        "To the Dubai Mall",
-        "To his hotel"
+        "To his hotel",
+        "To the Dubai Mall"
       ],
       "answer": "To the Dubai Mall"
     },
     {
       "question": "Where did he buy his ticket?",
       "options": [
-        "On the train",
         "From a machine at the station",
-        "At his hotel"
+        "From a man on the train",
+        "At the front desk of his hotel"
       ],
       "answer": "From a machine at the station"
     },
@@ -78,8 +78,8 @@
       "question": "What mistake did Ibrahim make?",
       "options": [
         "He bought the wrong ticket",
-        "He got off at the wrong station",
-        "He lost his bag"
+        "He lost his bag",
+        "He got off at the wrong station"
       ],
       "answer": "He got off at the wrong station"
     }

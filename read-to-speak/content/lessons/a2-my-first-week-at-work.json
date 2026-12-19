@@ -50,9 +50,9 @@
     {
       "question": "What time did Huda arrive at the office on her first day?",
       "options": [
-        "At seven",
         "At seven thirty",
-        "At eight"
+        "At seven fifteen",
+        "At eight o'clock"
       ],
       "answer": "At seven thirty"
     },
@@ -68,18 +68,18 @@
     {
       "question": "What did the manager give Huda on Monday?",
       "options": [
-        "A cup of tea",
-        "A schedule for the week",
-        "A new computer"
+        "A new computer and a desk",
+        "A list of her colleagues",
+        "A schedule for the week"
       ],
       "answer": "A schedule for the week"
     },
     {
       "question": "How did Huda feel at the end of the week?",
       "options": [
-        "Still nervous",
-        "Tired and sad",
-        "Happy and not nervous"
+        "Happy and not nervous",
+        "Still nervous and worried",
+        "Tired and a little sad"
       ],
       "answer": "Happy and not nervous"
     }

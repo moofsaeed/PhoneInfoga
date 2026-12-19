@@ -52,16 +52,16 @@
       "question": "Where are the two friends from?",
       "options": [
         "From work",
-        "From school",
-        "From the gym"
+        "From the gym",
+        "From school"
       ],
       "answer": "From school"
     },
     {
       "question": "How tall is Fahad?",
       "options": [
-        "One meter sixty",
         "One meter ninety",
+        "One meter sixty",
         "Two meters"
       ],
       "answer": "One meter ninety"
@@ -78,9 +78,9 @@
     {
       "question": "Who does Fahad help?",
       "options": [
-        "His old neighbors",
-        "His teacher",
-        "His brother"
+        "His old teachers",
+        "His young brother",
+        "His old neighbors"
       ],
       "answer": "His old neighbors"
     }

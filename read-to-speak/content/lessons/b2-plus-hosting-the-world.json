@@ -56,38 +56,38 @@
     {
       "question": "How was the tournament widely praised, according to the text?",
       "options": [
-        "For its low cost",
-        "For its atmosphere, short travel distances and dramatic final",
-        "For its cold weather"
+        "For its atmosphere and short travel distances",
+        "For its low cost and simple stadiums",
+        "For its cool weather and empty roads"
       ],
-      "answer": "For its atmosphere, short travel distances and dramatic final"
+      "answer": "For its atmosphere and short travel distances"
     },
     {
       "question": "What did Qatar build or upgrade for the World Cup?",
       "options": [
-        "Only stadiums",
+        "Only stadiums and training grounds",
         "A metro, its airport, roads and hotels",
-        "A new capital city"
+        "A new capital city in the desert"
       ],
       "answer": "A metro, its airport, roads and hotels"
     },
     {
       "question": "What happened to some venues in Brazil and South Africa?",
       "options": [
-        "They were sold for profit",
-        "They were hardly used and must have cost more to maintain than they earned",
-        "They were moved to Qatar"
+        "They were sold to companies for profit",
+        "They were taken apart and moved to Qatar",
+        "They were hardly used after the event"
       ],
-      "answer": "They were hardly used and must have cost more to maintain than they earned"
+      "answer": "They were hardly used after the event"
     },
     {
       "question": "What was unusual about one of Qatar's stadiums?",
       "options": [
-        "It had no roof",
-        "It was built from shipping containers and designed to be dismantled",
-        "It was underground"
+        "It was built from shipping containers",
+        "It had no roof over any of the seats",
+        "It was built completely underground"
       ],
-      "answer": "It was built from shipping containers and designed to be dismantled"
+      "answer": "It was built from shipping containers"
     }
   ],
   "prompts": [

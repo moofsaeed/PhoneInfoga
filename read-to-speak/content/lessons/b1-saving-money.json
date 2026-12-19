@@ -53,36 +53,36 @@
     {
       "question": "How much credit card debt did they have last January?",
       "options": [
+        "18,000 riyals",
         "1,500 riyals",
-        "9,000 riyals",
-        "18,000 riyals"
+        "9,000 riyals"
       ],
       "answer": "18,000 riyals"
     },
     {
       "question": "How much will they save if they cook at home on weekdays?",
       "options": [
-        "900 riyals a month",
+        "About 900 riyals a month",
         "About 1,500 riyals a month",
-        "18,000 riyals a year"
+        "About 18,000 riyals a year"
       ],
       "answer": "About 1,500 riyals a month"
     },
     {
       "question": "How did Khalid find a bargain on a television?",
       "options": [
-        "He bought it from abroad",
-        "He waited for the end-of-season sales",
-        "He bought a used one"
+        "He ordered it from a shop abroad",
+        "He bought a used one online",
+        "He waited for the end-of-season sales"
       ],
       "answer": "He waited for the end-of-season sales"
     },
     {
       "question": "What is their plan for the future?",
       "options": [
-        "To book a long holiday",
-        "To buy new phones",
-        "To save for a deposit on a house"
+        "To save for a deposit on a house",
+        "To book a long holiday abroad",
+        "To buy new phones every year"
       ],
       "answer": "To save for a deposit on a house"
     }

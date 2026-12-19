@@ -55,17 +55,17 @@
     {
       "question": "How do algorithms create echo chambers, according to the popular explanation?",
       "options": [
-        "By deleting posts",
-        "By showing users content similar to what they already like",
-        "By blocking foreign websites"
+        "By deleting posts that users disagree with",
+        "By blocking websites from other countries",
+        "By showing content like what users already like"
       ],
-      "answer": "By showing users content similar to what they already like"
+      "answer": "By showing content like what users already like"
     },
     {
       "question": "What tends to spread faster online?",
       "options": [
-        "Nuanced arguments",
         "Posts expressing anger",
+        "Nuanced arguments",
         "Scientific articles"
       ],
       "answer": "Posts expressing anger"
@@ -73,18 +73,18 @@
     {
       "question": "What have several large studies found?",
       "options": [
-        "Users see only one side online",
-        "Most users are exposed to a wider range of views online than offline",
-        "Polarization started with social media"
+        "Users see only one side of every issue online",
+        "Most users see a wider range of views online",
+        "Polarization began with the rise of social media"
       ],
-      "answer": "Most users are exposed to a wider range of views online than offline"
+      "answer": "Most users see a wider range of views online"
     },
     {
       "question": "What risk does stricter regulation carry, according to some?",
       "options": [
         "It is too cheap",
-        "It risks censorship",
-        "It will make platforms more popular"
+        "It will make platforms more popular",
+        "It risks censorship"
       ],
       "answer": "It risks censorship"
     }

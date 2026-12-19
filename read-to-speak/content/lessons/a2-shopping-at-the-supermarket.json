@@ -60,16 +60,16 @@
       "question": "What fruit does Omar buy instead of strawberries?",
       "options": [
         "Oranges",
-        "Apples",
-        "Grapes"
+        "Grapes",
+        "Apples"
       ],
       "answer": "Apples"
     },
     {
       "question": "How much is the discount on coffee?",
       "options": [
-        "20%",
         "30%",
+        "20%",
         "50%"
       ],
       "answer": "30%"
@@ -77,9 +77,9 @@
     {
       "question": "Why does Omar laugh at home?",
       "options": [
-        "The receipt is wrong",
+        "The receipt has a mistake",
         "Many things are not on his list",
-        "He forgot the milk"
+        "He forgot to buy milk"
       ],
       "answer": "Many things are not on his list"
     }

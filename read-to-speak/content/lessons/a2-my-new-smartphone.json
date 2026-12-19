@@ -56,8 +56,8 @@
     {
       "question": "Who gave Ahmed the smartphone?",
       "options": [
-        "His son",
         "His grandchildren",
+        "His son",
         "His wife"
       ],
       "answer": "His grandchildren"
@@ -75,17 +75,17 @@
       "question": "Which apps did Ahmed download last week?",
       "options": [
         "A game and a camera app",
-        "A Quran app and a weather app",
-        "A shopping app"
+        "A shopping app",
+        "A Quran app and a weather app"
       ],
       "answer": "A Quran app and a weather app"
     },
     {
       "question": "Why shouldn't people call him at night?",
       "options": [
-        "He sleeps early",
         "His phone is charging in the kitchen",
-        "His phone is broken"
+        "He goes to bed very early every night",
+        "His phone is often broken or switched off"
       ],
       "answer": "His phone is charging in the kitchen"
     }

@@ -52,9 +52,9 @@
     {
       "question": "Why was Hani nervous about the dinner?",
       "options": [
-        "He didn't like the food",
+        "He didn't like the restaurant's food",
         "He is shy and didn't know most people",
-        "He was late"
+        "He was late and missed the start"
       ],
       "answer": "He is shy and didn't know most people"
     },
@@ -62,28 +62,28 @@
       "question": "What did Dina tell him to listen for?",
       "options": [
         "The other person's job title",
-        "Something they have in common",
-        "Mistakes in English"
+        "Mistakes in English",
+        "Something they have in common"
       ],
       "answer": "Something they have in common"
     },
     {
       "question": "How did Hani start talking to Yousef?",
       "options": [
-        "Yousef came to him first",
         "He introduced himself and asked a question",
-        "Dina introduced them"
+        "Yousef came over and spoke to him first",
+        "Dina introduced the two men to each other"
       ],
       "answer": "He introduced himself and asked a question"
     },
     {
       "question": "What did Hani and Yousef have in common?",
       "options": [
-        "They worked in the same team",
-        "They both studied in Jordan and supported the same team",
-        "They lived in the same building"
+        "They worked together in the finance team",
+        "They studied in Jordan and liked the same team",
+        "They lived in the same building in Kuwait"
       ],
-      "answer": "They both studied in Jordan and supported the same team"
+      "answer": "They studied in Jordan and liked the same team"
     }
   ],
   "prompts": [

@@ -53,36 +53,36 @@
     {
       "question": "What did Kahneman and Deaton find in 2010?",
       "options": [
-        "Money has no effect on happiness",
-        "Wellbeing rose with income up to about $75,000, then seemed to level off",
-        "Rich people are always unhappier"
+        "Money had no effect on happiness at all",
+        "It rose up to about $75,000, then leveled off",
+        "Rich people were always less happy than others"
       ],
-      "answer": "Wellbeing rose with income up to about $75,000, then seemed to level off"
+      "answer": "It rose up to about $75,000, then leveled off"
     },
     {
       "question": "What did Killingsworth's 2021 study find?",
       "options": [
-        "The threshold was lower",
-        "Wellbeing continued to rise beyond the earlier threshold",
-        "Income doesn't matter at all"
+        "The threshold was much lower than before",
+        "Income did not matter to wellbeing at all",
+        "Wellbeing kept rising beyond that level"
       ],
-      "answer": "Wellbeing continued to rise beyond the earlier threshold"
+      "answer": "Wellbeing kept rising beyond that level"
     },
     {
       "question": "Which kind of spending tends to produce more lasting satisfaction?",
       "options": [
-        "Spending on possessions",
         "Spending on experiences and on others",
-        "Saving everything"
+        "Spending on expensive possessions",
+        "Saving everything for the future"
       ],
       "answer": "Spending on experiences and on others"
     },
     {
       "question": "How is materialism associated with contentment?",
       "options": [
-        "Positively",
+        "With higher contentment",
         "With lower contentment",
-        "Not at all"
+        "With no change in contentment"
       ],
       "answer": "With lower contentment"
     }

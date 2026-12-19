@@ -54,36 +54,36 @@
     {
       "question": "What is the difference between diversity and inclusion, according to the text?",
       "options": [
-        "There is no difference",
         "Diversity is who is in the room; inclusion is whether everyone is heard",
-        "Inclusion is about nationality only"
+        "Diversity is about nationality; inclusion is about gender only",
+        "Diversity is about profits; inclusion is about salaries"
       ],
       "answer": "Diversity is who is in the room; inclusion is whether everyone is heard"
     },
     {
       "question": "What did the CV experiment show?",
       "options": [
-        "Women received more invitations",
-        "Applicants with certain names received fewer invitations despite identical qualifications",
-        "Photos made no difference"
+        "Women received more invitations than men did",
+        "Some names got fewer invitations with the same CVs",
+        "Photos on the CVs made no difference to the results"
       ],
-      "answer": "Applicants with certain names received fewer invitations despite identical qualifications"
+      "answer": "Some names got fewer invitations with the same CVs"
     },
     {
       "question": "What has risen dramatically in Saudi Arabia, according to the text?",
       "options": [
-        "The number of nationalities",
-        "Women's participation in the workforce",
-        "Salaries in all companies"
+        "The number of nationalities in offices",
+        "Salaries in all private companies",
+        "Women's participation in the workforce"
       ],
       "answer": "Women's participation in the workforce"
     },
     {
       "question": "What step can reduce bias in the first stage of hiring?",
       "options": [
-        "Interviewing more people",
         "Removing names and photos from CVs",
-        "Hiring only young people"
+        "Interviewing many more people",
+        "Hiring only younger applicants"
       ],
       "answer": "Removing names and photos from CVs"
     }

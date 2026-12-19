@@ -58,38 +58,38 @@
     {
       "question": "What is Mill's principle about restricting liberty?",
       "options": [
-        "Liberty should never be restricted",
-        "It should be restricted only to prevent harm to others",
-        "Only the government can decide"
+        "Only to prevent harm to others",
+        "Never, in any situation at all",
+        "Only when the government decides"
       ],
-      "answer": "It should be restricted only to prevent harm to others"
+      "answer": "Only to prevent harm to others"
     },
     {
       "question": "Why did Mill think even false opinions have value?",
       "options": [
-        "They are entertaining",
-        "Confronting them strengthens our understanding of the truth",
-        "They are usually true in the end"
+        "They make public debate more entertaining",
+        "Confronting them helps us understand the truth",
+        "They usually turn out to be true in the end"
       ],
-      "answer": "Confronting them strengthens our understanding of the truth"
+      "answer": "Confronting them helps us understand the truth"
     },
     {
       "question": "How do critics view hate speech?",
       "options": [
-        "As harmless offense",
-        "As something that can contribute to discrimination and even precede violence",
-        "As always legal"
+        "As harmless offense that should be ignored",
+        "As something legal in every country",
+        "As something that can lead to discrimination"
       ],
-      "answer": "As something that can contribute to discrimination and even precede violence"
+      "answer": "As something that can lead to discrimination"
     },
     {
       "question": "What does the writer propose as most defensible?",
       "options": [
-        "Banning all offensive speech",
-        "A strong presumption for free expression with narrow, transparent exceptions",
-        "Letting platforms decide everything"
+        "Strong free speech with narrow, clear exceptions",
+        "Banning all speech that offends anyone",
+        "Letting platforms decide everything alone"
       ],
-      "answer": "A strong presumption for free expression with narrow, transparent exceptions"
+      "answer": "Strong free speech with narrow, clear exceptions"
     }
   ],
   "prompts": [

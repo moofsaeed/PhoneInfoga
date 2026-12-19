@@ -60,8 +60,8 @@
       "question": "How many languages can Lina speak?",
       "options": [
         "Two",
-        "Three",
-        "Four"
+        "Four",
+        "Three"
       ],
       "answer": "Three"
     },
@@ -77,9 +77,9 @@
     {
       "question": "What does she do on Friday mornings?",
       "options": [
-        "She cooks",
+        "She swims in the sea with her sister",
         "She rides her bike by the sea",
-        "She swims"
+        "She cooks breakfast for her mother"
       ],
       "answer": "She rides her bike by the sea"
     },
@@ -87,8 +87,8 @@
       "question": "What does Lina want to learn this year?",
       "options": [
         "To drive",
-        "To swim",
-        "To speak French"
+        "To speak French",
+        "To swim"
       ],
       "answer": "To swim"
     }

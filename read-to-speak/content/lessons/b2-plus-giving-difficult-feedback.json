@@ -48,9 +48,9 @@
     {
       "question": "What problem did Hamad have with Sanjay?",
       "options": [
-        "He was rude to clients",
         "He had missed three deadlines in a row",
-        "He wanted a higher salary"
+        "He had been rude to an important client",
+        "He had asked for a much higher salary"
       ],
       "answer": "He had missed three deadlines in a row"
     },
@@ -66,17 +66,17 @@
     {
       "question": "Why should feedback describe behavior rather than character?",
       "options": [
-        "It is shorter",
-        "Labels are likely to make the person defensive",
-        "It is required by HR"
+        "It makes the conversation shorter and easier",
+        "It is required by the company's HR rules",
+        "Labels are likely to make the person defensive"
       ],
       "answer": "Labels are likely to make the person defensive"
     },
     {
       "question": "What did Hamad learn from the conversation?",
       "options": [
-        "Sanjay was lazy",
         "Sanjay's father was seriously ill",
+        "Sanjay was lazy",
         "Sanjay wanted to leave the company"
       ],
       "answer": "Sanjay's father was seriously ill"

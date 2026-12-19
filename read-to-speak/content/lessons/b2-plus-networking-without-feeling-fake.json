@@ -53,38 +53,38 @@
     {
       "question": "Why can a referral be valuable in the Gulf?",
       "options": [
-        "It replaces a degree",
-        "Personal relationships play a central role in business",
-        "It is required by law"
+        "It can replace a university degree there",
+        "Personal relationships are central to business",
+        "It is required by law for most jobs in the region"
       ],
-      "answer": "Personal relationships play a central role in business"
+      "answer": "Personal relationships are central to business"
     },
     {
       "question": "What goal does the text recommend for networking events?",
       "options": [
         "Collect as many contacts as possible",
-        "Aim for a few meaningful conversations",
-        "Give a polished speech"
+        "Give a polished speech",
+        "Aim for a few meaningful conversations"
       ],
       "answer": "Aim for a few meaningful conversations"
     },
     {
       "question": "How can a mentor help, according to the text?",
       "options": [
-        "By paying for your training",
-        "By offering advice, warning about mistakes and recommending you",
-        "By doing your work"
+        "By giving advice and recommending you",
+        "By paying for your training courses",
+        "By doing some of your work for you"
       ],
-      "answer": "By offering advice, warning about mistakes and recommending you"
+      "answer": "By giving advice and recommending you"
     },
     {
       "question": "Why should you follow up the next morning?",
       "options": [
-        "To ask for a job",
-        "Most connections made at events are forgotten within days",
-        "To send your CV"
+        "It is the best time to ask them for a job",
+        "Most new connections are forgotten within days",
+        "You need to send them your CV quickly"
       ],
-      "answer": "Most connections made at events are forgotten within days"
+      "answer": "Most new connections are forgotten within days"
     }
   ],
   "prompts": [

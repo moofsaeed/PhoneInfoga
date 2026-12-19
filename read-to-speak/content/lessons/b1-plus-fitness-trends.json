@@ -53,17 +53,17 @@
     {
       "question": "Why is HIIT popular?",
       "options": [
-        "It is very cheap",
-        "Busy people can fit it into a lunch break",
-        "It doesn't make you tired"
+        "It is cheaper than other training",
+        "It doesn't make you very tired",
+        "Busy people can fit it into a lunch break"
       ],
       "answer": "Busy people can fit it into a lunch break"
     },
     {
       "question": "What often happens to beginners who push too hard in HIIT?",
       "options": [
-        "They lose weight quickly",
         "They suffer an injury",
+        "They lose weight quickly",
         "They give up immediately"
       ],
       "answer": "They suffer an injury"
@@ -71,18 +71,18 @@
     {
       "question": "What do doctors say about supplements?",
       "options": [
-        "Everyone should take them",
-        "Most people can get enough protein from normal food",
-        "They are always dangerous"
+        "Everyone who trains should take them",
+        "Most people get enough protein from normal food",
+        "They are always dangerous for your health"
       ],
-      "answer": "Most people can get enough protein from normal food"
+      "answer": "Most people get enough protein from normal food"
     },
     {
       "question": "What is Dalal's view of the best workout?",
       "options": [
-        "The most intense one",
-        "The one you enjoy and can continue",
-        "The newest trend"
+        "The most intense one you can do",
+        "The newest trend on social media",
+        "The one you enjoy and can continue"
       ],
       "answer": "The one you enjoy and can continue"
     }

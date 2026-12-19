@@ -65,9 +65,9 @@
     {
       "question": "What mistake did Yaser make about tactics?",
       "options": [
-        "He chose the wrong goalkeeper",
         "He convinced the coach not to change the tactic",
-        "He didn't train enough"
+        "He chose the wrong goalkeeper for the final",
+        "He didn't train enough in the weeks before"
       ],
       "answer": "He convinced the coach not to change the tactic"
     },
@@ -83,9 +83,9 @@
     {
       "question": "What did Yaser do after the defeat?",
       "options": [
-        "He left the team",
-        "He called a meeting and apologized",
-        "He asked for a new coach"
+        "He left the team for a season",
+        "He asked the club for a new coach",
+        "He called a meeting and apologized"
       ],
       "answer": "He called a meeting and apologized"
     }

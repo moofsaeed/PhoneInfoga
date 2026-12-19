@@ -58,8 +58,8 @@
     {
       "question": "What do experts say about new homes within ten years?",
       "options": [
-        "They will be smaller",
         "Most will be built as smart homes",
+        "They will be smaller",
         "They will not need air conditioning"
       ],
       "answer": "Most will be built as smart homes"
@@ -67,27 +67,27 @@
     {
       "question": "What do sensors do in a smart home?",
       "options": [
-        "They clean the rooms",
+        "They clean rooms when nobody is home",
         "They detect empty rooms, leaks or smoke",
-        "They cook food"
+        "They cook food at the right time"
       ],
       "answer": "They detect empty rooms, leaks or smoke"
     },
     {
       "question": "How much can automating the temperature reduce bills?",
       "options": [
-        "By five percent",
-        "By up to twenty percent",
-        "By half"
+        "By about five percent",
+        "By about fifty percent",
+        "By up to twenty percent"
       ],
       "answer": "By up to twenty percent"
     },
     {
       "question": "What is one concern about smart homes?",
       "options": [
-        "They are too noisy",
         "Hackers could take control of cameras or locks",
-        "They are hard to clean"
+        "They make too much noise during the night",
+        "They are very hard to clean and repair"
       ],
       "answer": "Hackers could take control of cameras or locks"
     }

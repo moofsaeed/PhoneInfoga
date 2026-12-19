@@ -54,18 +54,18 @@
     {
       "question": "Why did Abeer decide to learn English properly?",
       "options": [
-        "For a new job abroad",
-        "Many of her customers are pilgrims from other countries",
-        "Her children asked her to"
+        "Many of her customers are pilgrims",
+        "She wanted a new job abroad soon",
+        "Her children asked her to learn it"
       ],
-      "answer": "Many of her customers are pilgrims from other countries"
+      "answer": "Many of her customers are pilgrims"
     },
     {
       "question": "Why didn't she speak at first?",
       "options": [
-        "She had no time",
+        "She had no time after work",
         "She was afraid of making mistakes",
-        "Her class was online only"
+        "Her class was only online"
       ],
       "answer": "She was afraid of making mistakes"
     },
@@ -73,17 +73,17 @@
       "question": "What does she do every evening?",
       "options": [
         "Watches English films",
-        "Writes five new words in a notebook",
-        "Talks with a teacher from Canada"
+        "Talks with a teacher from Canada",
+        "Writes five new words in a notebook"
       ],
       "answer": "Writes five new words in a notebook"
     },
     {
       "question": "What happened last week?",
       "options": [
-        "She passed an exam",
         "She explained a medicine in English without help",
-        "She traveled to Nigeria"
+        "She passed an English exam at work",
+        "She travelled to Nigeria for a course"
       ],
       "answer": "She explained a medicine in English without help"
     }

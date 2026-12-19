@@ -50,8 +50,8 @@
     {
       "question": "How many nights are they staying?",
       "options": [
-        "Two",
         "Three",
+        "Two",
         "Six"
       ],
       "answer": "Three"
@@ -69,16 +69,16 @@
       "question": "What can they see from the window?",
       "options": [
         "The sea",
-        "The mountains",
-        "The city"
+        "The city",
+        "The mountains"
       ],
       "answer": "The mountains"
     },
     {
       "question": "What is the problem?",
       "options": [
-        "The room is dirty",
         "There are no towels",
+        "The room is dirty",
         "There is no lift"
       ],
       "answer": "There are no towels"

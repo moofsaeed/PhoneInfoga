@@ -55,8 +55,8 @@
       "question": "Where is Salma studying?",
       "options": [
         "In Oman",
-        "In Canada",
-        "In England"
+        "In England",
+        "In Canada"
       ],
       "answer": "In Canada"
     },
@@ -64,8 +64,8 @@
       "question": "What is her father doing?",
       "options": [
         "Washing the vegetables",
-        "Cooking rice",
-        "Watching TV"
+        "Cooking rice for dinner",
+        "Watching TV in the garden"
       ],
       "answer": "Washing the vegetables"
     },

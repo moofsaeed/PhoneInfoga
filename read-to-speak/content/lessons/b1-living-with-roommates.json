@@ -56,8 +56,8 @@
     {
       "question": "What was the problem when they moved in?",
       "options": [
-        "The flat was too small",
         "Nobody cleaned, and they argued about bills",
+        "The flat was too small",
         "They didn't speak the same language"
       ],
       "answer": "Nobody cleaned, and they argued about bills"
@@ -75,16 +75,16 @@
       "question": "What is Rami responsible for?",
       "options": [
         "Cleaning the bathroom",
-        "Paying the bills",
-        "Cooking dinner"
+        "Cooking dinner",
+        "Paying the bills"
       ],
       "answer": "Paying the bills"
     },
     {
       "question": "Why do the others have to be quiet in the morning?",
       "options": [
-        "Tamer prays at dawn",
         "Sanjay works nights",
+        "Tamer prays at dawn",
         "Rami studies early"
       ],
       "answer": "Sanjay works nights"

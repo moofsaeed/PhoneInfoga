@@ -50,9 +50,9 @@
     {
       "question": "Where is the family sitting?",
       "options": [
-        "On chairs",
         "On a blanket on the grass",
-        "At a table"
+        "On chairs under a tall tree",
+        "At a table near the trees"
       ],
       "answer": "On a blanket on the grass"
     },
@@ -78,8 +78,8 @@
       "question": "What is Grandma doing?",
       "options": [
         "Sitting and drinking tea",
-        "Cooking meat",
-        "Making sandwiches"
+        "Cooking meat on a barbecue",
+        "Making cheese sandwiches"
       ],
       "answer": "Sitting and drinking tea"
     }

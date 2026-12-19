@@ -70,8 +70,8 @@
     {
       "question": "What can't the cat do?",
       "options": [
-        "Climb",
         "Swim",
+        "Climb",
         "Run"
       ],
       "answer": "Swim"
@@ -80,8 +80,8 @@
       "question": "What does Salem's daughter want?",
       "options": [
         "A dog",
-        "A cat",
-        "A bird"
+        "A bird",
+        "A cat"
       ],
       "answer": "A bird"
     }

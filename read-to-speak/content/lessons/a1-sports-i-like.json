@@ -54,18 +54,18 @@
     {
       "question": "When does Bader play football?",
       "options": [
-        "Every day",
-        "On Monday and Wednesday evenings",
-        "On the weekend"
+        "On Friday and Saturday mornings",
+        "On Sunday and Tuesday evenings",
+        "On Monday and Wednesday evenings"
       ],
       "answer": "On Monday and Wednesday evenings"
     },
     {
       "question": "Where does he play?",
       "options": [
-        "In a stadium",
         "In a park near his house",
-        "At work"
+        "In a stadium in the city",
+        "At a sports club near work"
       ],
       "answer": "In a park near his house"
     },
@@ -81,9 +81,9 @@
     {
       "question": "What does Sara like?",
       "options": [
-        "Football",
-        "Walking and swimming",
-        "Watching TV"
+        "Football and basketball",
+        "Watching football on TV",
+        "Walking and swimming"
       ],
       "answer": "Walking and swimming"
     }

@@ -49,26 +49,26 @@
       "question": "Why does Yusuf need a flat?",
       "options": [
         "He has a new job",
-        "He is starting university",
-        "His old flat is too small"
+        "His old flat is too small",
+        "He is starting university"
       ],
       "answer": "He is starting university"
     },
     {
       "question": "Why is the flat bright in the morning?",
       "options": [
-        "It has big lights",
         "There are two big windows in the living room",
-        "The walls are white"
+        "There are big lights in every room",
+        "The walls and floors are white"
       ],
       "answer": "There are two big windows in the living room"
     },
     {
       "question": "Where can Yusuf wash his clothes?",
       "options": [
-        "In the kitchen",
+        "In the kitchen sink",
         "In a laundry downstairs",
-        "At the university"
+        "At a shop near the university"
       ],
       "answer": "In a laundry downstairs"
     },
@@ -76,8 +76,8 @@
       "question": "How much is the rent?",
       "options": [
         "108 dinars a month",
-        "180 dinars a month",
-        "280 dinars a month"
+        "280 dinars a month",
+        "180 dinars a month"
       ],
       "answer": "180 dinars a month"
     }

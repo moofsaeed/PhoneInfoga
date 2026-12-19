@@ -55,34 +55,34 @@
       "question": "When did the women start to prepare the food?",
       "options": [
         "One day before Eid",
-        "Three days before Eid",
-        "On the morning of Eid"
+        "On the morning of Eid",
+        "Three days before Eid"
       ],
       "answer": "Three days before Eid"
     },
     {
       "question": "What is maamoul?",
       "options": [
-        "A kind of bread",
         "Sweet cookies with dates inside",
-        "A special Eid dress"
+        "Small cakes with cheese inside",
+        "A kind of sweet Eid bread"
       ],
       "answer": "Sweet cookies with dates inside"
     },
     {
       "question": "What is \"eidiya\"?",
       "options": [
-        "A family breakfast",
+        "A big family breakfast on Eid",
         "A small gift of money for children",
-        "A plate of cookies"
+        "A plate of cookies for neighbors"
       ],
       "answer": "A small gift of money for children"
     },
     {
       "question": "What did the family give their neighbors?",
       "options": [
-        "New clothes",
-        "Money",
+        "Some new Eid clothes",
+        "A small gift of money",
         "A plate of maamoul"
       ],
       "answer": "A plate of maamoul"

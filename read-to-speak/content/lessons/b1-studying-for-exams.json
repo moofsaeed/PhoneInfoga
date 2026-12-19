@@ -54,26 +54,26 @@
     {
       "question": "What did Noor do before the exam season started?",
       "options": [
-        "She bought new books",
+        "She bought new books for every subject",
         "She wrote every exam and deadline in a calendar",
-        "She joined a study group"
+        "She joined a study group with friends"
       ],
       "answer": "She wrote every exam and deadline in a calendar"
     },
     {
       "question": "How does she study now?",
       "options": [
-        "For six hours without stopping",
-        "For fifty minutes, then a ten-minute break",
-        "Only at night"
+        "For six hours without stopping at all",
+        "Only late at night, after a big dinner",
+        "For fifty minutes, then a ten-minute break"
       ],
       "answer": "For fifty minutes, then a ten-minute break"
     },
     {
       "question": "What did she tell her parents?",
       "options": [
-        "That she wanted to change her major",
         "That comparing her to her cousin didn't help",
+        "That she wanted to change her major",
         "That she needed a private teacher"
       ],
       "answer": "That comparing her to her cousin didn't help"

@@ -63,18 +63,18 @@
     {
       "question": "How did he feel when a post didn't get enough likes?",
       "options": [
-        "He didn't care",
         "He felt bad all day",
-        "He deleted it"
+        "He didn't care at all",
+        "He deleted it at once"
       ],
       "answer": "He felt bad all day"
     },
     {
       "question": "Why did he change his privacy settings?",
       "options": [
-        "His friend told him to",
+        "His friend told him it was not safe to share",
         "A stranger sent a message describing his car and gym",
-        "His account was hacked"
+        "Someone hacked his account and posted photos"
       ],
       "answer": "A stranger sent a message describing his car and gym"
     },
@@ -82,8 +82,8 @@
       "question": "What is one of his new rules?",
       "options": [
         "He doesn't use social media at all",
-        "He doesn't take his phone to bed",
-        "He only posts on Fridays"
+        "He only posts on Fridays",
+        "He doesn't take his phone to bed"
       ],
       "answer": "He doesn't take his phone to bed"
     }

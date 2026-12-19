@@ -50,36 +50,36 @@
     {
       "question": "Why did the first meeting nearly fail?",
       "options": [
-        "The Saudi team arrived late",
-        "The two sides had different expectations about how to start",
-        "The German team was rude"
+        "The Saudi team arrived more than an hour late",
+        "The German team was rude to the visitors",
+        "The sides had different expectations for the start"
       ],
-      "answer": "The two sides had different expectations about how to start"
+      "answer": "The sides had different expectations for the start"
     },
     {
       "question": "What does the text say about generalizations?",
       "options": [
-        "They are always true",
         "Individuals vary enormously, and many adapt their style",
-        "They should never be used"
+        "They are true for almost everyone in a culture",
+        "They should never be used in business at all"
       ],
       "answer": "Individuals vary enormously, and many adapt their style"
     },
     {
       "question": "How is business in the Gulf described \"on the whole\"?",
       "options": [
-        "Task-focused",
+        "Strictly task-focused",
         "Relationship-based",
-        "Very informal"
+        "Mostly informal"
       ],
       "answer": "Relationship-based"
     },
     {
       "question": "What did the German project manager say later?",
       "options": [
-        "The coffee wasted time",
-        "The coffee was the most important part of the deal",
-        "They should have used email instead"
+        "The coffee had been a waste of everyone's time",
+        "They should have used email instead of meeting",
+        "The coffee was the most important part of the deal"
       ],
       "answer": "The coffee was the most important part of the deal"
     }

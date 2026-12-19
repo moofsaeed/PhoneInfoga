@@ -53,18 +53,18 @@
     {
       "question": "What does Saeed do now?",
       "options": [
-        "He is a team leader",
-        "He is a customer service officer",
-        "He is a project manager"
+        "He is a team leader in sales",
+        "He is a project manager in IT",
+        "He is a customer service officer"
       ],
       "answer": "He is a customer service officer"
     },
     {
       "question": "What is he going to do in the spring?",
       "options": [
-        "Start an online course",
         "Apply for a team leader position",
-        "Change companies"
+        "Start his online course at home",
+        "Move to another company abroad"
       ],
       "answer": "Apply for a team leader position"
     },
@@ -81,8 +81,8 @@
       "question": "What is Saeed's long-term goal?",
       "options": [
         "To earn the highest salary in his company",
-        "To lead projects in healthcare technology",
-        "To become a career coach"
+        "To become a career coach",
+        "To lead projects in healthcare technology"
       ],
       "answer": "To lead projects in healthcare technology"
     }

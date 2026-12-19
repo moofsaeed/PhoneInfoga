@@ -52,17 +52,17 @@
     {
       "question": "Where is the family?",
       "options": [
-        "At the beach in Jeddah",
-        "In the mountains",
-        "At a farm"
+        "At the beach in Dubai",
+        "At a farm in Abha",
+        "At the beach in Jeddah"
       ],
       "answer": "At the beach in Jeddah"
     },
     {
       "question": "What does Majed do?",
       "options": [
-        "He swims",
         "He reads a book",
+        "He swims",
         "He takes photos"
       ],
       "answer": "He reads a book"
@@ -70,9 +70,9 @@
     {
       "question": "What does Amal do?",
       "options": [
-        "She swims in the sea",
+        "She swims and plays with the children",
         "She walks on the sand and takes photos",
-        "She reads a book"
+        "She sits under an umbrella and reads"
       ],
       "answer": "She walks on the sand and takes photos"
     },
@@ -80,8 +80,8 @@
       "question": "What do they eat in the evening?",
       "options": [
         "Chicken",
-        "Fish",
-        "Rice"
+        "Rice",
+        "Fish"
       ],
       "answer": "Fish"
     }

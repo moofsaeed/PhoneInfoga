@@ -54,36 +54,36 @@
     {
       "question": "What does the Qatar National Library offer besides books?",
       "options": [
-        "Only cafés",
-        "Coding classes, 3D printers, recording studios and study spaces",
-        "A cinema and a shopping mall"
+        "Coding classes, 3D printers and recording studios",
+        "A cinema, a shopping mall and a large café",
+        "Cheap office space for small companies"
       ],
-      "answer": "Coding classes, 3D printers, recording studios and study spaces"
+      "answer": "Coding classes, 3D printers and recording studios"
     },
     {
       "question": "Why are rare manuscripts being digitized?",
       "options": [
-        "To sell them",
-        "So that researchers worldwide can access them online",
-        "Because the paper is being thrown away"
+        "So the library can sell them to collectors",
+        "So researchers worldwide can read them online",
+        "Because the old paper will be thrown away"
       ],
-      "answer": "So that researchers worldwide can access them online"
+      "answer": "So researchers worldwide can read them online"
     },
     {
       "question": "Why are libraries important for people without a computer at home?",
       "options": [
         "They can borrow computers to take home",
-        "They may be the only place to apply for jobs online or do assignments",
-        "They get free internet at home"
+        "They get free internet at home from it",
+        "It may be their only way to apply for jobs online"
       ],
-      "answer": "They may be the only place to apply for jobs online or do assignments"
+      "answer": "It may be their only way to apply for jobs online"
     },
     {
       "question": "What is the writer's final argument?",
       "options": [
-        "Libraries should close",
         "In a digital age, libraries should be protected",
-        "Libraries should only hold e-books"
+        "Libraries should close to save public money",
+        "Libraries should only lend e-books from now on"
       ],
       "answer": "In a digital age, libraries should be protected"
     }

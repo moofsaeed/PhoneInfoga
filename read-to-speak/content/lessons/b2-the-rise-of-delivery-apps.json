@@ -55,36 +55,36 @@
     {
       "question": "What happened to demand for delivery during the pandemic?",
       "options": [
-        "It fell sharply",
-        "It rose sharply and never fully returned to earlier levels",
-        "It stayed the same"
+        "It fell sharply and then recovered",
+        "It rose sharply and stayed high",
+        "It stayed the same as before"
       ],
-      "answer": "It rose sharply and never fully returned to earlier levels"
+      "answer": "It rose sharply and stayed high"
     },
     {
       "question": "Why are some restaurants unhappy with the apps?",
       "options": [
-        "Couriers are often late",
-        "The apps charge commissions of up to thirty percent",
-        "Customers prefer to eat in"
+        "Couriers often arrive late with cold food",
+        "Customers now prefer to eat in the restaurant",
+        "The apps charge commissions of up to thirty percent"
       ],
       "answer": "The apps charge commissions of up to thirty percent"
     },
     {
       "question": "What happens to couriers during a surge?",
       "options": [
-        "They stop working",
         "They earn more but take more risks",
-        "They get a fixed salary"
+        "They stop working until it is over",
+        "They get a fixed salary for the night"
       ],
       "answer": "They earn more but take more risks"
     },
     {
       "question": "What does the writer suggest customers can do?",
       "options": [
-        "Order less often",
+        "Order less often to help the couriers",
         "Give a small tip directly to the courier",
-        "Use only one app"
+        "Use only one app to keep things simple"
       ],
       "answer": "Give a small tip directly to the courier"
     }

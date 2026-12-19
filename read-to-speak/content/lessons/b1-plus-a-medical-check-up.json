@@ -55,8 +55,8 @@
     {
       "question": "Why hadn't Mansour had a check-up before?",
       "options": [
-        "He was afraid of doctors",
         "He felt fine",
+        "He was afraid of doctors",
         "It was too expensive"
       ],
       "answer": "He felt fine"
@@ -73,20 +73,20 @@
     {
       "question": "What was he diagnosed with?",
       "options": [
-        "Heart disease",
-        "Type 2 diabetes and high cholesterol",
-        "Stress"
+        "Heart disease and a lot of stress",
+        "High blood pressure and nothing else",
+        "Type 2 diabetes and high cholesterol"
       ],
       "answer": "Type 2 diabetes and high cholesterol"
     },
     {
       "question": "What does the specialist in Manama say?",
       "options": [
-        "Check-ups are a waste of time",
-        "Many diseases have been diagnosed early thanks to check-ups",
-        "Only old people need check-ups"
+        "Check-ups help find many diseases early",
+        "Check-ups are usually a waste of time",
+        "Only old people need yearly check-ups"
       ],
-      "answer": "Many diseases have been diagnosed early thanks to check-ups"
+      "answer": "Check-ups help find many diseases early"
     }
   ],
   "prompts": [

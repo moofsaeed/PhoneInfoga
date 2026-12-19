@@ -52,17 +52,17 @@
     {
       "question": "What happened about an hour into the journey?",
       "options": [
-        "He got a flat tire",
+        "He got a flat tire on the road",
         "A red warning light came on",
-        "He ran out of petrol"
+        "His car ran out of fuel"
       ],
       "answer": "A red warning light came on"
     },
     {
       "question": "Who did Hamza call first?",
       "options": [
-        "His father",
-        "A mechanic",
+        "His father in Qassim",
+        "A mechanic he knew",
         "His car insurance company"
       ],
       "answer": "His car insurance company"
@@ -70,18 +70,18 @@
     {
       "question": "What was wrong with the car?",
       "options": [
-        "It needed oil",
-        "The engine got too hot because a water pipe was broken",
-        "The battery was dead"
+        "A broken water pipe made the engine too hot",
+        "Low oil made the engine stop working",
+        "An old battery stopped the engine"
       ],
-      "answer": "The engine got too hot because a water pipe was broken"
+      "answer": "A broken water pipe made the engine too hot"
     },
     {
       "question": "What did the insurance pay for?",
       "options": [
-        "The repair",
+        "The repair of the broken water pipe",
         "The truck that took the car to the garage",
-        "Nothing"
+        "Both the truck and the repair"
       ],
       "answer": "The truck that took the car to the garage"
     }

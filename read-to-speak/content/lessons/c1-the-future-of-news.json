@@ -51,36 +51,36 @@
     {
       "question": "Why did many newspapers close or cut staff?",
       "options": [
-        "People stopped reading",
-        "Advertising migrated to online platforms",
-        "Paper became too expensive"
+        "People stopped reading the news",
+        "Paper and printing became too expensive",
+        "Advertising migrated to online platforms"
       ],
       "answer": "Advertising migrated to online platforms"
     },
     {
       "question": "What problem have smaller and local outlets faced?",
       "options": [
-        "Too many subscribers",
-        "They have struggled, leaving some regions with little local reporting",
-        "They were banned"
+        "Some regions are left with little local news",
+        "They have too many subscribers to serve",
+        "They were banned by local governments"
       ],
-      "answer": "They have struggled, leaving some regions with little local reporting"
+      "answer": "Some regions are left with little local news"
     },
     {
       "question": "Why has public trust in the media declined, partly?",
       "options": [
-        "News became too expensive",
-        "Audiences perceive outlets as partisan rather than impartial",
-        "There is too much local news"
+        "News has become too expensive to buy",
+        "Outlets are seen as partisan, not impartial",
+        "There is too much local news to follow"
       ],
-      "answer": "Audiences perceive outlets as partisan rather than impartial"
+      "answer": "Outlets are seen as partisan, not impartial"
     },
     {
       "question": "What concern does AI raise for journalism?",
       "options": [
-        "It is too slow",
-        "Concerns about accuracy and misinformation",
-        "It will make news free"
+        "It is too slow to report breaking news",
+        "It will make all news free for everyone",
+        "Concerns about accuracy and misinformation"
       ],
       "answer": "Concerns about accuracy and misinformation"
     }

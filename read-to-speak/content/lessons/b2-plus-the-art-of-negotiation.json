@@ -49,36 +49,36 @@
     {
       "question": "What gives a negotiator more leverage, according to the text?",
       "options": [
-        "Being friendly",
+        "Being friendly and polite",
         "Having strong alternatives",
-        "Speaking first"
+        "Speaking first in the meeting"
       ],
       "answer": "Having strong alternatives"
     },
     {
       "question": "Why do skilled negotiators use softening language?",
       "options": [
-        "To sound more intelligent",
-        "To keep things friendly and let the other side move without losing face",
-        "Because blunt demands are illegal"
+        "To sound more intelligent and educated",
+        "Because blunt demands are against the law",
+        "To stay friendly and help others save face"
       ],
-      "answer": "To keep things friendly and let the other side move without losing face"
+      "answer": "To stay friendly and help others save face"
     },
     {
       "question": "What is the rule about making concessions?",
       "options": [
-        "Make as many as possible",
-        "Never give something away without getting something in return",
-        "Only make them at the end"
+        "Always get something back for what you give",
+        "Make as many concessions as you can",
+        "Only make concessions at the very end"
       ],
-      "answer": "Never give something away without getting something in return"
+      "answer": "Always get something back for what you give"
     },
     {
       "question": "What does the text suggest when talks reach a deadlock?",
       "options": [
-        "Push harder",
+        "Push harder until the other side agrees",
         "Take a break or look for creative options",
-        "End the negotiation immediately"
+        "End the negotiation and leave immediately"
       ],
       "answer": "Take a break or look for creative options"
     }

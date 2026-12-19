@@ -63,17 +63,17 @@
     {
       "question": "Why does she buy from Abu Saad?",
       "options": [
-        "He is her brother",
-        "He sells the best vegetables",
-        "He is very cheap"
+        "He is her old neighbor",
+        "He gives her free carrots",
+        "He sells the best vegetables"
       ],
       "answer": "He sells the best vegetables"
     },
     {
       "question": "How much are the tomatoes?",
       "options": [
-        "Two riyals a kilo",
         "Eight riyals a kilo",
+        "Two riyals a kilo",
         "Fifty riyals a kilo"
       ],
       "answer": "Eight riyals a kilo"

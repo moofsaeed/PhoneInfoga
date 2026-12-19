@@ -46,8 +46,8 @@
     {
       "question": "What is next to the hospital?",
       "options": [
-        "A library",
         "A pharmacy",
+        "A library",
         "A café"
       ],
       "answer": "A pharmacy"
@@ -55,8 +55,8 @@
     {
       "question": "Where is the library?",
       "options": [
-        "Behind the mosque",
         "Next to the bank",
+        "Behind the mosque",
         "On Palm Street"
       ],
       "answer": "Behind the mosque"
@@ -65,16 +65,16 @@
       "question": "What is between the bank and the supermarket?",
       "options": [
         "The bus station",
-        "The post office",
-        "The café"
+        "The café",
+        "The post office"
       ],
       "answer": "The post office"
     },
     {
       "question": "When does the writer go to the library?",
       "options": [
-        "Every Friday",
         "Every Saturday",
+        "Every Friday",
         "Every day"
       ],
       "answer": "Every Saturday"

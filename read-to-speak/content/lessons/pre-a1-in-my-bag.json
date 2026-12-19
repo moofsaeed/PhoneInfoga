@@ -79,8 +79,8 @@
     {
       "question": "What is in the wallet?",
       "options": [
-        "A pen and a key",
         "Money and a photo",
+        "A pen and a key",
         "A book"
       ],
       "answer": "Money and a photo"

@@ -70,29 +70,29 @@
     {
       "question": "What concern do less optimistic observers raise?",
       "options": [
-        "Arabic is spreading too fast",
-        "English increasingly dominates, and traditional crafts and dialects are disappearing",
-        "Young people refuse technology"
+        "Arabic is spreading too fast in schools",
+        "Young people are refusing new technology",
+        "English is dominating, and old crafts are fading"
       ],
-      "answer": "English increasingly dominates, and traditional crafts and dialects are disappearing"
+      "answer": "English is dominating, and old crafts are fading"
     },
     {
       "question": "What point does the writer make about tradition?",
       "options": [
-        "It never changes",
-        "Customs have always evolved through trade, migration and contact",
-        "It should be kept in museums"
+        "Customs have always evolved over time",
+        "Tradition never really changes",
+        "It should be kept in museums only"
       ],
-      "answer": "Customs have always evolved through trade, migration and contact"
+      "answer": "Customs have always evolved over time"
     },
     {
       "question": "What approach does the writer consider healthiest?",
       "options": [
-        "Rejecting all change",
-        "Conscious choice about which traditions to protect, reform or let go",
-        "Accepting all global culture"
+        "Rejecting all change to protect the past",
+        "Choosing which traditions to keep, reform or drop",
+        "Accepting all global culture without question"
       ],
-      "answer": "Conscious choice about which traditions to protect, reform or let go"
+      "answer": "Choosing which traditions to keep, reform or drop"
     }
   ],
   "prompts": [

@@ -52,26 +52,26 @@
     {
       "question": "What is in the center of town?",
       "options": [
-        "A school",
+        "A big school",
         "A big mosque",
-        "A cinema"
+        "A big park"
       ],
       "answer": "A big mosque"
     },
     {
       "question": "What is next to the school?",
       "options": [
-        "A park",
         "A pharmacy",
-        "A café"
+        "A café",
+        "A park"
       ],
       "answer": "A park"
     },
     {
       "question": "When do families walk in the park?",
       "options": [
-        "In the morning",
         "In the evening",
+        "In the morning",
         "At lunch"
       ],
       "answer": "In the evening"

@@ -61,29 +61,29 @@
     {
       "question": "What therapeutic application is mentioned as promising?",
       "options": [
-        "Making people taller",
-        "Treating inherited blood disorders such as sickle cell disease",
-        "Increasing intelligence"
+        "Making people taller and stronger",
+        "Increasing children's intelligence",
+        "Treating inherited blood disorders"
       ],
-      "answer": "Treating inherited blood disorders such as sickle cell disease"
+      "answer": "Treating inherited blood disorders"
     },
     {
       "question": "Why is editing embryos especially controversial?",
       "options": [
-        "It is too expensive",
-        "Changes are heritable and future generations cannot consent",
-        "It doesn't work"
+        "Changes are inherited by people who cannot consent",
+        "It is far too expensive for most hospitals",
+        "It has never worked in any experiment"
       ],
-      "answer": "Changes are heritable and future generations cannot consent"
+      "answer": "Changes are inherited by people who cannot consent"
     },
     {
       "question": "What does the \"slippery slope\" argument warn about?",
       "options": [
-        "Scientists losing jobs",
-        "Moving from preventing disease to enhancement for the wealthy",
-        "Too much regulation"
+        "Scientists losing their jobs to machines",
+        "Moving from curing disease to enhancement",
+        "Too much regulation slowing research"
       ],
-      "answer": "Moving from preventing disease to enhancement for the wealthy"
+      "answer": "Moving from curing disease to enhancement"
     }
   ],
   "prompts": [

@@ -51,18 +51,18 @@
     {
       "question": "Why is Mariam flying to London?",
       "options": [
-        "For work",
-        "To visit her brother",
-        "To study"
+        "To start a new job there",
+        "To study at a university",
+        "To visit her brother"
       ],
       "answer": "To visit her brother"
     },
     {
       "question": "How much luggage does she have?",
       "options": [
-        "Two big suitcases",
         "One big suitcase and a small bag",
-        "Only a small bag"
+        "Two big suitcases and a bag",
+        "Only one small bag"
       ],
       "answer": "One big suitcase and a small bag"
     },

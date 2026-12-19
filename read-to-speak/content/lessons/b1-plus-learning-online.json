@@ -54,9 +54,9 @@
     {
       "question": "Why did Faisal choose an online course?",
       "options": [
-        "It was cheaper",
+        "It was much cheaper than university",
         "He had a full-time job and small children",
-        "His company asked him to"
+        "His company asked him to do it"
       ],
       "answer": "He had a full-time job and small children"
     },
@@ -64,28 +64,28 @@
       "question": "What happened to his motivation by week five?",
       "options": [
         "It increased",
-        "It started to drop",
-        "It stayed the same"
+        "It stayed the same",
+        "It started to drop"
       ],
       "answer": "It started to drop"
     },
     {
       "question": "According to the text, how many students finish some free online courses?",
       "options": [
-        "About half",
         "Fewer than ten percent",
-        "Almost all"
+        "About half of them",
+        "Almost all of them"
       ],
       "answer": "Fewer than ten percent"
     },
     {
       "question": "What helped Faisal finish?",
       "options": [
-        "His company paid for a teacher",
-        "A fixed study time, sharing his goal and a study partner",
-        "Shorter lectures"
+        "His company paid for a private teacher",
+        "A fixed time, a shared goal and a partner",
+        "The lectures became much shorter"
       ],
-      "answer": "A fixed study time, sharing his goal and a study partner"
+      "answer": "A fixed time, a shared goal and a partner"
     }
   ],
   "prompts": [

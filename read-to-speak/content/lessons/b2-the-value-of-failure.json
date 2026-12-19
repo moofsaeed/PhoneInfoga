@@ -55,35 +55,35 @@
       "question": "What do successful people have in common, according to the text?",
       "options": [
         "They never fail",
-        "They have often failed a lot",
-        "They come from rich families"
+        "They come from rich families",
+        "They have often failed a lot"
       ],
       "answer": "They have often failed a lot"
     },
     {
       "question": "Why do many young Arabs avoid risks, according to the text?",
       "options": [
-        "They are lazy",
         "Failure can bring shame to them and their families",
-        "Risks are illegal"
+        "Most risky careers are badly paid in the region",
+        "Their families want them to study abroad"
       ],
       "answer": "Failure can bring shame to them and their families"
     },
     {
       "question": "What do people with a growth mindset believe?",
       "options": [
-        "Abilities are fixed",
+        "Abilities are fixed and cannot really change",
         "Abilities can be developed through effort",
-        "Failure is a final judgment"
+        "Failure is a final judgment on a person"
       ],
       "answer": "Abilities can be developed through effort"
     },
     {
       "question": "What did Leila do after failing her university entrance exam twice?",
       "options": [
-        "She gave up studying",
-        "She taught herself programming online",
-        "She moved abroad"
+        "She gave up studying altogether",
+        "She moved abroad to study medicine",
+        "She taught herself programming online"
       ],
       "answer": "She taught herself programming online"
     }

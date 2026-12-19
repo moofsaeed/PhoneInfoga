@@ -55,36 +55,36 @@
     {
       "question": "Why do brands increasingly prefer influencers to traditional ads?",
       "options": [
-        "Influencers are cheaper",
-        "Audiences tend to trust personalities they follow more than companies",
-        "Traditional ads are banned"
+        "People trust personalities more than companies",
+        "Influencers are much cheaper than TV ads",
+        "Traditional ads are banned in the region"
       ],
-      "answer": "Audiences tend to trust personalities they follow more than companies"
+      "answer": "People trust personalities more than companies"
     },
     {
       "question": "What does the text say about most influencers' income?",
       "options": [
-        "It is always high",
-        "For every success, thousands struggle to earn anything",
-        "It is fixed by law"
+        "It is always high and very stable",
+        "Thousands struggle to earn anything at all",
+        "It is fixed by law in most Gulf countries"
       ],
-      "answer": "For every success, thousands struggle to earn anything"
+      "answer": "Thousands struggle to earn anything at all"
     },
     {
       "question": "What does it mean that feeds are \"curated\"?",
       "options": [
-        "They are random",
-        "They are carefully selected, with bad days edited out",
-        "They are written by brands"
+        "They are random and never planned",
+        "They are written by the brands themselves",
+        "They are carefully selected and edited"
       ],
-      "answer": "They are carefully selected, with bad days edited out"
+      "answer": "They are carefully selected and edited"
     },
     {
       "question": "What is the \"most balanced view\" at the end?",
       "options": [
-        "Influencers are harmful",
         "Influencers reflect what audiences choose to reward",
-        "Influencers should be banned"
+        "Influencers are harmful and should be avoided",
+        "Influencers should be banned for young people"
       ],
       "answer": "Influencers reflect what audiences choose to reward"
     }

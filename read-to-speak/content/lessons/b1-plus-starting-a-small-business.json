@@ -58,17 +58,17 @@
     {
       "question": "What was Hessa's job before the bakery?",
       "options": [
-        "A café manager",
-        "A primary school teacher",
-        "An accountant"
+        "A café manager in Dubai",
+        "An accountant at a bank",
+        "A primary school teacher"
       ],
       "answer": "A primary school teacher"
     },
     {
       "question": "How did she first take orders?",
       "options": [
-        "Through a website",
         "Through Instagram",
+        "Through a website",
         "By phone only"
       ],
       "answer": "Through Instagram"
@@ -76,18 +76,18 @@
     {
       "question": "What did she invest her savings in?",
       "options": [
-        "A shop in a mall",
+        "A small shop in a mall",
         "A small commercial kitchen",
-        "A delivery car"
+        "A delivery car for orders"
       ],
       "answer": "A small commercial kitchen"
     },
     {
       "question": "What helped her profit double in the second year?",
       "options": [
-        "She raised her prices",
-        "A local café started ordering every day",
-        "She opened a second branch"
+        "She raised the prices of all her products",
+        "She opened a second branch in the city",
+        "A local café started ordering every day"
       ],
       "answer": "A local café started ordering every day"
     }

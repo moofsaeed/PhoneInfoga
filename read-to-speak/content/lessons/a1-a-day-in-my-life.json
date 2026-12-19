@@ -50,27 +50,27 @@
     {
       "question": "What time does Mona get up?",
       "options": [
-        "At five",
         "At six",
-        "At seven"
+        "At seven",
+        "At five"
       ],
       "answer": "At five"
     },
     {
       "question": "Where does she have lunch?",
       "options": [
-        "At home",
         "In the hospital café",
-        "At a restaurant"
+        "In a small café near home",
+        "At a restaurant in town"
       ],
       "answer": "In the hospital café"
     },
     {
       "question": "What does she do in the afternoon?",
       "options": [
-        "She works",
+        "She sleeps and watches TV",
         "She rests and calls her mother",
-        "She cooks lunch"
+        "She works at the hospital again"
       ],
       "answer": "She rests and calls her mother"
     },
@@ -78,8 +78,8 @@
       "question": "What time does the family eat dinner?",
       "options": [
         "At six",
-        "At eight",
-        "At ten"
+        "At ten",
+        "At eight"
       ],
       "answer": "At eight"
     }

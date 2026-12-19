@@ -48,36 +48,36 @@
     {
       "question": "How does the radiologist in Riyadh use AI?",
       "options": [
-        "AI makes all the decisions",
-        "An algorithm highlights possible problems, which he then examines himself",
-        "He doesn't use it"
+        "It makes all the decisions on its own",
+        "It marks possible problems for him to check",
+        "It writes reports for his patients"
       ],
-      "answer": "An algorithm highlights possible problems, which he then examines himself"
+      "answer": "It marks possible problems for him to check"
     },
     {
       "question": "Why is human oversight essential, according to the text?",
       "options": [
-        "Machines are too slow",
-        "AI can be confidently wrong, and its data may contain bias",
-        "AI is too expensive"
+        "Machines work too slowly for hospitals",
+        "AI tools are far too expensive to use",
+        "AI can be confidently wrong or biased"
       ],
-      "answer": "AI can be confidently wrong, and its data may contain bias"
+      "answer": "AI can be confidently wrong or biased"
     },
     {
       "question": "What kind of work will humans be focusing on?",
       "options": [
-        "Routine data entry",
         "Work requiring creativity, empathy and judgment",
-        "Repairing machines"
+        "Routine data entry and simple reports",
+        "Repairing and programming the machines"
       ],
       "answer": "Work requiring creativity, empathy and judgment"
     },
     {
       "question": "What does the trainer in Dubai say?",
       "options": [
-        "AI will replace everyone",
+        "AI will replace almost every worker soon",
         "A person who knows how to use AI might replace you",
-        "AI will disappear soon"
+        "AI tools will disappear within ten years"
       ],
       "answer": "A person who knows how to use AI might replace you"
     }

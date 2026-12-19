@@ -56,38 +56,38 @@
     {
       "question": "Why did Lina stay in Germany longer than planned?",
       "options": [
-        "She married a German",
         "She got a job, made friends and time passed",
-        "She couldn't find a job in Jordan"
+        "She married a German doctor there",
+        "She couldn't find any job in Jordan"
       ],
       "answer": "She got a job, made friends and time passed"
     },
     {
       "question": "What did she feel nostalgic for while she was abroad?",
       "options": [
-        "German food",
+        "The food and the quiet streets of Hamburg",
         "Her mother's cooking and evenings with her cousins",
-        "Her university"
+        "Her university and her friends in Germany"
       ],
       "answer": "Her mother's cooking and evenings with her cousins"
     },
     {
       "question": "Why did she feel like a stranger at first?",
       "options": [
-        "She had forgotten Arabic",
-        "The city and her friends' lives had changed",
-        "People were unfriendly"
+        "She had forgotten some of her Arabic",
+        "People in Amman were unfriendly to her",
+        "The city and her friends' lives had changed"
       ],
       "answer": "The city and her friends' lives had changed"
     },
     {
       "question": "How did living abroad change her perspective?",
       "options": [
-        "She now prefers Germany",
-        "She sees her country more clearly and appreciates its people more",
-        "She wants to leave again"
+        "She sees her country more clearly and values its people",
+        "She now prefers life in Germany to life at home",
+        "She wants to leave Jordan again as soon as she can"
       ],
-      "answer": "She sees her country more clearly and appreciates its people more"
+      "answer": "She sees her country more clearly and values its people"
     }
   ],
   "prompts": [

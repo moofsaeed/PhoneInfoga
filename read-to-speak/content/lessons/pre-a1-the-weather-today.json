@@ -49,8 +49,8 @@
     {
       "question": "What is the weather like in Riyadh?",
       "options": [
-        "Cold and rainy",
         "Very hot",
+        "Cold and rainy",
         "Nice"
       ],
       "answer": "Very hot"
@@ -58,8 +58,8 @@
     {
       "question": "What do people carry in London?",
       "options": [
-        "Umbrellas",
         "Bags",
+        "Umbrellas",
         "Phones"
       ],
       "answer": "Umbrellas"
@@ -67,17 +67,17 @@
     {
       "question": "Where is the weather nice?",
       "options": [
-        "Abha",
         "London",
-        "Riyadh"
+        "Riyadh",
+        "Abha"
       ],
       "answer": "Abha"
     },
     {
       "question": "What do children do in Dubai?",
       "options": [
-        "They wear jackets",
         "They swim in the sea",
+        "They wear jackets",
         "They stay at home"
       ],
       "answer": "They swim in the sea"

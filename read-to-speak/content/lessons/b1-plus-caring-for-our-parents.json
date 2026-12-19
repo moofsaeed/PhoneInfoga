@@ -53,17 +53,17 @@
     {
       "question": "Why does Khalid feel he has to look after his parents?",
       "options": [
-        "The law says so",
-        "His parents raised him and sacrificed for him",
-        "He has no brothers or sisters"
+        "The law in Kuwait says he must",
+        "He has no brothers or sisters to help",
+        "His parents raised him and sacrificed for him"
       ],
       "answer": "His parents raised him and sacrificed for him"
     },
     {
       "question": "Why don't they need to hire a nurse?",
       "options": [
-        "His father doesn't need help",
         "Khalid and his wife share the work",
+        "His father doesn't need help",
         "The government sends a nurse"
       ],
       "answer": "Khalid and his wife share the work"
@@ -71,18 +71,18 @@
     {
       "question": "What change does the text describe in the region?",
       "options": [
-        "Families are getting bigger",
+        "Families are getting bigger, and more live together",
         "Some families hire carers, and some care homes have opened",
-        "Elderly people are moving abroad"
+        "Many elderly people are moving abroad to live"
       ],
       "answer": "Some families hire carers, and some care homes have opened"
     },
     {
       "question": "What is Lulwa unsure about?",
       "options": [
-        "Whether she loves her grandparents",
-        "Whether her generation will care for parents the same way",
-        "Whether she will study engineering"
+        "Whether she really loves her grandparents",
+        "Whether she will study engineering like her father",
+        "Whether her generation will care for parents the same way"
       ],
       "answer": "Whether her generation will care for parents the same way"
     }

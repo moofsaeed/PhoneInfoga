@@ -65,8 +65,8 @@
       "question": "How many kilos of apples does Laila buy?",
       "options": [
         "One",
-        "Two",
-        "Five"
+        "Five",
+        "Two"
       ],
       "answer": "Two"
     },

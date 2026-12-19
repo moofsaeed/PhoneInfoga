@@ -53,9 +53,9 @@
     {
       "question": "What is the \"central difficulty\" with meritocracy, according to the text?",
       "options": [
-        "Talent cannot be measured",
         "People start from very different positions",
-        "Effort is not rewarded"
+        "Talent cannot be measured in a fair way",
+        "Effort is rarely rewarded in modern jobs"
       ],
       "answer": "People start from very different positions"
     },
@@ -63,28 +63,28 @@
       "question": "What do studies show about family income?",
       "options": [
         "It has no effect on future earnings",
-        "It is one of the strongest predictors of future earnings",
-        "It matters only in poor countries"
+        "It strongly predicts future earnings",
+        "It matters only in poorer countries"
       ],
-      "answer": "It is one of the strongest predictors of future earnings"
+      "answer": "It strongly predicts future earnings"
     },
     {
       "question": "What moral cost does Michael Sandel describe?",
       "options": [
-        "People stop working hard",
-        "Winners may see strugglers as deserving their fate",
-        "Governments spend too much"
+        "People may stop working hard altogether",
+        "Governments may spend far too much money",
+        "Winners may see strugglers as deserving their fate"
       ],
       "answer": "Winners may see strugglers as deserving their fate"
     },
     {
       "question": "What does the writer suggest a fairer society requires?",
       "options": [
-        "Abolishing rewards for talent",
-        "Investment in early education, healthcare and opportunity",
-        "Higher taxes on everyone"
+        "Investment in early education and healthcare",
+        "Abolishing rewards for talent and effort",
+        "Higher taxes on everyone, rich or poor"
       ],
-      "answer": "Investment in early education, healthcare and opportunity"
+      "answer": "Investment in early education and healthcare"
     }
   ],
   "prompts": [

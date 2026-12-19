@@ -55,27 +55,27 @@
     {
       "question": "How long was the film?",
       "options": [
-        "One hour",
-        "Almost three hours",
-        "Two hours"
+        "About one hour",
+        "More than four hours",
+        "Almost three hours"
       ],
       "answer": "Almost three hours"
     },
     {
       "question": "Where was Nasser yesterday afternoon?",
       "options": [
-        "At work",
         "At his parents' house",
-        "At the cinema"
+        "At his office in town",
+        "At the cinema again"
       ],
       "answer": "At his parents' house"
     },
     {
       "question": "What does Nasser say about his weekend?",
       "options": [
-        "It was boring",
+        "It was long and boring",
         "It was fun, but too short",
-        "It was long"
+        "It was quiet and relaxing"
       ],
       "answer": "It was fun, but too short"
     }

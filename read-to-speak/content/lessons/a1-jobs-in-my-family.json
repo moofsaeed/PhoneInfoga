@@ -50,8 +50,8 @@
     {
       "question": "What does the father grow?",
       "options": [
-        "Vegetables",
         "Dates",
+        "Vegetables",
         "Apples"
       ],
       "answer": "Dates"
@@ -68,17 +68,17 @@
     {
       "question": "Where does Asma work?",
       "options": [
-        "In a hotel restaurant",
-        "In a hospital",
-        "On a farm"
+        "In a hospital kitchen",
+        "In a small café",
+        "In a hotel restaurant"
       ],
       "answer": "In a hotel restaurant"
     },
     {
       "question": "What does the writer teach?",
       "options": [
-        "English",
         "Math",
+        "English",
         "Science"
       ],
       "answer": "Math"

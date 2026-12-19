@@ -55,16 +55,16 @@
       "question": "How old is Rashid?",
       "options": [
         "Twenty-three",
-        "Thirty-two",
-        "Forty"
+        "Forty",
+        "Thirty-two"
       ],
       "answer": "Thirty-two"
     },
     {
       "question": "Where does Rashid speak English?",
       "options": [
-        "At home",
         "At work",
+        "At home",
         "With his sons"
       ],
       "answer": "At work"
@@ -72,8 +72,8 @@
     {
       "question": "What is his address?",
       "options": [
-        "15 King Fahd Road",
         "51 King Fahd Road",
+        "15 King Fahd Road",
         "15 Olaya Street"
       ],
       "answer": "15 King Fahd Road"
@@ -81,9 +81,9 @@
     {
       "question": "Where is Ana from?",
       "options": [
-        "Brazil",
         "Portugal",
-        "Spain"
+        "Spain",
+        "Brazil"
       ],
       "answer": "Brazil"
     }
