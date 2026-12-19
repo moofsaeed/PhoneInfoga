@@ -118,7 +118,75 @@
   .card {
     background: var(--surface);
     border: 1px solid var(--line);
-    border-radius: 1rem;
+    border-radius: 1.25rem;
+    box-shadow:
+      0 1px 2px color-mix(in srgb, var(--ink) 6%, transparent),
+      0 8px 24px -12px color-mix(in srgb, var(--ink) 18%, transparent);
+    transition:
+      border-color 150ms,
+      transform 150ms,
+      box-shadow 150ms;
+  }
+  a.card:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      0 1px 2px color-mix(in srgb, var(--ink) 8%, transparent),
+      0 16px 32px -14px color-mix(in srgb, var(--ink) 28%, transparent);
+  }
+
+  /* A card that celebrates something earned or important: a soft accent halo. */
+  .glow {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+    box-shadow:
+      0 0 0 4px color-mix(in srgb, var(--accent) 12%, transparent),
+      0 12px 32px -14px color-mix(in srgb, var(--accent) 45%, transparent);
+  }
+
+  /* Featured card: a gentle accent wash in the corner. */
+  .hero-card {
+    background:
+      radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--accent) 14%, transparent) 0%, transparent 55%),
+      var(--surface);
+  }
+
+  /* Page hero band with a soft glow (home and section pages). */
+  .hero-band {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 1.75rem;
+    border: 1px solid var(--line);
+    background:
+      radial-gradient(60% 80% at 100% 0%, color-mix(in srgb, var(--accent) 22%, transparent) 0%, transparent 60%),
+      radial-gradient(50% 70% at 0% 100%, color-mix(in srgb, var(--success) 14%, transparent) 0%, transparent 60%),
+      var(--surface);
+  }
+
+  .logo-mark {
+    display: inline-block;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 0.6rem;
+    background:
+      radial-gradient(circle at 30% 30%, color-mix(in srgb, var(--accent) 60%, white) 0%, var(--accent) 60%);
+    box-shadow: inset 0 -3px 0 color-mix(in srgb, var(--ink) 25%, transparent);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.75rem;
+    border: 2px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .chip:hover {
+    border-color: var(--ink);
   }
 
   .btn {

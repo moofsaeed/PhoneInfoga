@@ -38,7 +38,7 @@ export default async function LessonPage({ params }: PageProps<"/lesson/[id]">) 
     <div className="space-y-6">
       <div>
         <nav aria-label="مسار التنقّل" className="text-sm text-muted">
-          <Link href="/#levels" className="inline-flex min-h-11 min-w-11 items-center underline-offset-4 hover:underline">
+          <Link href="/lessons" className="inline-flex min-h-11 min-w-11 items-center underline-offset-4 hover:underline">
             الدروس
           </Link>
           <span aria-hidden="true"> / </span>

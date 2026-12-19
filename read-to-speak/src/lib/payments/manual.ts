@@ -12,7 +12,10 @@ type Env = Record<string, string | undefined>;
 export function whatsappNumber(env: Env = process.env): string | null {
   let digits = (env.WHATSAPP_NUMBER ?? "").replace(/\D/g, "");
   if (digits.startsWith("00")) digits = digits.slice(2);
+  // "+966 05…" keeps the local trunk zero after the country code; drop it.
+  if (digits.startsWith("9660")) digits = `966${digits.slice(4)}`;
   if (/^05\d{8}$/.test(digits)) digits = `966${digits.slice(1)}`;
+  else if (/^5\d{8}$/.test(digits)) digits = `966${digits}`;
   return /^[1-9]\d{7,14}$/.test(digits) ? digits : null;
 }
 

@@ -1,4 +1,4 @@
-type IconName = "play" | "stop" | "mic" | "check" | "volume" | "send" | "refresh" | "next" | "sun" | "moon" | "auto" | "x" | "eye" | "eyeOff" | "chevron" | "lock" | "user" | "mail";
+type IconName = "play" | "stop" | "mic" | "check" | "volume" | "send" | "refresh" | "next" | "sun" | "moon" | "auto" | "x" | "eye" | "eyeOff" | "chevron" | "lock" | "user" | "mail" | "home" | "book" | "flame" | "cards" | "chart" | "trophy" | "flask" | "target";
 
 const PATHS: Record<IconName, React.ReactNode> = {
   play: <path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none" />,
@@ -34,6 +34,25 @@ const PATHS: Record<IconName, React.ReactNode> = {
     </>
   ),
   x: <path d="M6 6l12 12M18 6L6 18" />,
+  home: <path d="M4 11.5L12 4.5l8 7M6.5 9.5V19.5h4v-5h3v5h4V9.5" />,
+  book: <path d="M4.5 5.5c2.5-1 5-1 7.5.5 2.5-1.5 5-1.5 7.5-.5v13c-2.5-1-5-1-7.5.5-2.5-1.5-5-1.5-7.5-.5zM12 6v13" />,
+  flame: <path d="M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.4 2.5-5.3 3.6-8.3.4 1.9 1.4 3 2.4 3.4.3-2.7 1.6-4.9 3.6-6.4-.2 3.1 3.4 5.6 3.4 10.6 0 3.9-2.6 6.9-6.5 6.9z" />,
+  cards: (
+    <>
+      <rect x="7.5" y="4.5" width="12" height="15" rx="2" />
+      <path d="M4.5 7.5v11a2 2 0 0 0 2 2h9" />
+    </>
+  ),
+  chart: <path d="M4.5 19.5h15M7.5 16.5v-5M12 16.5v-9M16.5 16.5v-3" />,
+  trophy: <path d="M8 4.5h8v5a4 4 0 0 1-8 0zM8 6.5H5a3 3 0 0 0 3 4M16 6.5h3a3 3 0 0 1-3 4M12 13.5v3M8.5 19.5h7M10 16.5h4v3h-4z" />,
+  flask: <path d="M9.5 3.5h5M10.5 3.5v6L5 18.5a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2l-5.5-9v-6M7.5 15h9" />,
+  target: (
+    <>
+      <circle cx="12" cy="12" r="8.5" />
+      <circle cx="12" cy="12" r="5" />
+      <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+    </>
+  ),
   lock: (
     <>
       <rect x="5" y="10.5" width="14" height="10" rx="2" />

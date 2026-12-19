@@ -127,7 +127,7 @@ export function LessonPlayer({ lesson, next, chatOpening, preview = false }: Pro
                   <Icon name="next" />
                 </Link>
               ) : (
-                <Link href="/#levels" className="btn btn-primary">
+                <Link href="/lessons" className="btn btn-primary">
                   عُد إلى قائمة الدروس
                   <Icon name="next" />
                 </Link>
