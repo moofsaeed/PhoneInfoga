@@ -6,6 +6,8 @@ import { SQUARES_PER_WORD, type LessonProgress, type ProgressState } from "./sto
  * - finished steps and shadowed sentences: the union of both;
  * - chat, current step and quiz answers: from the copy changed most recently
  *   (quiz answers missing there are kept from the other copy);
+ * - word reviews: per word, the copy reviewed more often (ties: the later due date);
+ * - points per day: the higher number per day;
  * - updatedAt: the later of the two.
  */
 export function mergeLesson(a: LessonProgress, b: LessonProgress): LessonProgress {
@@ -21,6 +23,15 @@ export function mergeLesson(a: LessonProgress, b: LessonProgress): LessonProgres
     steps[step] = Boolean(steps[step] || done);
   }
 
+  const wordReview: LessonProgress["wordReview"] = { ...older.wordReview };
+  for (const [word, r] of Object.entries(newer.wordReview)) {
+    const o = wordReview[word];
+    if (!o || r.reps > o.reps || (r.reps === o.reps && r.due >= o.due)) wordReview[word] = r;
+  }
+
+  const dayXp: Record<string, number> = { ...older.dayXp };
+  for (const [day, n] of Object.entries(newer.dayXp)) dayXp[day] = Math.max(dayXp[day] ?? 0, n);
+
   return {
     steps,
     currentStep: newer.currentStep,
@@ -28,6 +39,8 @@ export function mergeLesson(a: LessonProgress, b: LessonProgress): LessonProgres
     shadowDone: [...new Set([...older.shadowDone, ...newer.shadowDone])].sort((x, y) => x - y),
     quizAnswers: { ...older.quizAnswers, ...newer.quizAnswers },
     chat: newer.chat,
+    wordReview,
+    dayXp,
     updatedAt: Math.max(a.updatedAt, b.updatedAt),
   };
 }

@@ -15,6 +15,7 @@ import {
   type ProgressState,
   type StepId,
 } from "@/lib/progress/store";
+import { DAILY_GOALS, DEFAULT_DAILY_GOAL, computeStats, dayKey, reviewWord, type PracticeStats } from "@/lib/progress/practice";
 
 export function useProgressState(): ProgressState {
   return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
@@ -71,4 +72,54 @@ export function useHydrated(): boolean {
     () => true,
     () => false,
   );
+}
+
+/** Points, streak, badges and due reviews, recomputed when progress changes. */
+export function usePracticeStats(): PracticeStats {
+  const state = useProgressState();
+  // On the server (and while hydrating) there is no progress and no clock: use a fixed day.
+  const today = useSyncExternalStore(noopSubscribe, dayKey, () => "1970-01-01");
+  return useMemo(() => computeStats(state, today), [state, today]);
+}
+
+/** Records one review of a word (remembered or not) and reschedules it. */
+export function recordReview(lessonId: string, word: string, remembered: boolean): void {
+  updateLesson(lessonId, (p) => {
+    const entry = p.wordReview[word] ?? (p.wordUses[word] ? { box: 0, due: dayKey(), reps: 0, lapses: 0 } : null);
+    if (!entry) return p;
+    return { ...p, wordReview: { ...p.wordReview, [word]: reviewWord(entry, remembered, dayKey()) } };
+  });
+}
+
+// The daily goal is a preference of this device (the learner picks it), kept in localStorage.
+const GOAL_KEY = "iqra-daily-goal";
+const goalListeners = new Set<() => void>();
+
+function readGoal(): number {
+  try {
+    const n = Number(window.localStorage.getItem(GOAL_KEY));
+    return (DAILY_GOALS as readonly number[]).includes(n) ? n : DEFAULT_DAILY_GOAL;
+  } catch {
+    return DEFAULT_DAILY_GOAL;
+  }
+}
+
+export function useDailyGoal(): [number, (n: number) => void] {
+  const goal = useSyncExternalStore(
+    (l) => {
+      goalListeners.add(l);
+      return () => goalListeners.delete(l);
+    },
+    readGoal,
+    () => DEFAULT_DAILY_GOAL,
+  );
+  const setGoal = useCallback((n: number) => {
+    try {
+      window.localStorage.setItem(GOAL_KEY, String(n));
+    } catch {
+      /* private mode: the choice lasts for this visit only */
+    }
+    for (const l of goalListeners) l();
+  }, []);
+  return [goal, setGoal];
 }

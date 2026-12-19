@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { AccountLink } from "@/components/account/AccountLink";
 import { ProgressSync } from "@/components/account/ProgressSync";
+import { BottomTabs, BottomTabsFallback, HeaderTabs, HeaderTabsFallback } from "@/components/nav/SiteNav";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import "./globals.css";
@@ -46,15 +47,18 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:right-2 focus:z-50 btn btn-primary">
           تخطَّ إلى المحتوى
         </a>
-        <header className="print:hidden sticky top-0 z-30 border-b border-line bg-ground/90 backdrop-blur supports-[backdrop-filter]:bg-ground/75">
+        <header className="print:hidden sticky top-0 z-30 border-b border-line bg-ground/85 backdrop-blur supports-[backdrop-filter]:bg-ground/70">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2">
-            <Link href="/" className="flex min-h-11 items-center gap-2 rounded-lg font-display text-lg font-bold">
-              <span aria-hidden="true" className="inline-block h-3 w-3 rounded-full bg-accent" />
+            <Link href="/" className="flex min-h-11 shrink-0 items-center gap-2 whitespace-nowrap rounded-lg font-display text-lg font-bold">
+              <span aria-hidden="true" className="logo-mark" />
               اقرأ لتتكلم
-              <span className="en hidden text-sm font-medium text-muted sm:inline">Read to Speak</span>
+              <span className="en hidden text-sm font-medium text-muted lg:inline">Read to Speak</span>
             </Link>
             <nav aria-label="روابط الموقع" className="flex items-center gap-1">
-              <Link href="/pricing" className="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium hover:bg-surface-2">
+              <Suspense fallback={<HeaderTabsFallback />}>
+                <HeaderTabs />
+              </Suspense>
+              <Link href="/pricing" className="flex min-h-11 items-center whitespace-nowrap rounded-xl px-2 text-sm font-medium hover:bg-surface-2 sm:px-3">
                 الأسعار
               </Link>
               {accounts && (
@@ -70,9 +74,20 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {children}
         </main>
         {accounts && <ProgressSync />}
-        <footer className="print:hidden border-t border-line py-6 text-center text-sm text-muted">
-          اقرأ لتتكلم: اللي تتعلمه اليوم، تتكلم فيه اليوم.
+        <footer className="print:hidden border-t border-line pb-24 pt-6 text-center text-sm text-muted md:pb-6">
+          <p>اقرأ لتتكلم: اللي تتعلمه اليوم، تتكلم فيه اليوم.</p>
+          <p className="mt-2 flex flex-wrap justify-center gap-x-4">
+            <Link href="/method" className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
+              المنهج العلمي
+            </Link>
+            <Link href="/pricing" className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
+              الأسعار
+            </Link>
+          </p>
         </footer>
+        <Suspense fallback={<BottomTabsFallback />}>
+          <BottomTabs />
+        </Suspense>
       </body>
     </html>
   );

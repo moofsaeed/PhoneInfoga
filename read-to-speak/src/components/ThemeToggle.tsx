@@ -44,7 +44,7 @@ export function ThemeToggle() {
       aria-label={`المظهر: ${LABELS[theme]}. اضغط للتبديل إلى ${LABELS[NEXT[theme]]}`}
     >
       <Icon name={ICONS[theme]} />
-      <span className="text-sm">{LABELS[theme]}</span>
+      <span className="hidden text-sm lg:inline">{LABELS[theme]}</span>
     </button>
   );
 }

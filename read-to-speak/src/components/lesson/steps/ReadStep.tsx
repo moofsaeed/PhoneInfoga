@@ -52,7 +52,7 @@ export function ReadStep({ lesson }: { lesson: Lesson }) {
           role="dialog"
           aria-modal="false"
           aria-labelledby="word-sheet-title"
-          className="card fixed inset-x-3 bottom-3 z-40 mx-auto max-w-lg p-4 shadow-2xl lg:sticky lg:inset-x-auto lg:bottom-4"
+          className="card fixed inset-x-3 bottom-20 z-40 md:bottom-3 mx-auto max-w-lg p-4 shadow-2xl lg:sticky lg:inset-x-auto lg:bottom-4"
         >
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">

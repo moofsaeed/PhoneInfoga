@@ -118,7 +118,7 @@ async function Dashboard() {
         {allAttempts.length === 0 ? (
           <p className="mt-3 text-muted">
             لا محاولات بعد. افتح درسًا وجرّب خطوة «تكلّم».{" "}
-            <Link href="/#levels" className="font-semibold underline underline-offset-4">
+            <Link href="/lessons" className="font-semibold underline underline-offset-4">
               الدروس
             </Link>
           </p>

@@ -82,7 +82,7 @@ async function Result({ searchParams }: { searchParams: PageProps<"/pricing/succ
         {product ? productLabel(product) : "مشترياتك"} متاح الآن في حسابك. كل درس تفتحه يُحفظ تقدّمك فيه على كل أجهزتك.
       </p>
       <div className="flex flex-wrap gap-3">
-        <Link href="/#levels" className="btn btn-primary">
+        <Link href="/lessons" className="btn btn-primary">
           ابدأ الدروس
         </Link>
         <Link href={level ? `/books/${encodeURIComponent(level)}` : "/me"} className="btn btn-secondary">

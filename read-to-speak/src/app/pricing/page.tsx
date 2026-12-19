@@ -95,7 +95,7 @@ export default function PricingPage() {
           </h2>
           <p className="flex-1 text-muted">الدرس الأول من كل مستوى من المستويات الستة، بكل خطواته.</p>
           <p className="font-display text-2xl font-bold">0 ر.س</p>
-          <Link href="/#levels" className="btn btn-secondary w-full">
+          <Link href="/lessons" className="btn btn-secondary w-full">
             ابدأ الآن
           </Link>
         </section>
@@ -131,7 +131,7 @@ export default function PricingPage() {
       </section>
 
       <p className="text-sm text-muted">تحتاج إلى حساب لتُحفظ مشترياتك. بعد الشراء تجد كتبك للطباعة في صفحة «حسابي».</p>
-      <Link href="/#levels" className="btn btn-secondary">
+      <Link href="/lessons" className="btn btn-secondary">
         <Icon name="next" className="h-5 w-5 rotate-180" />
         العودة إلى الدروس
       </Link>

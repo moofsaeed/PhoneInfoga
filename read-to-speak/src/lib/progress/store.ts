@@ -1,4 +1,6 @@
 import { z } from "zod";
+import { applyPractice, dayKey } from "./practice";
+import { STEP_IDS } from "./steps";
 
 /**
  * Learner progress lives behind a tiny storage adapter. Signed out, it is localStorage.
@@ -7,8 +9,7 @@ import { z } from "zod";
  * they use the hooks in `src/hooks/use-progress.ts`.
  */
 
-export const STEP_IDS = ["listen", "shadow", "read", "words", "speak", "chat"] as const;
-export type StepId = (typeof STEP_IDS)[number];
+export { STEP_IDS, type StepId } from "./steps";
 
 export const SQUARES_PER_WORD = 5;
 export const MAX_SAVED_CHAT = 40;
@@ -23,6 +24,20 @@ export const LessonProgressSchema = z.object({
   shadowDone: z.array(z.number().int().min(0)).catch([]),
   quizAnswers: z.record(z.string(), z.string()).catch({}),
   chat: z.array(ChatMessageSchema).max(MAX_SAVED_CHAT).catch([]),
+  /** Spaced review of words used in speech (see practice.ts). */
+  wordReview: z
+    .record(
+      z.string(),
+      z.object({
+        box: z.number().int().min(0).max(10),
+        due: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+        reps: z.number().int().min(0),
+        lapses: z.number().int().min(0),
+      }),
+    )
+    .catch({}),
+  /** Points earned in this lesson per local day (YYYY-MM-DD): daily goal and streak. */
+  dayXp: z.record(z.string().regex(/^\d{4}-\d{2}-\d{2}$/), z.number().int().min(0)).catch({}),
   updatedAt: z.number().catch(0),
 });
 export type LessonProgress = z.infer<typeof LessonProgressSchema>;
@@ -40,6 +55,8 @@ export const EMPTY_LESSON: LessonProgress = Object.freeze({
   shadowDone: [],
   quizAnswers: {},
   chat: [],
+  wordReview: {},
+  dayXp: {},
   updatedAt: 0,
 }) as LessonProgress;
 
@@ -135,16 +152,25 @@ export function getServerSnapshot(): ProgressState {
 export function updateLesson(lessonId: string, fn: (prev: LessonProgress) => LessonProgress): void {
   const current = ensureLoaded();
   const prev = current.lessons[lessonId] ?? EMPTY_LESSON;
-  const next = { ...fn(prev), updatedAt: Date.now() };
+  const next = { ...applyPractice(prev, fn(prev), dayKey()), updatedAt: Date.now() };
   state = { ...current, lessons: { ...current.lessons, [lessonId]: next } };
   storage.save(state);
   emit();
 }
 
+/**
+ * Starts a lesson again. Word reviews and points history stay: they are what the learner has
+ * already earned, and the streak and review schedule depend on them.
+ */
 export function resetLesson(lessonId: string): void {
   const current = ensureLoaded();
   const lessons = { ...current.lessons };
-  delete lessons[lessonId];
+  const prev = lessons[lessonId];
+  if (prev && (Object.keys(prev.wordReview).length || Object.keys(prev.dayXp).length)) {
+    lessons[lessonId] = { ...EMPTY_LESSON, wordReview: prev.wordReview, dayXp: prev.dayXp, updatedAt: Date.now() };
+  } else {
+    delete lessons[lessonId];
+  }
   state = { ...current, lessons };
   storage.save(state);
   emit();
@@ -158,6 +184,6 @@ export function lessonStats(p: LessonProgress, wordCount: number) {
     allStepsDone: stepsDone === STEP_IDS.length,
     squares,
     totalSquares: wordCount * SQUARES_PER_WORD,
-    started: p.updatedAt > 0,
+    started: stepsDone > 0 || squares > 0 || p.currentStep > 0 || p.shadowDone.length > 0 || Object.keys(p.quizAnswers).length > 0,
   };
 }

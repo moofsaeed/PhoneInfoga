@@ -1,0 +1,132 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Icon } from "@/components/ui/Icon";
+import { METHOD } from "@/lib/method";
+
+export const metadata: Metadata = {
+  title: "المنهج العلمي",
+  description: "الأبحاث التي بُنيت عليها خطوات «اقرأ لتتكلم»: المدخلات المفهومة، الإنتاج، الترديد، الاسترجاع، والتكرار المتباعد.",
+};
+
+const PRINCIPLES = [
+  {
+    title: "مدخلات تفهمها",
+    body: "نحو ٩٥–٩٧٪ من كلمات كل نص شائعة لمستواها، وهو النطاق الذي تربطه الأبحاث بالفهم الجيد للنص. لذلك تتعلّم الكلمات الجديدة من سياق مفهوم.",
+    source: "Hu & Nation (2000)",
+  },
+  {
+    title: "تستعمل الكلمة، لا تحفظها فقط",
+    body: "القاعدة الأساسية: كل كلمة جديدة تقولها في نفس الجلسة. الإنتاج يكشف لك ما ينقصك، واستعمال الكلمة في جملة من عندك من أقوى طرق تثبيتها.",
+    source: "Swain (1985)؛ Laufer & Hulstijn (2001)",
+  },
+  {
+    title: "الترديد بعد الفهم",
+    body: "تستمع وتجيب عن أسئلة الفهم أولًا، ثم تردّد. الأبحاث تُظهر أن الترديد يحسّن إدراك الكلام والاستماع، وأن فائدته أكبر بعد فهم المحتوى.",
+    source: "Hamada (2018)",
+  },
+  {
+    title: "تصحيح فوري",
+    body: "في خطوة «تحدّث» تحصل على تصحيح لإجابتك ودرجة. التغذية الراجعة التصحيحية تساعد المتعلّم على ملاحظة أخطائه وإصلاحها.",
+    source: "Lyster & Ranta (1997)",
+  },
+  {
+    title: "مراجعة متباعدة بالاسترجاع",
+    body: "الكلمة تعود إليك بعد ١ ثم ٣ ثم ٧ ثم ١٦ ثم ٣٥ يومًا، وتتذكّرها من معناها بدل أن تقرأها فقط. التوزيع على الأيام والاسترجاع يحفظان أفضل من التكرار المكثّف.",
+    source: "Cepeda et al. (2006)؛ Roediger & Karpicke (2006)",
+  },
+  {
+    title: "عادة يومية صغيرة",
+    body: "هدف يومي تختاره بنفسك، وسلسلة أيام تسامحك في يوم واحد كل أسبوع. تكوين العادة يأخذ أسابيع، ويوم ضائع واحد لا يهدمها.",
+    source: "Lally et al. (2010)؛ Ryan & Deci (2000)",
+  },
+];
+
+const SOURCES = [
+  "Council of Europe (2020). Common European Framework of Reference for Languages: Companion volume.",
+  "Nation, I. S. P., & Newton, J. (2009). Teaching ESL/EFL Listening and Speaking. Routledge.",
+  "Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development.",
+  "Laufer, B., & Hulstijn, J. (2001). Incidental vocabulary acquisition in a second language. Applied Linguistics, 22(1), 1–26.",
+  "Hu, M., & Nation, I. S. P. (2000). Unknown vocabulary density and reading comprehension. Reading in a Foreign Language, 13(1).",
+  "Webb, S. (2007). The effects of repetition on vocabulary knowledge. Applied Linguistics, 28(1), 46–65.",
+  "Hamada, Y. (2018). Shadowing: What is it? How to use it. Where will it go? RELC Journal.",
+  "Lyster, R., & Ranta, L. (1997). Corrective feedback and learner uptake. Studies in Second Language Acquisition, 19(1), 37–66.",
+  "Cepeda, N. J., et al. (2006). Distributed practice in verbal recall tasks. Psychological Bulletin, 132(3), 354–380.",
+  "Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning. Psychological Science, 17(3), 249–255.",
+  "Lally, P., et al. (2010). How are habits formed. European Journal of Social Psychology, 40(6), 998–1009.",
+  "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory. American Psychologist, 55(1), 68–78.",
+];
+
+export default function MethodPage() {
+  return (
+    <div className="space-y-12">
+      <section className="hero-band px-5 py-8 sm:px-10 sm:py-12">
+        <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm font-medium text-muted">
+          <Icon name="flask" className="h-4 w-4" />
+          مبني على الأبحاث
+        </p>
+        <h1 className="mt-3 max-w-3xl text-3xl font-bold sm:text-5xl">لماذا تنجح هذه الطريقة؟</h1>
+        <p className="mt-4 max-w-2xl text-lg text-muted">
+          كل خطوة في الدرس لها سبب من أبحاث تعلّم اللغات وعلم الذاكرة. المستويات مرتّبة حسب الإطار الأوروبي المرجعي (CEFR) من A2 إلى C1.
+        </p>
+      </section>
+
+      <section aria-labelledby="principles-title">
+        <h2 id="principles-title" className="text-2xl font-bold sm:text-3xl">
+          ست قواعد من الأبحاث
+        </h2>
+        <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {PRINCIPLES.map((p) => (
+            <li key={p.title} className="card p-5">
+              <h3 className="text-lg font-bold">{p.title}</h3>
+              <p className="mt-2 text-muted">{p.body}</p>
+              <p className="en mt-3 text-sm font-medium text-ink">{p.source}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="strands-title">
+        <h2 id="strands-title" className="text-2xl font-bold sm:text-3xl">
+          خطوات الدرس الست
+        </h2>
+        <p className="mt-2 text-muted">
+          إطار «الخيوط الأربعة» (Nation & Newton) يوزّع التعلّم على: مدخلات بالمعنى، وإنتاج بالمعنى، وتركيز على اللغة، وطلاقة. كل خطوة تخدم واحدًا منها:
+        </p>
+        <ol className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {METHOD.map((step, i) => (
+            <li key={step.id} className="card flex gap-4 p-5">
+              <span aria-hidden="true" className="en grid h-10 w-10 shrink-0 place-items-center rounded-full bg-ink font-display font-bold text-ground">
+                {i + 1}
+              </span>
+              <div>
+                <h3 className="font-bold">{step.title}</h3>
+                <p className="mt-1 text-sm text-muted">{step.description}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="sources-title" className="card p-5 sm:p-8">
+        <h2 id="sources-title" className="text-xl font-bold">
+          المصادر
+        </h2>
+        <ul className="en mt-4 space-y-2 text-sm text-muted">
+          {SOURCES.map((s) => (
+            <li key={s}>{s}</li>
+          ))}
+        </ul>
+      </section>
+
+      <div className="flex flex-wrap gap-3">
+        <Link href="/lessons" className="btn btn-primary">
+          ابدأ التعلّم
+          <Icon name="next" />
+        </Link>
+        <Link href="/review" className="btn btn-secondary">
+          مراجعة الكلمات
+        </Link>
+      </div>
+    </div>
+  );
+}
